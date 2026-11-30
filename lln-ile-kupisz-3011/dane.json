@@ -1,0 +1,270 @@
+{
+ "kicker": "ILE KUPISZ ZA… · 7 BUDŻETÓW",
+ "title1": "Ile kupisz za…",
+ "title2": "od 250 tys. do 6 mln €",
+ "subtitle": "Od Estepony po Torremolinos. 7 progów cenowych, 7 ofert z rynku wtórnego.",
+ "fbsub": "Estepona, Benahavís, Marbella, Mijas, Torremolinos. 7 budżetów – 7 ofert.",
+ "storysub": "7 budżetów – od 267,5 tys. do 5,9 mln €",
+ "note": "Ceny ofertowe z 30.11.2026, rynek wtórny. Kupujący nie płaci prowizji biura.<br>Do ceny dochodzi ok. 9–11% podatków i opłat.",
+ "contact": "Podaj swój budżet – wyślemy podobne oferty z pełnymi opisami i zdjęciami. Prowadzimy po polsku – od pierwszej wiadomości po klucze.",
+ "reel_hook": "7 budżetów – 7 ofert z wybrzeża",
+ "reel_imgs": {
+  "1": "/home/claude/lln/ik/img/v1.jpg",
+  "2": "/home/claude/lln/ik/img/v2.jpg",
+  "3": "/home/claude/lln/ik/img/v3.jpg",
+  "4": "/home/claude/lln/ik/img/v4.jpg",
+  "5": "/home/claude/lln/ik/img/v5.jpg",
+  "6": "/home/claude/lln/ik/img/v6.jpg",
+  "7": "/home/claude/lln/ik/img/v7.jpg"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "/home/claude/lln/ik/img/1.jpg",
+   "lon": -4.505,
+   "lat": 36.615,
+   "area": "Torremolinos",
+   "short": "Torremolinos",
+   "typ": "Apartament",
+   "title": "Dwa tarasy <em>i widok na morze</em>",
+   "price": "267,5 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "1"
+    ],
+    [
+     "Powierzchnia",
+     "72 m²"
+    ],
+    [
+     "Taras",
+     "10 m²"
+    ],
+    [
+     "Cena",
+     "267,5 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Dwa prywatne tarasy – z salonu i z sypialni",
+    "Osiedle z dwoma basenami, ok. 5 min pieszo do plaży",
+    "Umeblowany, gotowy do zamieszkania"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "/home/claude/lln/ik/img/2.jpg",
+   "lon": -5.11,
+   "lat": 36.43,
+   "area": "Estepona",
+   "short": "Estepona",
+   "typ": "Apartament",
+   "title": "Pierwsza linia plaży <em>za 395 tys.</em>",
+   "price": "395 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "110 m²"
+    ],
+    [
+     "Taras",
+     "30 m²"
+    ],
+    [
+     "Cena",
+     "395 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Przy samej plaży, basen z widokiem na morze",
+    "4 tarasy i balkon – morze z każdego kąta",
+    "Do odświeżenia – duży potencjał"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "/home/claude/lln/ik/img/3.jpg",
+   "lon": -4.69,
+   "lat": 36.51,
+   "area": "La Cala de Mijas",
+   "short": "La Cala",
+   "typ": "Penthouse",
+   "title": "Jacuzzi na dachu <em>i 125 m² tarasów</em>",
+   "price": "625 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "4"
+    ],
+    [
+     "Powierzchnia",
+     "247 m²"
+    ],
+    [
+     "Tarasy",
+     "125 m²"
+    ],
+    [
+     "Cena",
+     "625 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Taras na dachu z jacuzzi i kuchnią letnią",
+    "Panorama morza z trzech tarasów",
+    "Ważna licencja turystyczna do przejęcia"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "/home/claude/lln/ik/img/4.jpg",
+   "lon": -4.93,
+   "lat": 36.515,
+   "area": "Nagüeles · Marbella",
+   "short": "Nagüeles",
+   "typ": "Dom szeregowy",
+   "title": "Pod La Conchą, <em>z własnym basenem</em>",
+   "price": "945 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "4"
+    ],
+    [
+     "Powierzchnia",
+     "161 m²"
+    ],
+    [
+     "Łazienki",
+     "4"
+    ],
+    [
+     "Cena",
+     "945 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Świeżo wyremontowany, w skandynawskim stylu",
+    "Prywatny basen, ogród i kuchnia letnia",
+    "Klimatyzacja strefowa, podłogówka w łazienkach"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "/home/claude/lln/ik/img/5.jpg",
+   "lon": -5.04,
+   "lat": 36.53,
+   "area": "Benahavís",
+   "short": "Benahavís",
+   "typ": "Willa",
+   "title": "Winda, basen <em>i widok na morze</em>",
+   "price": "1,495 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "4"
+    ],
+    [
+     "Powierzchnia",
+     "442 m²"
+    ],
+    [
+     "Tarasy",
+     "106 m²"
+    ],
+    [
+     "Cena",
+     "1,495 mln €"
+    ]
+   ],
+   "bullets": [
+    "4 poziomy połączone prywatną windą",
+    "Strzeżone osiedle willi nad wioską Benahavís",
+    "Prywatny basen, widok na wzgórza i morze"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "/home/claude/lln/ik/img/6.jpg",
+   "lon": -4.645,
+   "lat": 36.56,
+   "area": "Sierrezuela · Mijas",
+   "short": "Sierrezuela",
+   "typ": "Willa",
+   "title": "Jacuzzi na dachu, <em>2000 m² działki</em>",
+   "price": "2,995 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "6"
+    ],
+    [
+     "Powierzchnia",
+     "500 m²"
+    ],
+    [
+     "Działka",
+     "2000 m²"
+    ],
+    [
+     "Cena",
+     "2,995 mln €"
+    ]
+   ],
+   "bullets": [
+    "Podgrzewany basen 14 m, siłownia, kino i sauna",
+    "Osobny budynek gościnny z biurem",
+    "Odnowiona w 2019 r., panele słoneczne"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "/home/claude/lln/ik/img/7.jpg",
+   "lon": -4.9,
+   "lat": 36.53,
+   "area": "Sierra Blanca · Marbella",
+   "short": "Sierra Blanca",
+   "typ": "Willa",
+   "title": "Kilka minut <em>od Złotej Mili</em>",
+   "price": "5,9 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "390 m²"
+    ],
+    [
+     "Tarasy",
+     "200 m²"
+    ],
+    [
+     "Cena",
+     "5,9 mln €"
+    ]
+   ],
+   "bullets": [
+    "5 sypialni z łazienkami, całkowicie odnowiona",
+    "Solarium na dachu z widokiem na morze i góry",
+    "Podgrzewany basen, ogrzewanie podłogowe w całym domu"
+   ]
+  }
+ ],
+ "offs": {
+  "1": [
+   -120,
+   130
+  ],
+  "6": [
+   -150,
+   -110
+  ]
+ }
+}
