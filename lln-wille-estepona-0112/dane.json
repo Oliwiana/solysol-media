@@ -1,0 +1,286 @@
+{
+ "kicker": "LUKSUS · WILLE · ESTEPONA",
+ "title1": "7 luksusowych willi",
+ "title2": "w Esteponie",
+ "subtitle": "Od plaży przy porcie po wzgórza El Paraíso. Od 4,2 do 8,5 mln €.",
+ "fbsub": "Estepona, New Golden Mile, Velerín, El Paraíso, Atalaya. Od 4,2 do 8,5 mln €.",
+ "storysub": "Od 4,2 do 8,5 mln €",
+ "note": "Ceny ofertowe z 01.12.2026, rynek wtórny. Kupujący nie płaci prowizji biura.<br>Do ceny dochodzi ok. 9–11% podatków i opłat.",
+ "contact": "Wyślemy pełne opisy, plany i wszystkie zdjęcia – po polsku. Umówimy prywatne prezentacje na miejscu.",
+ "reel_hook": "Od 4,2 do 8,5 mln €",
+ "reel_imgs": {
+  "1": "/home/claude/lln/img/r1.jpg",
+  "3": "/home/claude/lln/img/r3.jpg",
+  "4": "/home/claude/lln/img/r4.jpg"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "/home/claude/lln/img/1.jpg",
+   "lon": -5.14,
+   "lat": 36.424,
+   "area": "Pierwsza linia · Estepona",
+   "short": "Estepona",
+   "typ": "Willa",
+   "title": "8500 m² <em>nad samym morzem</em>",
+   "price": "8,5 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "6"
+    ],
+    [
+     "Powierzchnia",
+     "952 m²"
+    ],
+    [
+     "Działka",
+     "8500 m²"
+    ],
+    [
+     "Cena",
+     "8,5 mln €"
+    ]
+   ],
+   "bullets": [
+    "Bezpośrednie wyjście na plażę, blisko portu",
+    "Basen 20 × 8 m, jacuzzi z kaskadą i kort tenisowy",
+    "Licencja na 3 kolejne wille na działce"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "/home/claude/lln/img/2.jpg",
+   "lon": -5.105,
+   "lat": 36.44,
+   "area": "New Golden Mile · Estepona",
+   "short": "New Golden Mile",
+   "typ": "Willa",
+   "title": "Furtka <em>prosto na plażę</em>",
+   "price": "4,5 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "371 m²"
+    ],
+    [
+     "Tarasy",
+     "146 m²"
+    ],
+    [
+     "Cena",
+     "4,5 mln €"
+    ]
+   ],
+   "bullets": [
+    "Nowa, narożna działka w pierwszej linii",
+    "Z sypialni głównej widok na Gibraltar i Afrykę",
+    "Winda, kuchnia Bulthaup, ochrona 24 h"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "/home/claude/lln/img/3.jpg",
+   "lon": -5.072,
+   "lat": 36.47,
+   "area": "Velerín · Estepona",
+   "short": "Velerín",
+   "typ": "Willa",
+   "title": "Posiadłość <em>z widokiem na Afrykę</em>",
+   "price": "4,5 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "1070 m²"
+    ],
+    [
+     "Łazienki",
+     "7"
+    ],
+    [
+     "Cena",
+     "4,5 mln €"
+    ]
+   ],
+   "bullets": [
+    "Panorama: morze, Gibraltar, Afryka i góry",
+    "Podgrzewany basen, siłownia, apartament gości",
+    "Własny ogród warzywny i sad"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "/home/claude/lln/img/4.jpg",
+   "lon": -5.045,
+   "lat": 36.461,
+   "area": "El Saladillo · New Golden Mile",
+   "short": "El Saladillo",
+   "typ": "Willa",
+   "title": "Z ogrodu <em>wprost na piasek</em>",
+   "price": "5,75 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "552 m²"
+    ],
+    [
+     "Tarasy",
+     "100 m²"
+    ],
+    [
+     "Cena",
+     "5,75 mln €"
+    ]
+   ],
+   "bullets": [
+    "Pierwsza linia, szerokie plaże z wydmami",
+    "Taras na dachu z jacuzzi i panoramą morza",
+    "Spa z krytym basenem i sauną"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "/home/claude/lln/img/5.jpg",
+   "lon": -5.024,
+   "lat": 36.478,
+   "area": "El Paraíso · Estepona",
+   "short": "El Paraíso",
+   "typ": "Willa",
+   "title": "Prywatna oaza <em>wśród palm</em>",
+   "price": "6,85 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "7"
+    ],
+    [
+     "Powierzchnia",
+     "772 m²"
+    ],
+    [
+     "Łazienki",
+     "8,5"
+    ],
+    [
+     "Cena",
+     "6,85 mln €"
+    ]
+   ],
+   "bullets": [
+    "Pawilon przy basenie do kolacji pod gołym niebem",
+    "Dwa jacuzzi – w ogrodzie i na dachu",
+    "Tropikalny ogród, siłownia, plac zabaw"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "/home/claude/lln/img/6.jpg",
+   "lon": -5.016,
+   "lat": 36.497,
+   "area": "El Paraíso Alto · Estepona",
+   "short": "El Paraíso Alto",
+   "typ": "Willa",
+   "title": "Nowa willa <em>z 2025 roku</em>",
+   "price": "5,2 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "6"
+    ],
+    [
+     "Powierzchnia",
+     "1182 m²"
+    ],
+    [
+     "Tarasy",
+     "347 m²"
+    ],
+    [
+     "Cena",
+     "5,2 mln €"
+    ]
+   ],
+   "bullets": [
+    "Basen infinity z kaskadą",
+    "Siłownia i sauna w części podziemnej",
+    "Blisko pól golfowych i klubu tenisowego"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "/home/claude/lln/img/7.jpg",
+   "lon": -4.998,
+   "lat": 36.482,
+   "area": "Atalaya · Estepona",
+   "short": "Atalaya",
+   "typ": "Willa",
+   "title": "Prywatny resort <em>przy polu golfowym</em>",
+   "price": "4,2 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "6"
+    ],
+    [
+     "Powierzchnia",
+     "750 m²"
+    ],
+    [
+     "Działka",
+     "3000 m²"
+    ],
+    [
+     "Cena",
+     "4,2 mln €"
+    ]
+   ],
+   "bullets": [
+    "Kino domowe, piwniczka na wino, sauna",
+    "Dwa baseny, kort i pole do ćwiczenia golfa",
+    "Osobny dom gościnny z własnym basenem"
+   ]
+  }
+ ],
+ "offs": {
+  "1": [
+   -250,
+   40
+  ],
+  "2": [
+   -300,
+   -40
+  ],
+  "3": [
+   -260,
+   -120
+  ],
+  "4": [
+   -130,
+   -150
+  ],
+  "5": [
+   30,
+   100
+  ],
+  "6": [
+   -60,
+   -130
+  ],
+  "7": [
+   50,
+   -60
+  ]
+ }
+}
