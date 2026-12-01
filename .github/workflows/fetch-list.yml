@@ -1,0 +1,22 @@
+name: fetch-list
+on:
+  workflow_dispatch:
+    inputs:
+      pattern: {description: "URL ze znacznikiem {n} (numer zdjęcia)", required: true}
+      count: {description: "Ile zdjęć (1..N)", required: true}
+      dir: {description: "Katalog docelowy w repo", required: true}
+permissions: {contents: write}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {P: "${{ inputs.pattern }}", N: "${{ inputs.count }}", D: "${{ inputs.dir }}"}
+        run: |
+          mkdir -p "$D"
+          for n in $(seq 1 "$N"); do f=$(printf "%02d" $n); u="${P//\{n\}/$n}"; curl -sfL -o "$D/$f.jpg" "$u" || echo "brak $n"; done
+          ls -la "$D"
+      - run: |
+          git config user.name Oliwiana; git config user.email noreply@solysol.pl
+          git add "${{ inputs.dir }}"; git commit -m "fetch-list ${{ inputs.dir }}" || true
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
