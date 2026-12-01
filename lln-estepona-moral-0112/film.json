@@ -1,0 +1,105 @@
+{
+ "tag": "PIERWSZA LINIA · ESTEPONA",
+ "audio": "/home/claude/solysol-media/_tts/lln-moral-lektor.mp3",
+ "audio_delay": 0.3,
+ "music": "/home/claude/solysol-media/_tts/music-lln-2.mp3",
+ "music_volume": 0.22,
+ "cover": {
+  "photo": "/home/claude/solysol-media/_src/R5513428/04.jpg",
+  "pos": "50% 50%",
+  "kicker": "PIERWSZA LINIA",
+  "title1": "Z ogrodu",
+  "title2": "prosto na piasek",
+  "sub": "Estepona · 850 tys. €"
+ },
+ "scenes": [
+  {
+   "t": "title",
+   "photos": [
+    "/home/claude/solysol-media/_tts/moral-ogrod.mp4"
+   ],
+   "kicker": "PIERWSZA LINIA · ESTEPONA",
+   "title1": "Z ogrodu",
+   "title2": "prosto na piasek",
+   "sub": "Apartament na parterze przy plaży El Moral",
+   "dur": 2.8
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/moral-dron.mp4"
+   ],
+   "label": "PLAŻA EL MORAL",
+   "title": "Pierwsza <em>linia plaży</em>",
+   "dur": 3.76
+  },
+  {
+   "t": "stats",
+   "items": [
+    [
+     "3",
+     "sypialnie"
+    ],
+    [
+     "117",
+     "m² mieszkania"
+    ],
+    [
+     "70",
+     "m² ogrodu"
+    ]
+   ],
+   "kicker": "APARTAMENT NA PARTERZE",
+   "title": "Plus taras <em>27 m²</em>",
+   "dur": 3.4
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/moral-taras.mp4"
+   ],
+   "label": "ZADASZONY TARAS",
+   "title": "Śniadania <em>z widokiem na morze</em>",
+   "dur": 3.32
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_src/R5513428/18.jpg",
+    "/home/claude/solysol-media/_src/R5513428/17.jpg"
+   ],
+   "label": "SYPIALNIA GŁÓWNA",
+   "title": "Wschód słońca <em>z łóżka</em>",
+   "dur": 3.6
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_src/R5513428/09.jpg",
+    "/home/claude/solysol-media/_tts/moral-basen.mp4"
+   ],
+   "label": "SALON I BASEN",
+   "title": "Kominek <em>i basen infinity</em>",
+   "dur": 3.84
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_src/R5513428/34.jpg",
+    "/home/claude/solysol-media/_src/R5513428/32.jpg"
+   ],
+   "label": "PROMENADA",
+   "title": "10 minut rowerem <em>do portu</em>",
+   "dur": 4.16
+  },
+  {
+   "t": "end",
+   "kicker": "ESTEPONA · RYNEK WTÓRNY",
+   "title1": "Apartament",
+   "title2": "w pierwszej linii",
+   "price": "850 000 €",
+   "text": "Napisz do nas – pokażemy go po polsku.",
+   "dur": 6.78
+  }
+ ]
+}
