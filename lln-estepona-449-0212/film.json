@@ -1,0 +1,84 @@
+{
+ "tag": "PIERWSZA LINIA · ESTEPONA",
+ "audio": "/home/claude/solysol-media/_tts/lln-b449-lektor.mp3",
+ "audio_delay": 0.3,
+ "music": "/home/claude/solysol-media/_tts/music-lln-2.mp3",
+ "music_volume": 0.22,
+ "cover": {
+  "photo": "/home/claude/solysol-media/_src/R5408278/16.jpg",
+  "pos": "40% 50%",
+  "kicker": "PIERWSZA LINIA",
+  "title1": "Pierwsza linia",
+  "title2": "poniżej pół miliona",
+  "sub": "Estepona · 449 tys. €"
+ },
+ "scenes": [
+  {
+   "t": "title",
+   "photos": [
+    "/home/claude/solysol-media/_tts/b449-plaza.mp4"
+   ],
+   "kicker": "PIERWSZA LINIA · ESTEPONA",
+   "title1": "Pierwsza linia",
+   "title2": "poniżej pół miliona",
+   "sub": "Apartament na parterze przy plaży",
+   "dur": 4.4
+  },
+  {
+   "t": "stats",
+   "items": [
+    [
+     "3",
+     "sypialnie"
+    ],
+    [
+     "2",
+     "łazienki"
+    ],
+    [
+     "95",
+     "m² zabudowy"
+    ]
+   ],
+   "kicker": "APARTAMENT NA PARTERZE",
+   "title": "Plus taras <em>20 m²</em>",
+   "dur": 3.44
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/b449-taras.mp4"
+   ],
+   "label": "OSZKLONY TARAS",
+   "title": "Kawa z widokiem <em>przez cały rok</em>",
+   "dur": 4.64
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/b449-ogrod.mp4"
+   ],
+   "label": "OGRÓD I BASEN",
+   "title": "Prosto na promenadę <em>i plażę</em>",
+   "dur": 4.32
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/b449-dron.mp4"
+   ],
+   "label": "LOKALIZACJA",
+   "title": "Centrum 10 min, <em>Marbella 25 min</em>",
+   "dur": 4.32
+  },
+  {
+   "t": "end",
+   "kicker": "ESTEPONA · RYNEK WTÓRNY",
+   "title1": "Apartament",
+   "title2": "w pierwszej linii",
+   "price": "449 000 €",
+   "text": "Napisz do nas – pokażemy go po polsku.",
+   "dur": 7.1
+  }
+ ]
+}
