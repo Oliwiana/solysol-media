@@ -4,29 +4,72 @@
  "title1": "Długie życie",
  "title2": "w hiszpańskim słońcu",
  "subtitle": "Najdłuższe życie w UE, dieta z listy UNESCO i 18°C średnio w roku",
- "cover": {"photo": "/home/claude/solysol-media/_photos/commons/marbella-sunset-beach/04.jpg", "pos": "50% 35%", "credit": "Fot. Hernán Piñera / Wikimedia Commons, CC BY-SA 2.0"},
+ "cover": {
+  "photo": "/home/claude/solysol-media/_photos/commons/marbella-sunset-beach/04.jpg",
+  "pos": "50% 35%",
+  "credit": "Fot. Hernán Piñera / Wikimedia Commons, CC BY-SA 2.0"
+ },
  "facts": [
-  {"label": "EUROSTAT · 2023", "title": "Najdłuższe życie <em>w całej UE</em>",
+  {
+   "label": "EUROSTAT · 2023",
+   "title": "Najdłuższe życie <em>w całej UE</em>",
    "text": "Według Eurostatu w 2023 r. Hiszpania miała najwyższą oczekiwaną długość życia w Unii Europejskiej – 84 lata, przy średniej unijnej 81,5 roku. W 2024 r. utrzymała wynik 84 lat i nadal należy do ścisłej czołówki Europy.",
-   "photo": "/home/claude/solysol-media/_photos/commons/estepona-paseo-maritimo/01.jpg", "pos": "50% 55%", "credit": "Fot. Emilio J. Rodríguez Posada / Wikimedia Commons, CC BY-SA 2.0"},
-  {"label": "BLOOMBERG · 2019", "title": "Najzdrowszy <em>kraj świata</em>",
+   "photo": "/home/claude/solysol-media/_photos/commons/estepona-paseo-maritimo/01.jpg",
+   "pos": "50% 55%",
+   "credit": "Fot. Emilio J. Rodríguez Posada / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "label": "BLOOMBERG · 2019",
+   "title": "Najzdrowszy <em>kraj świata</em>",
    "text": "W rankingu Bloomberg Healthiest Country Index 2019 Hiszpania zajęła 1. miejsce spośród 169 krajów – przed Islandią, Japonią i Szwajcarią. Dwa lata wcześniej była szósta. Komentatorzy wskazywali m.in. na kuchnię śródziemnomorską z oliwą.",
-   "photo": "/home/claude/solysol-media/_photos/commons/mercado-de-atarazanas-malaga/01.jpg", "pos": "50% 50%", "credit": "Fot. Rafa Esteve / Wikimedia Commons, CC BY-SA 4.0"},
-  {"label": "PROGNOZA · 2040", "title": "Światowy lider <em>w 2040 r.</em>",
+   "photo": "/home/claude/solysol-media/_photos/commons/mercado-de-atarazanas-malaga/01.jpg",
+   "pos": "50% 50%",
+   "credit": "Fot. Rafa Esteve / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "label": "PROGNOZA · 2040",
+   "title": "Światowy lider <em>w 2040 r.</em>",
    "text": "Naukowcy z instytutu IHME w prognozie opublikowanej w 2018 r. w „The Lancet” przewidzieli, że w 2040 r. to Hiszpanie będą żyć najdłużej na świecie – średnio 85,8 roku. Wyprzedzą Japonię wśród 195 krajów i terytoriów.",
-   "photo": "/home/claude/solysol-media/_photos/commons/marbella-aerial-view/01.jpg", "pos": "50% 50%", "credit": "Fot. Mike McBey / Wikimedia Commons, CC BY 2.0"},
-  {"label": "2025 · 17 038 OSÓB", "title": "Kraj <em>stulatków</em>",
+   "photo": "/home/claude/solysol-media/_photos/commons/malaga-muelle-uno/02.jpg",
+   "pos": "50% 50%",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0"
+  },
+  {
+   "label": "2025 · 17 038 OSÓB",
+   "title": "Kraj <em>stulatków</em>",
    "text": "Według raportu hiszpańskiej rady naukowej CSIC w 2025 r. w Hiszpanii żyło 17 038 osób w wieku 100 lat i więcej. W 1981 r. było ich zaledwie 3021 – ponad pięć razy mniej. Liczba mieszkańców po 65. roku życia przekroczyła 10 mln.",
-   "photo": "/home/claude/solysol-media/_photos/commons/mijas-pueblo/02.jpg", "pos": "50% 60%", "credit": "Fot. Radu0bradu / Wikimedia Commons, CC BY-SA 4.0"},
-  {"label": "UNESCO · 2010", "title": "Dieta z listy <em>UNESCO</em>",
+   "photo": "/home/claude/solysol-media/_photos/commons/mijas-pueblo/02.jpg",
+   "pos": "50% 60%",
+   "credit": "Fot. Radu0bradu / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "label": "UNESCO · 2010",
+   "title": "Dieta z listy <em>UNESCO</em>",
    "text": "W 2010 r. UNESCO wpisało dietę śródziemnomorską na listę niematerialnego dziedzictwa ludzkości – na wniosek Hiszpanii, Grecji, Włoch i Maroka. Liczy się nie tylko to, co na talerzu, ale i wspólne posiłki przy jednym stole.",
-   "photo": "/home/claude/solysol-media/_photos/commons/espeto-sardinas-malaga/03.jpg", "pos": "50% 50%", "credit": "Fot. gildemax / Wikimedia Commons, CC BY-SA 2.5"},
-  {"label": "ANDALUZJA · OLIWA", "title": "Płynne złoto <em>Andaluzji</em>",
+   "photo": "/home/claude/solysol-media/_photos/commons/espeto-sardinas-malaga/03.jpg",
+   "pos": "50% 50%",
+   "credit": "Fot. gildemax / Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "label": "ANDALUZJA · OLIWA",
+   "title": "Płynne złoto <em>Andaluzji</em>",
    "text": "Hiszpania wytwarza ok. 45% oliwy z oliwek na świecie i 70% w Unii Europejskiej – podaje hiszpańskie ministerstwo rolnictwa. Aż 80% krajowej produkcji pochodzi z Andaluzji, czyli regionu, w którym leży Costa del Sol.",
-   "photo": "/home/claude/solysol-media/_photos/commons/olea-europaea-olive-tree-andalusia/02.jpg", "pos": "50% 50%", "credit": "Fot. kallerna / Wikimedia Commons, CC BY-SA 4.0"},
-  {"label": "KLIMAT · 18°C", "title": "Wiosna <em>przez cały rok</em>",
+   "photo": "/home/claude/solysol-media/_photos/commons/olea-europaea-olive-tree-andalusia/02.jpg",
+   "pos": "50% 50%",
+   "credit": "Fot. kallerna / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "label": "KLIMAT · 18°C",
+   "title": "Wiosna <em>przez cały rok</em>",
    "text": "Średnia roczna temperatura w Maladze i Marbelli to ok. 18°C. Według normy WMO z lat 1981–2010 w Marbelli nawet w styczniu w ciągu dnia jest średnio ok. 16°C – idealnie na spacer promenadą, golfa i obiad na tarasie.",
-   "photo": "/home/claude/solysol-media/_photos/commons/marbella-sunset-beach/05.jpg", "pos": "50% 50%", "credit": "Fot. Dave Gonzalez / Wikimedia Commons, CC BY 3.0"}
+   "photo": "/home/claude/solysol-media/_photos/commons/marbella-sunset-beach/05.jpg",
+   "pos": "50% 50%",
+   "credit": "Fot. Dave Gonzalez / Wikimedia Commons, CC BY 3.0"
+  }
  ],
- "end": {"title1": "Zamieszkaj tam,", "title2": "gdzie żyje się dłużej", "text": "Słońce, morze i kuchnia śródziemnomorska na co dzień – pomożemy Ci znaleźć dom na Costa del Sol. Napisz do nas w wiadomości."}
+ "end": {
+  "title1": "Zamieszkaj tam,",
+  "title2": "gdzie żyje się dłużej",
+  "text": "Słońce, morze i kuchnia śródziemnomorska na co dzień – pomożemy Ci znaleźć dom na Costa del Sol. Napisz do nas w wiadomości."
+ }
 }
