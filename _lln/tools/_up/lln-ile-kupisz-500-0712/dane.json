@@ -1,0 +1,278 @@
+{
+ "kicker": "ILE KUPISZ ZA… · 7 MIAST",
+ "title1": "Ile kupisz za…",
+ "title2": "ok. 500 tys. €",
+ "subtitle": "Jeden budżet, 7 miast wybrzeża – od Estepony po Málagę. 7 ofert z rynku wtórnego.",
+ "fbsub": "Estepona, Marbella, Mijas, Fuengirola, Benalmádena, Torremolinos, Málaga – 7 ofert za ok. 500 tys. €.",
+ "storysub": "Jeden budżet – 7 miast wybrzeża",
+ "note": "Ceny ofertowe z 07.12.2026, rynek wtórny. Kupujący nie płaci prowizji biura.<br>Do ceny dochodzi ok. 9–11% podatków i opłat.",
+ "contact": "Podaj swój budżet i wymarzone miasto – wyślemy podobne oferty z pełnymi opisami i zdjęciami. Prowadzimy po polsku – od pierwszej wiadomości po klucze.",
+ "reel_hook": "Jeden budżet – 7 miast wybrzeża",
+ "reel_imgs": {
+  "1": "/home/claude/lln/ik5img/v1.jpg",
+  "2": "/home/claude/lln/ik5img/v2.jpg",
+  "3": "/home/claude/lln/ik5img/v3.jpg",
+  "4": "/home/claude/lln/ik5img/v4.jpg",
+  "5": "/home/claude/lln/ik5img/v5.jpg",
+  "6": "/home/claude/lln/ik5img/v6.jpg",
+  "7": "/home/claude/lln/ik5img/v7.jpg"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "/home/claude/lln/ik5img/1.jpg",
+   "lon": -5.19,
+   "lat": 36.415,
+   "area": "Estepona",
+   "short": "Estepona",
+   "typ": "Penthouse dwupoziomowy",
+   "title": "Taras większy <em>niż mieszkanie</em>",
+   "price": "499 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "3"
+    ],
+    [
+     "Powierzchnia",
+     "125 m²"
+    ],
+    [
+     "Taras",
+     "133 m²"
+    ],
+    [
+     "Cena",
+     "499 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Prywatne solarium na dachu z widokiem na morze i góry",
+    "Ok. 700 m do plaży, zachodnia część Estepony",
+    "Sprzedawany z umeblowaniem, z miejscem w garażu"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "/home/claude/lln/ik5img/2.jpg",
+   "lon": -4.885,
+   "lat": 36.508,
+   "area": "Marbella",
+   "short": "Marbella",
+   "typ": "Penthouse dwupoziomowy",
+   "title": "Dwa poziomy <em>100 m od morza</em>",
+   "price": "520 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "76 m²"
+    ],
+    [
+     "Taras",
+     "20 m²"
+    ],
+    [
+     "Cena",
+     "520 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Taras z widokiem prosto na morze",
+    "Każda sypialnia z własną łazienką",
+    "Budynek z recepcją, basenem i miejscem parkingowym"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "/home/claude/lln/ik5img/3.jpg",
+   "lon": -4.7,
+   "lat": 36.528,
+   "area": "Mijas Costa",
+   "short": "Mijas Costa",
+   "typ": "Penthouse",
+   "title": "Wielkie tarasy <em>przy polu golfowym</em>",
+   "price": "519 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "175 m²"
+    ],
+    [
+     "Taras",
+     "90 m²"
+    ],
+    [
+     "Cena",
+     "519 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Widok na morze, góry i pole golfowe",
+    "Wspólny basen i ogrody, garaż",
+    "Sprzedawany z umeblowaniem"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "/home/claude/lln/ik5img/4.jpg",
+   "lon": -4.622,
+   "lat": 36.54,
+   "area": "Fuengirola",
+   "short": "Fuengirola",
+   "typ": "Apartament",
+   "title": "Pierwsza linia <em>przy promenadzie</em>",
+   "price": "525 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "119 m²"
+    ],
+    [
+     "Taras",
+     "15 m²"
+    ],
+    [
+     "Cena",
+     "525 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Z budynku wychodzisz prosto na plażę",
+    "Zadaszony taras, dwie łazienki, winda",
+    "Kilka minut do centrum i pociągu na lotnisko"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "/home/claude/lln/ik5img/5.jpg",
+   "lon": -4.56,
+   "lat": 36.585,
+   "area": "Benalmádena",
+   "short": "Benalmádena",
+   "typ": "Dom wolnostojący",
+   "title": "Własny dom <em>z prywatnym basenem</em>",
+   "price": "530 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "3"
+    ],
+    [
+     "Powierzchnia",
+     "90 m²"
+    ],
+    [
+     "Łazienki",
+     "2"
+    ],
+    [
+     "Cena",
+     "530 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Prywatny basen, taras do opalania i ogród",
+    "Całkowicie odnowiony, klimatyzacja w całym domu",
+    "Prywatny garaż i komórka, szybki dojazd do autostrady"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "/home/claude/lln/ik5img/6.jpg",
+   "lon": -4.505,
+   "lat": 36.615,
+   "area": "Torremolinos",
+   "short": "Torremolinos",
+   "typ": "Apartament na ostatnim piętrze",
+   "title": "Widok na morze <em>z wysokiego piętra</em>",
+   "price": "484,5 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "3"
+    ],
+    [
+     "Powierzchnia",
+     "118 m²"
+    ],
+    [
+     "Taras",
+     "17 m²"
+    ],
+    [
+     "Cena",
+     "484,5 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Zadaszony taras od południa z widokiem na morze",
+    "Blisko plaży La Carihuela",
+    "Zamknięte osiedle z basenem, garaż"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "/home/claude/lln/ik5img/7.jpg",
+   "lon": -4.4,
+   "lat": 36.71,
+   "area": "Málaga",
+   "short": "Málaga",
+   "typ": "Apartament",
+   "title": "4 sypialnie <em>i 3 łazienki</em>",
+   "price": "539 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "4"
+    ],
+    [
+     "Powierzchnia",
+     "201 m²"
+    ],
+    [
+     "Taras",
+     "35 m²"
+    ],
+    [
+     "Cena",
+     "539 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Salon ok. 35 m², kuchnia 25 m², 3 łazienki",
+    "Taras 35 m² w andaluzyjskim stylu",
+    "Dzielnica Victoria Eugenia – sklepy i usługi pod ręką"
+   ]
+  }
+ ],
+ "offs": {
+  "7": [
+   -190,
+   40
+  ],
+  "6": [
+   40,
+   90
+  ],
+  "5": [
+   30,
+   160
+  ],
+  "1": [
+   40,
+   55
+  ]
+ }
+}
