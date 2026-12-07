@@ -1,0 +1,209 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "rano",
+ "tag": "Poranek na wybrzeżu",
+ "title": "Poranek na wybrzeżu – 07.12",
+ "status": "pending",
+ "created": "2026-12-07T05:49:04Z",
+ "date": "07.12.2026",
+ "publishAt": "2026-12-07T08:00:00+01:00",
+ "why": "6 spraw: prowincja Málaga (Mijas), Málaga, Marbella, cała Hiszpania, Estepona, Andaluzja – relacje IG, FB, strona. UWAGA: w aplikacji tylko podgląd grafik (330 px) – aplikacja ma limit 511 plików (pełny), więc pełne pliki 1080 px (ig-01…08, story-01…08 1080×1920, fb) są w repozytorium: _pending/poranek-20261207/. Żeby wgrać je do aplikacji, trzeba usunąć stare pliki.",
+ "sources": "Diario Sur, 101TV Málaga, Málaga Hoy, Marbella Directo, 101TV, 20 Minutos, Área Costa del Sol, Sud Radio, The Spanish Eye, Junta de Andalucía",
+ "photo": "_photos/commons/malaga-airport-control-tower/03.jpg",
+ "repoFiles": {
+  "dir": "_pending/poranek-20261207",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg",
+   "ig-07.jpg",
+   "ig-08.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg",
+   "story-07.jpg",
+   "story-08.jpg"
+  ]
+ },
+ "items": [
+  {
+   "town": "Prowincja Málaga",
+   "cat": "Pogoda",
+   "title": "Aktualizacja: nocna burza – 66 l w Mijas, samoloty do Faro",
+   "text": "W niedzielę wieczorem AEMET podniósł alert do pomarańczowego – ulewy do 30 l/m² na godzinę i burze. W Sierra de Mijas spadło ponad 66 l/m², najwięcej w Andaluzji, a w Campillos i Coín padał grad. Na lotnisku w Maladze co najmniej 11 samolotów nie mogło wylądować – odesłano je m.in. do Sewilli, Faro i Alicante. W poniedziałek obowiązuje już tylko żółty alert.",
+   "src": "Diario Sur, 101TV Málaga",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/malaga/granizada-campillos-lluvia-valle-guadalhorce-20261206211907-nt.html"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "101TV Málaga",
+     "url": "https://www.101tv.es/malaga/la-tormenta-impide-aterrizar-en-malaga-y-desvia-vuelos-a-sevilla-y-faro/"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "101TV Málaga",
+     "url": "https://www.101tv.es/malaga/vuelca-un-coche-en-la-ma-20-en-plena-alerta-naranja-por-lluvias-en-malaga/"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/06/watch-malaga-yellow-rain-warning-extended-amid-hail-storms-while-snow-blankets-granada/"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "enAndaluz",
+     "url": "https://www.enandaluz.es/sociedad/62912-la-lluvia-activa-el-aviso-amarillo-este-lunes-en-cadiz-y-malaga-con-hasta-15-litros-por-hora/"
+    }
+   ],
+   "photo": "_photos/commons/malaga-airport-control-tower/03.jpg",
+   "credit": "Fot. Montuno / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "town": "Málaga (Campanillas)",
+   "cat": "Kryminalne",
+   "title": "Mówi, że partner wrzucił ją do studni. Zatrzymany",
+   "text": "W Campanillas zatrzymano mężczyznę, który według 23-letniej partnerki pobił ją i wrzucił do studni głębokiej na 6–7 m. Kobieta sama się wydostała, a zdezorientowaną znalazł kierowca w pobliżu autostrady – miała obrażenia głowy i pogryzioną dłoń. Sąd zakazał podejrzanemu zbliżania się do niej na 500 m. Pomoc ofiarom przemocy: tel. 016.",
+   "src": "Málaga Hoy, 101TV Málaga",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/detienen-hombre-arrojo-pareja-pozo-malaga_0_2008674588.html"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "101TV Málaga",
+     "url": "https://www.101tv.es/malaga/detenido-en-malaga-por-arrojar-a-su-pareja-a-un-pozo-de-siete-metros-en-campanillas/"
+    }
+   ],
+   "photo": "_photos/commons/pozo-de-piedra-antiguo/02.jpg",
+   "credit": "Fot. GABIEGUIN / Wikimedia Commons, CC BY-SA 3.0 (zdjęcie ilustracyjne)"
+  },
+  {
+   "town": "Marbella",
+   "cat": "Miasto",
+   "title": "Plan Centro: 5 ulic w centrum do przebudowy",
+   "text": "Ratusz rozpoczął Plan Centro – przebudowę pięciu ulic w centrum, m.in. Ramiro Campos Turmo, Francisco Norte i San Juan Bosco. Pod nawierzchnią powstanie prawie 4 km nowych sieci, w tym pierwsza osobna kanalizacja deszczowa, która ma skończyć z podtopieniami i przykrym zapachem. Pierwszy odcinek potrwa ok. 5 miesięcy, pozostałe ulice ruszą dopiero po lecie 2027 r.",
+   "src": "Diario Sur, Marbella Directo",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/marbella/llega-marbella-plan-centro-renovacion-6500-calles-20261206211142-nt.html"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "Marbella Directo",
+     "url": "https://marbelladirecto.com/el-ayuntamiento-inicia-las-obras-del-plan-centro-que-renovaran-cinco-calles-del-casco-urbano-con-casi-cuatro-kilometros-de-nuevas-redes/"
+    }
+   ],
+   "photo": "_photos/commons/marbella-old-town/01.jpg",
+   "credit": "Fot. Ypsilon from Finland / Wikimedia Commons, CC0"
+  },
+  {
+   "town": "Cała Hiszpania",
+   "cat": "Praca",
+   "title": "Od stycznia emerytura dopiero w wieku 67 lat",
+   "text": "Od 1 stycznia 2027 r. do pełnej emerytury w Hiszpanii trzeba mieć 67 lat, jeśli składki opłacało się krócej niż 38,5 roku. Tak kończy się okres przejściowy rozpoczęty w 2013 r. – w tym roku wiek wynosił 66 lat i 10 miesięcy. Kto ma co najmniej 38,5 roku składek, nadal może odejść w wieku 65 lat. Zmiana dotyczy także Polaków pracujących w Hiszpanii.",
+   "src": "101TV, 20 Minutos",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "101TV",
+     "url": "https://www.101tv.es/espana/la-edad-de-jubilacion-en-espana-sube-hasta-los-67-anos-a-partir-del-1-de-enero-de-2027/"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "20 Minutos / OkDiario (Google News)",
+     "url": "https://news.google.com/rss/search?q=jubilaci%C3%B3n+67+a%C3%B1os+2027"
+    }
+   ],
+   "photo": "_photos/commons/paseo-maritimo-marbella/02.jpg",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0 (zdjęcie ilustracyjne)"
+  },
+  {
+   "town": "Estepona",
+   "cat": "Ludzie",
+   "title": "Urodzony w Esteponie chce być prezydentem Francji",
+   "text": "Juan Branco, francusko-hiszpański prawnik i pisarz, urodził się w 1989 r. w Esteponie. Ogłosił start w wyborach prezydenckich we Francji w 2027 r. – jego program zakłada m.in. referenda o wyjściu z UE i NATO oraz dekryminalizację wszystkich narkotyków. Był w zespole obrońców Juliana Assange’a.",
+   "src": "Área Costa del Sol, Sud Radio",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "Área Costa del Sol",
+     "url": "https://www.areacostadelsol.com/estepona/quien-es-juan-branco-el-abogado-nacido-en-estepona-que-quiere-gobernar-francia-despenalizar-todas-las-drogas-y-salir-de-la-otan/"
+    },
+    {
+     "date": "2025-12-19",
+     "name": "Sud Radio",
+     "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle"
+    },
+    {
+     "date": "2026-12-07",
+     "name": "Wikipedia – Juan Branco",
+     "url": "https://en.wikipedia.org/wiki/Juan_Branco"
+    }
+   ],
+   "photo": "_photos/commons/estepona-old-town/01.jpg",
+   "credit": "Fot. Andalusien Aktuell / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "town": "Andaluzja",
+   "cat": "Woda",
+   "title": "Zbiorniki pełne w prawie 70%. 3 lata temu – ok. 20%",
+   "text": "Andaluzyjskie zbiorniki są wypełnione w ok. 69–70% i mieszczą ponad 8,2 mld m³ wody – wynika z danych Junty z początku grudnia. To ok. 3,1 mld m³ więcej niż rok temu. Jeszcze trzy lata temu, w czasie suszy, poziom spadał do ok. 20%. Dla wybrzeża to spokój przed sezonem – wody dla domów, upraw i turystyki jest wielokrotnie więcej.",
+   "src": "The Spanish Eye, Junta de Andalucía",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/06/andalucias-reservoirs-are-nearly-70-full-after-holding-just-20-three-years-ago/"
+    },
+    {
+     "date": "2026-12",
+     "name": "Vivir Ediciones (dane Junty de Andalucía)",
+     "url": "https://vivirediciones.es/?p=1151219"
+    }
+   ],
+   "photo": "_photos/commons/embalse-de-la-vi-uela/01.jpg",
+   "credit": "Fot. kallerna / Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "igCaption": "Relacje – Poranek na wybrzeżu (8 plansz)",
+ "fbCaption": "☀️ PORANEK NA WYBRZEŻU | 07.12\n\n▪️ PROWINCJA MÁLAGA – Aktualizacja: nocna burza – 66 l w Mijas, samoloty do Faro\nW niedzielę wieczorem AEMET podniósł alert do pomarańczowego – ulewy do 30 l/m² na godzinę i burze. W Sierra de Mijas spadło ponad 66 l/m², najwięcej w Andaluzji, a na lotnisku w Maladze co najmniej 11 samolotów nie mogło wylądować i poleciało m.in. do Sewilli, Faro i Alicante. W poniedziałek obowiązuje już tylko żółty alert – do 15 l/m² na godzinę.\n\n▪️ MÁLAGA (CAMPANILLAS) – Mówi, że partner wrzucił ją do studni. Zatrzymany\nW Campanillas zatrzymano mężczyznę, który według 23-letniej partnerki pobił ją i wrzucił do studni głębokiej na 6–7 m. Kobieta sama się wydostała, a ranną znalazł kierowca w pobliżu autostrady. Sąd zakazał podejrzanemu zbliżania się do niej na 500 m. Pomoc ofiarom przemocy: tel. 016.\n\n▪️ MARBELLA – Plan Centro: 5 ulic w centrum do przebudowy\nRatusz rozpoczął przebudowę pięciu ulic w centrum, m.in. Ramiro Campos Turmo, Francisco Norte i San Juan Bosco. Pod nawierzchnią powstanie prawie 4 km nowych sieci, w tym pierwsza osobna kanalizacja deszczowa przeciw podtopieniom. Pierwszy odcinek potrwa ok. 5 miesięcy, pozostałe ulice ruszą dopiero po lecie 2027 r.\n\n▪️ CAŁA HISZPANIA – Od stycznia emerytura dopiero w wieku 67 lat\nOd 1 stycznia 2027 r. do pełnej emerytury trzeba mieć 67 lat, jeśli składki opłacało się krócej niż 38,5 roku – w 2026 r. było to 66 lat i 10 miesięcy. Kto ma co najmniej 38,5 roku składek, nadal może przejść na emeryturę w wieku 65 lat. Zmiana dotyczy także Polaków pracujących w Hiszpanii.\n\n▪️ ESTEPONA – Urodzony w Esteponie chce być prezydentem Francji\nJuan Branco, francusko-hiszpański prawnik i pisarz, urodził się w 1989 r. w Esteponie. Startuje w wyborach prezydenckich we Francji w 2027 r. z programem, który zakłada m.in. referenda o wyjściu z UE i NATO oraz dekryminalizację narkotyków. Był w zespole obrońców Juliana Assange’a.\n\n▪️ ANDALUZJA – Zbiorniki pełne w prawie 70%. 3 lata temu – ok. 20%\nAndaluzyjskie zbiorniki są wypełnione w ok. 69–70% i mieszczą ponad 8,2 mld m³ wody – o ok. 3,1 mld m³ więcej niż rok temu. Jeszcze trzy lata temu, w czasie suszy, poziom spadał do ok. 20%. Dla wybrzeża to spokój przed sezonem.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacyWHiszpanii\n\nZdjęcia: Montuno (CC BY-SA 2.0), GABIEGUIN (CC BY-SA 3.0), Ypsilon from Finland (CC0), Zarateman (CC0), Andalusien Aktuell (CC BY-SA 4.0), kallerna (CC BY-SA 4.0) / Wikimedia Commons",
+ "igImages": [
+  "img/poranek-20261207/ig-01.jpg",
+  "img/poranek-20261207/ig-02.jpg",
+  "img/poranek-20261207/ig-03.jpg",
+  "img/poranek-20261207/ig-04.jpg",
+  "img/poranek-20261207/ig-05.jpg",
+  "img/poranek-20261207/ig-06.jpg",
+  "img/poranek-20261207/ig-07.jpg",
+  "img/poranek-20261207/ig-08.jpg"
+ ],
+ "storyImages": [
+  "img/poranek-20261207/story-01.jpg",
+  "img/poranek-20261207/story-02.jpg",
+  "img/poranek-20261207/story-03.jpg",
+  "img/poranek-20261207/story-04.jpg",
+  "img/poranek-20261207/story-05.jpg",
+  "img/poranek-20261207/story-06.jpg",
+  "img/poranek-20261207/story-07.jpg",
+  "img/poranek-20261207/story-08.jpg"
+ ],
+ "fbImage": "img/poranek-20261207/fb.jpg"
+}
