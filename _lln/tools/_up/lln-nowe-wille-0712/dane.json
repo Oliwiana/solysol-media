@@ -1,0 +1,266 @@
+{
+ "kicker": "LUKSUS · NOWOŚCI W OFERCIE",
+ "title1": "7 luksusowych willi",
+ "title2": "świeżo w ofercie",
+ "subtitle": "Od Estepony po Sierra Blanca. Od 4,75 do 19,88 mln €.",
+ "fbsub": "Estepona, Benahavís, San Pedro, Marbella. Od 4,75 do 19,88 mln €.",
+ "storysub": "Od 4,75 do 19,88 mln €",
+ "note": "Ceny ofertowe z 07.12.2026, rynek wtórny. Kupujący nie płaci prowizji biura.<br>Do ceny dochodzi ok. 9–11% podatków i opłat.",
+ "contact": "Wyślemy pełne opisy, plany i wszystkie zdjęcia. Prowadzimy po polsku – od pierwszej wiadomości po klucze.",
+ "reel_hook": "Nowe wille od 4,75 do 19,88 mln €",
+ "reel_imgs": {
+  "3": "/home/claude/lln/img/r3.jpg",
+  "4": "/home/claude/lln/img/r4.jpg",
+  "7": "/home/claude/lln/img/r7.jpg"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "/home/claude/lln/img/1.jpg",
+   "lon": -5.12,
+   "lat": 36.43,
+   "area": "Estepona · przy plaży",
+   "short": "Estepona",
+   "typ": "Willa",
+   "title": "Kilka kroków <em>do plaży</em>",
+   "price": "4,75 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "7"
+    ],
+    [
+     "Powierzchnia",
+     "760 m²"
+    ],
+    [
+     "Działka",
+     "2043 m²"
+    ],
+    [
+     "Cena",
+     "4,75 mln €"
+    ]
+   ],
+   "bullets": [
+    "Siedem sypialni z łazienkami i osobny apartament gościnny",
+    "Taras 286 m², solarium i widok na morze",
+    "Winda, ogrzewanie podłogowe, inteligentny dom"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "/home/claude/lln/img/2.jpg",
+   "lon": -5.035,
+   "lat": 36.492,
+   "area": "Los Arqueros · Benahavís",
+   "short": "Los Arqueros",
+   "typ": "Willa",
+   "title": "Pierwsza linia <em>pola golfowego</em>",
+   "price": "5,8 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "791 m²"
+    ],
+    [
+     "Działka",
+     "1918 m²"
+    ],
+    [
+     "Cena",
+     "5,8 mln €"
+    ]
+   ],
+   "bullets": [
+    "Wystawa na południe, widok na morze, góry i green",
+    "Pięć sypialni z łazienkami, winda",
+    "Basen, ogród i 120 m² tarasów"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "/home/claude/lln/img/3.jpg",
+   "lon": -5.005,
+   "lat": 36.468,
+   "area": "Guadalmina Baja · San Pedro",
+   "short": "Guadalmina Baja",
+   "typ": "Willa",
+   "title": "50 metrów <em>od plaży</em>",
+   "price": "9,9 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "1251 m²"
+    ],
+    [
+     "Tarasy",
+     "250 m²"
+    ],
+    [
+     "Cena",
+     "9,9 mln €"
+    ]
+   ],
+   "bullets": [
+    "Strzeżone osiedle z ochroną 24 h",
+    "Basen solny 16 × 8 m i 50 palm w ogrodzie",
+    "Siłownia, sauna, sala bilardowa"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "/home/claude/lln/img/4.jpg",
+   "lon": -4.995,
+   "lat": 36.518,
+   "area": "El Herrojo · Benahavís",
+   "short": "El Herrojo",
+   "typ": "Willa",
+   "title": "Panorama <em>z samego szczytu</em>",
+   "price": "19,88 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "8"
+    ],
+    [
+     "Powierzchnia",
+     "1696 m²"
+    ],
+    [
+     "Łazienki",
+     "9"
+    ],
+    [
+     "Cena",
+     "19,88 mln €"
+    ]
+   ],
+   "bullets": [
+    "Nowa, w bramie strzeżonego osiedla na wzgórzu",
+    "Kryty basen ze spa, kino i siłownia",
+    "Sypialnia główna ponad 70 m², garaż na 8 aut"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "/home/claude/lln/img/5.jpg",
+   "lon": -4.955,
+   "lat": 36.497,
+   "area": "Nueva Andalucía · Marbella",
+   "short": "Nueva Andalucía",
+   "typ": "Willa",
+   "title": "Nowa, <em>właśnie ukończona</em>",
+   "price": "6,95 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "6"
+    ],
+    [
+     "Powierzchnia",
+     "876 m²"
+    ],
+    [
+     "Tarasy",
+     "318 m²"
+    ],
+    [
+     "Cena",
+     "6,95 mln €"
+    ]
+   ],
+   "bullets": [
+    "Basen infinity wśród tropikalnego ogrodu",
+    "Siłownia, sauna, apartament gościnny",
+    "Cicha ślepa uliczka, blisko Puerto Banús"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "/home/claude/lln/img/6.jpg",
+   "lon": -4.92,
+   "lat": 36.505,
+   "area": "Golden Mile · Marbella",
+   "short": "Golden Mile",
+   "typ": "Willa",
+   "title": "Nowoczesna, <em>blisko plaży</em>",
+   "price": "6,5 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "5"
+    ],
+    [
+     "Powierzchnia",
+     "370 m²"
+    ],
+    [
+     "Działka",
+     "503 m²"
+    ],
+    [
+     "Cena",
+     "6,5 mln €"
+    ]
+   ],
+   "bullets": [
+    "Nowa, kilka minut spacerem do plaży",
+    "Taras na dachu z jacuzzi, widok na La Conchę",
+    "Winda, marmur, inteligentny dom"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "/home/claude/lln/img/7.jpg",
+   "lon": -4.902,
+   "lat": 36.53,
+   "area": "Sierra Blanca · Marbella",
+   "short": "Sierra Blanca",
+   "typ": "Willa",
+   "title": "Rezydencja <em>na 4000 m² działki</em>",
+   "price": "17,5 mln €",
+   "stats": [
+    [
+     "Sypialnie",
+     "10"
+    ],
+    [
+     "Powierzchnia",
+     "2000 m²"
+    ],
+    [
+     "Działka",
+     "4000 m²"
+    ],
+    [
+     "Cena",
+     "17,5 mln €"
+    ]
+   ],
+   "bullets": [
+    "Basen 25 m, widok na morze, Gibraltar i Afrykę",
+    "Prywatne kino, spa, apartament dla obsługi",
+    "Garaż na 15 aut, ochrona 24 h"
+   ]
+  }
+ ],
+ "offs": {
+  "1": [
+   -250,
+   -110
+  ],
+  "2": [
+   -250,
+   -70
+  ]
+ }
+}
