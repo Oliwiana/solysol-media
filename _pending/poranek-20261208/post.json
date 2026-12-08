@@ -1,0 +1,195 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "rano",
+ "tag": "Poranek na wybrzeżu",
+ "title": "Poranek na wybrzeżu – 08.12",
+ "status": "pending",
+ "created": "2026-12-08T06:50:00Z",
+ "date": "08.12.2026",
+ "publishAt": "2026-12-08T08:00:00+01:00",
+ "why": "6 spraw: Málaga (El Palo), Benalmádena, Marbella, Andaluzja, Rincón de la Victoria, Mollina – relacje IG, FB, strona. UWAGA: w aplikacji tylko podgląd grafik (330 px) – aplikacja ma limit 511 plików (pełny), więc pełne pliki 1080 px (ig-01…08, story-01…08 1080×1920, fb) są w repozytorium: _pending/poranek-20261208/.",
+ "sources": "Málaga Hoy, Ayuntamiento de Málaga, La Opinión de Málaga, Diario Sur, Junta de Andalucía, 101TV, The Spanish Eye, El Folio",
+ "photo": "_photos/commons/burst-water-pipe-street-flooding/01.jpg",
+ "repoFiles": {
+  "dir": "_pending/poranek-20261208",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg",
+   "ig-07.jpg",
+   "ig-08.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg",
+   "story-07.jpg",
+   "story-08.jpg"
+  ]
+ },
+ "items": [
+  {
+   "town": "Málaga",
+   "cat": "Miasto",
+   "title": "El Palo: pękła rura wodociągów – w domu woda do piersi",
+   "text": "W nocy z niedzieli na poniedziałek, ok. 1:30–2:00, przy Avenida Miraflores w El Palo pękła rura miejskich wodociągów Emasa. Woda zalała kilka domów, w jednym sięgała dorosłym do piersi. To ten sam dom, który zniszczyła ulewa 17 października. Na miejscu byli strażacy i Policía Local, Emasa usunęła awarię.",
+   "src": "Málaga Hoy, Ayuntamiento de Málaga",
+   "sources": [
+    {
+     "date": "2026-12-07",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/casa-belen-zamara-palo-malaga_0_2008681646.html"
+    },
+    {
+     "date": "2026-12-07",
+     "name": "Ayuntamiento de Málaga – Área de Seguridad (wpis na X, cyt. przez Málaga Hoy)",
+     "url": "https://www.malagahoy.es/malaga/casa-belen-zamara-palo-malaga_0_2008681646.html"
+    }
+   ],
+   "photo": "_photos/commons/burst-water-pipe-street-flooding/01.jpg",
+   "credit": "Fot. Sarang / Wikimedia Commons, domena publiczna",
+   "poolId": "_n-malaga-el-palo-pekniecie-rury-emasa-0812"
+  },
+  {
+   "town": "Benalmádena",
+   "cat": "Miasto",
+   "title": "Tívoli: przeskoczyli mur zamkniętego parku, by nagrywać filmy",
+   "text": "W poniedziałek ok. 16:20 kamery zamkniętego parku Tívoli World nagrały dwóch mężczyzn (23 i 24 lata, z Burgos), którzy przeskoczyli boczny mur, by filmować opuszczony teren. Policía Nacional znalazła ich przy diabelskim młynie – skończyło się na wylegitymowaniu i ostrzeżeniu. Według ochrony w ciągu 6–7 lat podobnych wtargnięć było ponad 100.",
+   "src": "Málaga Hoy, La Opinión de Málaga",
+   "sources": [
+    {
+     "date": "2026-12-07",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/jovenes-cuelan-tivoli-puente-grabar_0_2008682454.html"
+    },
+    {
+     "date": "2026-12-07",
+     "name": "La Opinión de Málaga (Google News)",
+     "url": "https://www.laopiniondemalaga.es/"
+    }
+   ],
+   "photo": "_photos/commons/tivoli-world-benalm-dena/06.jpg",
+   "credit": "Fot. Maik Fuhrmann / Wikimedia Commons, CC BY-SA 3.0",
+   "poolId": "_n-benalmadena-tivoli-intruzi-noria-0812"
+  },
+  {
+   "town": "Marbella",
+   "cat": "Miasto",
+   "title": "25 mln € na szybkie naprawy ulic w czterech dzielnicach",
+   "text": "Ratusz ogłosił przetarg na utrzymanie ulic na lata 2027–2030: 25 mln € z IVA, czyli 6,25 mln rocznie, z opcją przedłużenia do 2031. Umowa obejmie Nueva Andalucía, Marbellę Wschód i Zachód oraz Las Chapas – San Pedro ma własny kontrakt do 2028. W zakresie: dziury, chodniki, krawężniki, studzienki i ławki, przy szkołach i ruchliwych ulicach także nocą.",
+   "src": "Diario Sur, Ayuntamiento de Marbella",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/marbella/marbella-invertira-millones-cuatro-anos-plan-mantenimiento-20261205190821-nt.html"
+    }
+   ],
+   "photo": "_photos/commons/marbella-ayuntamiento-plaza/01.jpg",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0",
+   "poolId": "_n-marbella-25-mln-naprawy-dzielnic-2027-2030-0712"
+  },
+  {
+   "town": "Andaluzja",
+   "cat": "Zdrowie",
+   "title": "Szczepienie na grypę bez zapisu – w środę i w sobotę",
+   "text": "W środę 9.12 przeciw grypie szczepią bez wizyty ośrodki zdrowia i consultorios w całej Andaluzji. W sobotę 12.12 działa ponad 40 punktów w centrach handlowych, w Maladze m.in. Carrefour Rosaleda. Szczepionka przysługuje m.in. osobom 60+, przewlekle chorym, dzieciom od 6 do 59 miesięcy, kobietom w ciąży oraz ich domownikom.",
+   "src": "Málaga Hoy, Junta de Andalucía",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/andalucia/vacunacion-gripe-andalucia-40-puntos_0_2008684856.html"
+    },
+    {
+     "date": "2026-12-07",
+     "name": "Junta de Andalucía – komunikat Consejería de Sanidad (cyt. przez Málaga Hoy)",
+     "url": "https://www.juntadeandalucia.es/presidencia/portavoz/220561"
+    }
+   ],
+   "photo": "_photos/commons/influenza-vaccine-syringe-vial/01.jpg",
+   "credit": "Fot. Whispyhistory / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-szczepienia-grypa-bez-zapisu-9-i-12-12-0812"
+  },
+  {
+   "town": "Rincón de la Victoria",
+   "cat": "Pogoda",
+   "title": "Piorun trafił w taras domu – strażacy podparli dach",
+   "text": "Podczas burzy w nocy z niedzieli na poniedziałek piorun uderzył w zadaszenie tarasu domu przy calle Sorolla. Uszkodził dwa filary, groziło zawalenie – strażacy z Rincón i Vélez-Málaga ustawili trzy podpory. Nikt nie ucierpiał. Tej nocy 112 przyjmowało też zgłoszenia o zalanych ulicach, awariach prądu i błocie na drogach.",
+   "src": "Diario Sur, 101TV",
+   "sources": [
+    {
+     "date": "2026-12-07",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/sucesos/rayo-alcanza-terraza-rincon-victoria-bomberos-intervenir-20261207171122-nt.html"
+    },
+    {
+     "date": "2026-12-07",
+     "name": "101TV",
+     "url": "https://www.101tv.es/malaga-provincia/dos-pilares-danados-por-un-rayo-obligan-a-asegurar-de-urgencia-la-cubierta-de-una-terraza-en-rincon-de-la-victoria/"
+    },
+    {
+     "date": "2026-12-07",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/07/watch-lightning-strike-leaves-roof-at-risk-of-collapse-on-costa-del-sol/"
+    }
+   ],
+   "photo": "_photos/commons/lightning-strike-night-town/01.jpg",
+   "credit": "Fot. RahmadHimawan Photography / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-rincon-piorun-taras-3-podpory-0812"
+  },
+  {
+   "town": "Mollina",
+   "cat": "Ludzie",
+   "title": "Pierwsza nagroda loterii – 130 tys. € za los",
+   "text": "Główna nagroda niedzielnego losowania Lotería Nacional na Dzień Konstytucji trafiła m.in. do Molliny pod Antequerą. Numer 46448 – 130 tys. € za jeden décimo – sprzedał punkt przy calle Sacromonte, a także kolektury w Madrycie, Walencji i Ciudad Real. To rozgrzewka przed wielkim losowaniem świątecznym 22 grudnia.",
+   "src": "Diario Sur, El Folio",
+   "sources": [
+    {
+     "date": "2026-12-07",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/interior/cae-mollina-primer-premio-sorteo-extraordinario-lotenia-20261207101928-nt.html"
+    },
+    {
+     "date": "2026-12-06",
+     "name": "El Folio",
+     "url": "https://elfolio.es/loteria-nacional-6-de-diciembre-2026/"
+    }
+   ],
+   "photo": "_photos/commons/administraci-n-de-loter-as/01.jpg",
+   "credit": "Fot. Daniel Capilla / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-mollina-pierwsza-nagroda-loteria-130-tys-0712"
+  }
+ ],
+ "igCaption": "Relacje – Poranek na wybrzeżu (8 plansz)",
+ "fbCaption": "☀️ PORANEK NA WYBRZEŻU | 08.12\n\n▪️ MÁLAGA – El Palo: pękła rura wodociągów – w domu woda do piersi\nW nocy z niedzieli na poniedziałek przy Avenida Miraflores w El Palo pękła rura miejskich wodociągów Emasa i zalała kilka domów. W jednym woda sięgała dorosłym do piersi – to ten sam dom, który zniszczyła ulewa 17 października. Strażacy i Policía Local byli na miejscu, Emasa usunęła awarię.\n\n▪️ BENALMÁDENA – Tívoli: przeskoczyli mur zamkniętego parku, by nagrywać filmy\nW poniedziałek po południu dwóch mężczyzn z Burgos (23 i 24 lata) weszło przez mur do zamkniętego Tívoli World i filmowało opuszczony teren. Policía Nacional znalazła ich przy diabelskim młynie – skończyło się na wylegitymowaniu i ostrzeżeniu. Według ochrony takich wtargnięć było w ostatnich latach ponad 100.\n\n▪️ MARBELLA – 25 mln € na szybkie naprawy ulic w czterech dzielnicach\nRatusz ogłosił przetarg na utrzymanie ulic w latach 2027–2030 – 6,25 mln € rocznie. Obejmie Nueva Andalucía, Marbellę Wschód i Zachód oraz Las Chapas (San Pedro ma osobną umowę). Chodzi o dziury, chodniki, krawężniki, studzienki i ławki, przy szkołach i ruchliwych ulicach także nocą.\n\n▪️ ANDALUZJA – Szczepienie na grypę bez zapisu – w środę i w sobotę\nW środę 9.12 ośrodki zdrowia w całej Andaluzji szczepią przeciw grypie bez wizyty. W sobotę 12.12 działa ponad 40 punktów w centrach handlowych, w Maladze m.in. Carrefour Rosaleda. Szczepionka przysługuje m.in. osobom 60+, przewlekle chorym, małym dzieciom, kobietom w ciąży i ich domownikom.\n\n▪️ RINCÓN DE LA VICTORIA – Piorun trafił w taras domu – strażacy podparli dach\nPodczas nocnej burzy piorun uderzył w zadaszenie tarasu domu przy calle Sorolla i uszkodził dwa filary. Strażacy z Rincón i Vélez-Málaga ustawili trzy podpory, nikt nie ucierpiał.\n\n▪️ MOLLINA – Pierwsza nagroda loterii – 130 tys. € za los\nGłówna nagroda niedzielnego losowania Lotería Nacional na Dzień Konstytucji – numer 46448, 130 tys. € za décimo – trafiła m.in. do kolektury przy calle Sacromonte w Mollinie. To rozgrzewka przed wielkim losowaniem świątecznym 22 grudnia.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacyWHiszpanii\n\nZdjęcia: Daniel Capilla / Wikimedia Commons, CC BY-SA 4.0; Maik Fuhrmann / Wikimedia Commons, CC BY-SA 3.0; RahmadHimawan Photography / Wikimedia Commons, CC BY-SA 4.0; Sarang / Wikimedia Commons, domena publiczna; Whispyhistory / Wikimedia Commons, CC BY-SA 4.0; Zarateman / Wikimedia Commons, CC0",
+ "igImages": [
+  "img/poranek-20261208/ig-01.jpg",
+  "img/poranek-20261208/ig-02.jpg",
+  "img/poranek-20261208/ig-03.jpg",
+  "img/poranek-20261208/ig-04.jpg",
+  "img/poranek-20261208/ig-05.jpg",
+  "img/poranek-20261208/ig-06.jpg",
+  "img/poranek-20261208/ig-07.jpg",
+  "img/poranek-20261208/ig-08.jpg"
+ ],
+ "storyImages": [
+  "img/poranek-20261208/story-01.jpg",
+  "img/poranek-20261208/story-02.jpg",
+  "img/poranek-20261208/story-03.jpg",
+  "img/poranek-20261208/story-04.jpg",
+  "img/poranek-20261208/story-05.jpg",
+  "img/poranek-20261208/story-06.jpg",
+  "img/poranek-20261208/story-07.jpg",
+  "img/poranek-20261208/story-08.jpg"
+ ],
+ "fbImage": "img/poranek-20261208/fb.jpg"
+}
