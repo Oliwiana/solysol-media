@@ -1,0 +1,205 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "rano",
+ "tag": "Poranek na wybrzeżu",
+ "title": "Poranek na wybrzeżu – 09.12",
+ "status": "pending",
+ "created": "2026-12-09T06:50:00Z",
+ "date": "09.12.2026",
+ "publishAt": "2026-12-09T08:00:00+01:00",
+ "why": "6 spraw: Mijas (Las Lagunas), Marbella, Málaga, Torremolinos, San Roque/Manilva, Frigiliana – relacje IG, FB, strona. UWAGA: w aplikacji tylko podgląd grafik (330 px) – aplikacja ma limit 511 plików, więc pełne pliki 1080 px (ig-01…08, story-01…08 1080×1920, fb) są w repozytorium: _pending/poranek-20261209/.",
+ "sources": "Diario Sur, Andalucía Información, Málaga Hoy, The Spanish Eye, Europa Press, Olive Press, Change.org, INE",
+ "photo": "_photos/commons/guardia-civil-patrol-car/02.jpg",
+ "repoFiles": {
+  "dir": "_pending/poranek-20261209",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg",
+   "ig-07.jpg",
+   "ig-08.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg",
+   "story-07.jpg",
+   "story-08.jpg"
+  ]
+ },
+ "items": [
+  {
+   "town": "Mijas",
+   "cat": "Kryminalne",
+   "title": "Las Lagunas: ugodzony nożem na środku ulicy. Sprawca uciekł",
+   "text": "We wtorek rano, w święto, przy calle San Valentín w Las Lagunas (Mijas Costa) mężczyzna został ugodzony nożem w biały dzień. Ranny trafił do szpitala, jest przytomny. Napastnik uciekł – Guardia Civil go szuka. Obaj mieli się znać; ranny nie chciał składać zawiadomienia, ale sprawa toczy się z urzędu. Sąsiedzi są zaniepokojeni.",
+   "src": "Diario Sur, Andalucía Información",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/sucesos/tension-vecinal-lagunas-mijas-tras-apunalar-hombre-20261208140321-nt.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "Andalucía Información",
+     "url": "https://www.andaluciainformacion.es/mijas/guardia-civil-busca-autor-apunalamiento/202612082125503560306.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "Olive Press",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/08/mijas-stabbing-spain-bank-holiday/"
+    }
+   ],
+   "photo": "_photos/commons/guardia-civil-patrol-car/02.jpg",
+   "credit": "Fot. Dickelbers / Wikimedia Commons, CC BY-SA 4.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-mijas-las-lagunas-noz-na-ulicy-poszukiwany-0812"
+  },
+  {
+   "town": "Marbella",
+   "cat": "Apartamenty",
+   "title": "Co trzeci dom za ponad 3 mln € w Hiszpanii – w prowincji Málaga",
+   "text": "Prowincja Málaga ma 32% hiszpańskiej oferty domów droższych niż 3 mln € – więcej mają tylko Baleary (ok. 37%), Madryt 12%. Większość to oś Marbella–Benahavís–Estepona. Od 2020 r. do czerwca 2026 r. sprzedano tu 5738 nieruchomości powyżej 1 mln € za ok. 13,5 mld €. Marbella prowadzi też w modzie na apartamenty sygnowane marką hotelu.",
+   "src": "Málaga Hoy, The Spanish Eye",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/provincia/malaga-copa-tercio-oferta-espanola_0_2008686676.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/08/the-rise-of-branded-residences-in-spain-marbella-leads-the-luxury-trend-but-what-should-buyers-know/"
+    }
+   ],
+   "photo": "_photos/commons/luxury-villa-swimming-pool/01.jpg",
+   "credit": "Fot. Tuantranseo / Wikimedia Commons, CC BY 4.0",
+   "poolId": "_n-malaga-32-proc-domow-powyzej-3-mln-hiszpanii-0812"
+  },
+  {
+   "town": "Málaga",
+   "cat": "Transport",
+   "title": "Aktualizacja: AVE – bilety na 13.12 anulowane, sprzedaż od 17.12",
+   "text": "Renfe, Iryo i Ouigo wstrzymały sprzedaż biletów na szybkie pociągi Madryt–Málaga na 13 grudnia – bez potwierdzenia od zarządcy torów Adif. Kto kupił bilet na ten dzień, dostanie zwrot. Sprzedaż przesunięto na 17 grudnia, a daty otwarcia trasy wciąż nie ma. Jadąc na święta przez Madryt, warto mieć plan B: samolot lub autobus.",
+   "src": "Málaga Hoy, Diario Sur",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/renfe-iryo-ouigo-venta_0_2008688235.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/malaga/renfe-iryo-ouigo-retrasan-diciembre-venta-billetes-20261208185016-nt.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/08/renfe-and-iryo-push-back-madrid-andalucia-train-bookings/"
+    }
+   ],
+   "photo": "_photos/commons/renfe-ave-tren/03.jpg",
+   "credit": "Fot. Carlos Teixidor Cadenas / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-aktualizacja-ave-bilety-na-13-12-anulowane-0912"
+  },
+  {
+   "town": "Torremolinos",
+   "cat": "Sąd",
+   "title": "Zabójstwo z 2023 r.: dziś apelacja od wyroku 24 lat więzienia",
+   "text": "W środę 9 grudnia Sąd Najwyższy Andaluzji (TSJA) rozpatrzy apelację byłego partnera młodej kobiety zabitej w 2023 r. w Torremolinos. Ława przysięgłych jednogłośnie uznała go winnym, sąd w Maladze skazał go na 24 lata za zabójstwo i znęcanie się. Obrona chce łagodniejszej kwalifikacji, prokuratura i rodzina są przeciw.",
+   "src": "Málaga Hoy, Europa Press",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/provincia/revisan-condena-exnovio-paula-asesinato_0_2008686854.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "Europa Press (cyt. przez Málaga Hoy)",
+     "url": "https://www.europapress.es/andalucia/"
+    }
+   ],
+   "photo": "_photos/commons/court-gavel/01.jpg",
+   "credit": "Fot. Blogtrepreneur / Wikimedia Commons, CC BY 2.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-torremolinos-zabojstwo-2023-tsja-apelacja-9-12-0812"
+  },
+  {
+   "town": "San Roque / Manilva",
+   "cat": "Środowisko",
+   "title": "Tankowce na kotwicy przy Sotogrande? Mieszkańcy protestują",
+   "text": "Władze planują wyznaczyć wody naprzeciw La Alcaidesy i Sotogrande – tuż za granicą prowincji Málaga – jako miejsce postoju statków przemysłowych, w tym tankowców. Mieszkańcy, wielu z nich to cudzoziemcy, ostrzegają przed szkodami dla plaż, środowiska i turystyki; działa petycja. Sprawa dotyczy też właścicieli apartamentów w Manilvie i Casares.",
+   "src": "Olive Press, Change.org",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Olive Press",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/08/fury-as-spain-plans-to-park-tankers-off-costa-del-sol-expat-havens/"
+    },
+    {
+     "date": "2026",
+     "name": "Change.org – petycja",
+     "url": "https://www.change.org/p/stop-anchorages-in-sotogrande-la-alcaidesa-no-a-los-fondeaderos"
+    }
+   ],
+   "photo": "_photos/commons/cargo-ship-mediterranean/04.jpg",
+   "credit": "Fot. Farid mernissi / Wikimedia Commons, CC BY-SA 4.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-alcaidesa-sotogrande-kotwicowisko-statkow-protest-0912"
+  },
+  {
+   "town": "Frigiliana",
+   "cat": "Apartamenty",
+   "title": "Co czwarty dom w Frigilianie to już najem turystyczny",
+   "text": "W Frigilianie, 6 km od Nerji, zarejestrowano ponad 800 lokali na najem turystyczny (ponad 4100 miejsc) – ok. 25% wszystkich domów, wynika z danych INE. W 2020 r. było ich ok. 430. To drugi wynik w prowincji po Nerji. Miasteczko ma ok. 3300 mieszkańców; zimą przyjeżdżają emeryci z północy Europy i pracownicy zdalni.",
+   "src": "Málaga Hoy, INE",
+   "sources": [
+    {
+     "date": "2026-12-08",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/provincia/viviendas-turisticas-inundan-frigiliana-cuatro_0_2008664190.html"
+    },
+    {
+     "date": "2026",
+     "name": "INE – Medición del número de viviendas turísticas (dane cytowane w artykule)",
+     "url": "https://www.ine.es/"
+    }
+   ],
+   "photo": "_photos/commons/frigiliana/02.jpg",
+   "credit": "Fot. Jorge Saturno / Wikimedia Commons, CC BY 4.0",
+   "poolId": "_n-frigiliana-co-czwarty-dom-turystyczny-0812"
+  }
+ ],
+ "igCaption": "Relacje – Poranek na wybrzeżu (8 plansz)",
+ "fbCaption": "☀️ PORANEK NA WYBRZEŻU | 09.12\n\n▪️ MIJAS – Las Lagunas: ugodzony nożem na środku ulicy. Sprawca uciekł\nWe wtorek rano przy calle San Valentín w Las Lagunas (Mijas Costa) mężczyzna został ugodzony nożem na środku ulicy. Ranny jest w szpitalu i jest przytomny, a napastnik uciekł – Guardia Civil prowadzi poszukiwania. Obaj mieli się znać; sprawa toczy się z urzędu.\n\n▪️ MARBELLA – Co trzeci dom za ponad 3 mln € w Hiszpanii – w prowincji Málaga\nProwincja Málaga ma 32% hiszpańskiej oferty domów droższych niż 3 mln € – więcej mają tylko Baleary. Większość tej oferty to oś Marbella–Benahavís–Estepona, gdzie od 2020 r. sprzedano 5738 nieruchomości powyżej 1 mln € za ok. 13,5 mld €.\n\n▪️ MÁLAGA – Aktualizacja: AVE – bilety na 13.12 anulowane, sprzedaż od 17.12\nRenfe, Iryo i Ouigo wstrzymały sprzedaż biletów na pociągi Madryt–Málaga na 13 grudnia, a kupujący dostaną zwrot pieniędzy. Sprzedaż przesunięto na 17 grudnia, daty otwarcia trasy wciąż nie ma – jadąc na święta przez Madryt, warto mieć plan B.\n\n▪️ TORREMOLINOS – Zabójstwo z 2023 r.: dziś apelacja od wyroku 24 lat więzienia\nDziś Sąd Najwyższy Andaluzji (TSJA) rozpatrzy apelację byłego partnera młodej kobiety zabitej w 2023 r. w Torremolinos. Sąd w Maladze skazał go na 24 lata więzienia; obrona chce łagodniejszej kwalifikacji, prokuratura i rodzina są przeciw.\n\n▪️ SAN ROQUE / MANILVA – Tankowce na kotwicy przy Sotogrande? Mieszkańcy protestują\nWładze planują wyznaczyć wody naprzeciw La Alcaidesy i Sotogrande jako miejsce postoju statków przemysłowych, w tym tankowców. Mieszkańcy ostrzegają przed szkodami dla plaż i turystyki i zbierają podpisy pod petycją – sprawa dotyczy też Manilvy i Casares.\n\n▪️ FRIGILIANA – Co czwarty dom w Frigilianie to już najem turystyczny\nW Frigilianie, 6 km od Nerji, jest już ponad 800 lokali na najem turystyczny – ok. 25% wszystkich domów, wynika z danych INE. W 2020 r. było ich ok. 430; więcej w prowincji ma tylko Nerja.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacywHiszpanii\n\nZdjęcia: Dickelbers / Wikimedia Commons, CC BY-SA 4.0 (ilustracyjne); Tuantranseo / Wikimedia Commons, CC BY 4.0; Carlos Teixidor Cadenas / Wikimedia Commons, CC BY-SA 4.0; Blogtrepreneur / Wikimedia Commons, CC BY 2.0 (ilustracyjne); Farid mernissi / Wikimedia Commons, CC BY-SA 4.0 (ilustracyjne); Jorge Saturno / Wikimedia Commons, CC BY 4.0",
+ "igImages": [
+  "img/poranek-20261209/ig-01.jpg",
+  "img/poranek-20261209/ig-02.jpg",
+  "img/poranek-20261209/ig-03.jpg",
+  "img/poranek-20261209/ig-04.jpg",
+  "img/poranek-20261209/ig-05.jpg",
+  "img/poranek-20261209/ig-06.jpg",
+  "img/poranek-20261209/ig-07.jpg",
+  "img/poranek-20261209/ig-08.jpg"
+ ],
+ "storyImages": [
+  "img/poranek-20261209/story-01.jpg",
+  "img/poranek-20261209/story-02.jpg",
+  "img/poranek-20261209/story-03.jpg",
+  "img/poranek-20261209/story-04.jpg",
+  "img/poranek-20261209/story-05.jpg",
+  "img/poranek-20261209/story-06.jpg",
+  "img/poranek-20261209/story-07.jpg",
+  "img/poranek-20261209/story-08.jpg"
+ ],
+ "fbImage": "img/poranek-20261209/fb.jpg"
+}
