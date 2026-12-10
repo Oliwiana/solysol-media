@@ -1,0 +1,204 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "rano",
+ "tag": "Poranek na wybrzeżu",
+ "title": "Poranek na wybrzeżu – 10.12",
+ "status": "pending",
+ "created": "2026-12-10T06:55:00Z",
+ "date": "10.12.2026",
+ "publishAt": "2026-12-10T08:00:00+01:00",
+ "why": "6 spraw: Nerja, Málaga, Málaga–Madryt, Marbella, Costa del Sol, Estepona – relacje IG, FB, strona. UWAGA: w aplikacji tylko podgląd grafik (330 px) – aplikacja ma limit 511 plików (zajęte 492), więc pełne pliki 1080 px (ig-01…08, story-01…08 1080×1920, fb) są w repozytorium: _pending/poranek-20261210/.",
+ "sources": "Diario Sur, Ideal, Málaga Hoy, Andalucía Información, The Spanish Eye, The Olive Press, Europa Press, El Día de Córdoba, Cadena SER, El Español, El Periódico de Marbella, Área Costa del Sol, El Español Málaga, Ayuntamiento de Estepona",
+ "photo": "_photos/commons/balaenoptera-physalus-fin-whale/04.jpg",
+ "repoFiles": {
+  "dir": "_pending/poranek-20261210",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg",
+   "ig-07.jpg",
+   "ig-08.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg",
+   "story-07.jpg",
+   "story-08.jpg"
+  ]
+ },
+ "items": [
+  {
+   "town": "Nerja",
+   "cat": "Przyroda",
+   "title": "Płetwal zwyczajny 2 km od plaży Burriana",
+   "text": "Załoga łodzi centrum nurkowego z La Herradury nagrała płetwala zwyczajnego ok. 2 km od plaży Burriana w Nerji, w pobliżu klifów Maro–Cerro Gordo. To największy wieloryb Morza Śródziemnego – dorasta tu do ok. 22 m. Nurkowie apelują: walenie obserwujemy z daleka i nigdy nie płyniemy za nimi łodzią.",
+   "src": "Diario Sur, Ideal",
+   "sources": [
+    {
+     "date": "2026-12-09",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/axarquia/enorme-ballena-deja-ver-apenas-dos-kilometros-20261209180237-nt.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Ideal",
+     "url": "https://www.ideal.es/granada/costa/avistado-rorcual-comun-cerca-costa-herradura-20261209120736-nt.html"
+    }
+   ],
+   "photo": "_photos/commons/balaenoptera-physalus-fin-whale/04.jpg",
+   "credit": "Fot. Aqqa Rosing-Asvid – Visit Greenland / Wikimedia Commons, CC BY 2.0",
+   "poolId": "_n-nerja-pletwal-zwyczajny-2-km-od-burriany-1012"
+  },
+  {
+   "town": "Málaga",
+   "cat": "Sąd",
+   "title": "Chemię 2-latki zamienili na homeopatię. Sąd ich uniewinnił",
+   "text": "Sąd Prowincjonalny w Maladze uniewinnił w apelacji rodziców, którzy w 2022 r. wycofali zgodę na chemioterapię córki chorej na białaczkę i podawali jej homeopatię. W I instancji zostali skazani. Sąd uznał, że wierzyli, iż pomagają dziecku – ale podkreślił, że naukowo uzasadnione było tylko leczenie onkologiczne. Dziewczynka jest wciąż leczona.",
+   "src": "Málaga Hoy, Andalucía Información",
+   "sources": [
+    {
+     "date": "2026-12-09",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/absuelven-padres-malaga-retiraron-quimioterapia_0_2008618549.html"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "Andalucía Información",
+     "url": "https://www.andaluciainformacion.es/malaga/malaga-tribunales/absueltos-dos-padres-abandonar-hija-querer-cambiar-tratamiento-medico-hospital/202612081752053560251.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/09/parents-who-refused-chemotherapy-for-their-two-year-old-daughter-with-leukae"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "The Olive Press",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/09/malaga-parents-chemo-homeopathy-cleared/"
+    }
+   ],
+   "photo": "_photos/commons/ciudad-de-la-justicia-m-laga/01.jpg",
+   "credit": "Fot. Miwipedia / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-malaga-rodzice-homeopatia-zamiast-chemii-uniewinnieni-0912"
+  },
+  {
+   "town": "Málaga – Madryt",
+   "cat": "Transport",
+   "title": "Ryanair lata do kwietnia, AVE na próbach",
+   "text": "Ryanair przedłużył do 4 kwietnia 2027 r. dwa codzienne loty Madryt–Málaga, uruchomione po zamknięciu linii AVE – to 65 tys. dodatkowych miejsc, ceny od 34,90 €. Tymczasem Adif zgodził się na przejazdy próbne bez pasażerów przez naprawiony odcinek pod Urdą. Daty powrotu pociągów wciąż nie ma, bilety najwcześniej od 17.12.",
+   "src": "Europa Press, Diario Sur, Cadena SER",
+   "sources": [
+    {
+     "date": "2026-12-09",
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/noticia-ryanair-amplia-vuelos-madrid-malaga-abril-2027-65000-plazas-adicionales-20261209172019.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/turismo/ryanair-amplia-abril-ruta-conecta-malaga-madrid-20261209183736-nt.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/ryanair-amplia-abril-2027-vuelos_0_2008697166.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "El Día de Córdoba (grupo Joly, jak Málaga Hoy)",
+     "url": "https://www.eldiadecordoba.es/andalucia/adif-autoriza-renfe-ouigo-e_0_2008696847.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Cadena SER",
+     "url": "https://cadenaser.com/andalucia/2026/12/09/adif-autoriza-a-las-operadoras-a-realizar-circulaciones-sin-pasajeros-en-el-tramo-de-urda-radio-cordoba/"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "El Español",
+     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261209/adif-autoriza-renfe-ouigo-iryo-circular-sin-viajeros-tramo-urda-paso-previo-reapertura/1003744488638_0.html"
+    }
+   ],
+   "photo": "_photos/commons/ryanair-boeing-737-engine/02.jpg",
+   "credit": "Fot. Bene Riobó / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-ryanair-madryt-malaga-do-4-04-65-tys-miejsc-1012"
+  },
+  {
+   "town": "Marbella",
+   "cat": "Szkoły",
+   "title": "1,7 mln € na klimatyzację w 15 szkołach",
+   "text": "Ratusz Marbelli ogłosił przetarg na klimatyzację w 15 publicznych szkołach podstawowych – w klasach, bibliotekach, stołówkach i pokojach nauczycieli. Prace za 1,7 mln € mają potrwać 9 miesięcy od podpisania umowy. Na liście są m.in. Antonio Machado, García Lorca, Las Albarizas, Vargas Llosa i José Banús.",
+   "src": "El Periódico de Marbella, Área Costa del Sol",
+   "sources": [
+    {
+     "date": "2026-12-09",
+     "name": "El Periódico de Marbella",
+     "url": "https://www.elperiodicodemarbella.com/climatizaran-15-colegios-publicos-de-marbella/"
+    },
+    {
+     "date": "wcześniej",
+     "name": "Área Costa del Sol (plan klimatyzacji szkół)",
+     "url": "https://www.areacostadelsol.com/marbella/marbella-destinara-casi-5-millones-de-euros-extra-para-climatizar-22-colegios-y-construir-el-punto-limpio-de-san-pedro/"
+    }
+   ],
+   "photo": "_photos/commons/air-conditioner-outdoor-units-building-wall/02.jpg",
+   "credit": "Fot. Shixart1985 / Wikimedia Commons, CC BY 2.0",
+   "poolId": "_n-marbella-klimatyzacja-15-szkol-1-7-mln-0912"
+  },
+  {
+   "town": "Costa del Sol",
+   "cat": "Zdrowie",
+   "title": "Infekcje oddechowe: +21,8% w tydzień",
+   "text": "Według raportu Junty (23–29.11) infekcje dróg oddechowych na Costa del Sol wzrosły w tydzień o 21,8% – najszybciej w prowincji. W samej Maladze to 311 przypadków na 100 tys. mieszkańców, o 20% powyżej średniej andaluzyjskiej. Szczepienie przeciw grypie bez zapisu – m.in. w sobotę 12.12.",
+   "src": "El Español Málaga, The Olive Press",
+   "sources": [
+    {
+     "date": "2026-12-09",
+     "name": "El Español Málaga",
+     "url": "https://www.elespanol.com/malaga/20261209/infecciones-respiratorias-disparan-malaga-capital-alcanza-casos-habitantes/1003744487160_0.html"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "The Olive Press",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/09/flu-cases-soar-across-the-costa-del-sol/"
+    }
+   ],
+   "photo": "_photos/commons/vacuna-gripe/06.jpg",
+   "credit": "Fot. Epolk / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-infekcje-oddechowe-costa-del-sol-21-8-proc-0912"
+  },
+  {
+   "town": "Estepona",
+   "cat": "Miasto",
+   "title": "Nowy asfalt na ok. 20 ulicach",
+   "text": "Estepona realizuje za 1,9 mln € kolejny plan asfaltowania – nowa nawierzchnia na blisko 20 ulicach. Gotowe są już m.in. Camelias, Bahía Azul i calle de la Paz. Przed świętami ekipy mają skończyć avenida de los Reales i calle Segovia, a po świętach – avenida Puerta del Mar i calle Carmen Laforet.",
+   "src": "Ayuntamiento de Estepona, Europa Press",
+   "sources": [
+    {
+     "date": "2026-12-09",
+     "name": "Ayuntamiento de Estepona",
+     "url": "https://ayuntamiento.estepona.es/noticias/el-ayuntamiento-ejecuta-el-vii-plan-municipal-de-asfaltado-en-una-veintena-de-calles-de-estepona"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Europa Press",
+     "url": "https://fotos.europapress.es/fotonoticia/f8019332"
+    }
+   ],
+   "photo": "_photos/commons/ayuntamiento-de-estepona/01.jpg",
+   "credit": "Fot. GabrielMZ24 / Wikimedia Commons, CC BY 4.0",
+   "poolId": "_n-estepona-asfalt-20-ulic-1-9-mln-1012"
+  }
+ ],
+ "igCaption": "Relacje – Poranek na wybrzeżu (8 plansz)",
+ "fbCaption": "☀️ PORANEK NA WYBRZEŻU | 10.12\n\n▪️ NERJA – Płetwal zwyczajny 2 km od plaży Burriana\nZałoga łodzi centrum nurkowego z La Herradury nagrała płetwala zwyczajnego ok. 2 km od plaży Burriana w Nerji, w pobliżu klifów Maro–Cerro Gordo. To największy wieloryb Morza Śródziemnego – dorasta tu do ok. 22 m. Nurkowie apelują, by obserwować walenie z daleka i nigdy nie płynąć za nimi łodzią.\n\n▪️ MÁLAGA – Chemię 2-latki zamienili na homeopatię. Sąd ich uniewinnił\nSąd Prowincjonalny w Maladze uniewinnił w apelacji rodziców, którzy w 2022 r. wycofali zgodę na chemioterapię 2-letniej córki chorej na białaczkę i podawali jej homeopatię – w I instancji zostali skazani. Sąd uznał, że działali w przekonaniu, iż pomagają dziecku, ale podkreślił, że naukowo uzasadnione było leczenie onkologiczne. Dziewczynka jest wciąż leczona.\n\n▪️ MÁLAGA – MADRYT – Ryanair lata do kwietnia, AVE na próbach\nRyanair przedłużył do 4 kwietnia 2027 r. dwa codzienne loty Madryt–Málaga uruchomione po zamknięciu linii AVE – to 65 tys. dodatkowych miejsc, ceny od 34,90 €. Adif zgodził się tymczasem na przejazdy próbne bez pasażerów przez naprawiony odcinek pod Urdą. Daty powrotu pociągów wciąż nie ma, a sprzedaż biletów ruszy najwcześniej 17 grudnia.\n\n▪️ MARBELLA – 1,7 mln € na klimatyzację w 15 szkołach\nRatusz Marbelli ogłosił przetarg na klimatyzację w 15 publicznych szkołach podstawowych – w klasach, bibliotekach, stołówkach i pokojach nauczycieli. Budżet to 1,7 mln €, a prace mają potrwać 9 miesięcy od podpisania umowy. Na liście są m.in. Antonio Machado, García Lorca, Las Albarizas, Vargas Llosa i José Banús.\n\n▪️ COSTA DEL SOL – Infekcje oddechowe: +21,8% w tydzień\nWedług raportu Junty (23–29 listopada) infekcje dróg oddechowych na Costa del Sol wzrosły w tydzień o 21,8% – najszybciej w prowincji. W samej Maladze to 311 przypadków na 100 tys. mieszkańców, o 20% powyżej średniej andaluzyjskiej. Szczepienie przeciw grypie bez zapisu – m.in. w sobotę 12 grudnia.\n\n▪️ ESTEPONA – Nowy asfalt na ok. 20 ulicach\nEstepona realizuje za 1,9 mln € kolejny plan asfaltowania – nowa nawierzchnia na blisko 20 ulicach – gotowe są już m.in. Camelias, Bahía Azul i calle de la Paz. Przed świętami ekipy mają skończyć avenida de los Reales i calle Segovia, a po świętach przyjdzie kolej na avenida Puerta del Mar i calle Carmen Laforet.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacywHiszpanii\n\nZdjęcia: Aqqa Rosing-Asvid – Visit Greenland / Wikimedia Commons, CC BY 2.0; Miwipedia / Wikimedia Commons, CC BY-SA 4.0; Bene Riobó / Wikimedia Commons, CC BY-SA 4.0; Shixart1985 / Wikimedia Commons, CC BY 2.0; Epolk / Wikimedia Commons, CC BY-SA 4.0; GabrielMZ24 / Wikimedia Commons, CC BY 4.0"
+}
