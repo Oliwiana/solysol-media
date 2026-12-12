@@ -1,0 +1,188 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "rano",
+ "tag": "Poranek na wybrzeżu",
+ "title": "Poranek na wybrzeżu – 12.12",
+ "status": "pending",
+ "created": "2026-12-12T05:51:32Z",
+ "date": "12.12.2026",
+ "publishAt": "2026-12-12T08:00:00+01:00",
+ "why": "6 spraw: Granada/Málaga, Málaga–Madryt, Marbella, Málaga (lotnisko), Mijas, Costa del Sol – relacje IG, FB, strona. UWAGA: w aplikacji tylko podgląd grafik (330 px) – aplikacja ma limit 512 plików (zajęte 510), więc pełne pliki 1080 px (ig-01…08, story-01…08 1080×1920, fb) są w repozytorium: _pending/poranek-20261212/.",
+ "sources": "Diario Sur, Europa Press, Málaga Hoy, Malagaes.com, AZ Costa del Sol, InforMálaga (dane SEPE), Cómo va España (dane SEPE), Cuatro de Diciembre, La Opinión de Málaga, elDiario.es Canarias Ahora, The Spanish Eye, Al Sol de la Costa, Diario Sur (dane Idealista)",
+ "photo": "_photos/commons/guardia-civil-patrol-car/03.jpg",
+ "items": [
+  {
+   "town": "Granada / Málaga",
+   "cat": "Kryminalne",
+   "title": "Zabłądzili na motorach. Właściciel finki wycelował w nich strzelbę",
+   "text": "Siedmiu motocyklistów off-road z prowincji Málaga zabłądziło między Gorafe a Fonelas (Granada) i wjechało na nieogrodzony, nieoznakowany teren prywatny. Właściciel wyszedł ze strzelbą, groził im śmiercią i kazał oddać kluczyki oraz pokazać dowody. Nagranie stało się viralem. Guardia Civil prowadzi postępowanie wobec mężczyzny – obowiązuje domniemanie niewinności.",
+   "src": "Diario Sur, Europa Press",
+   "sources": [
+    {
+     "date": "2026-12-10",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/sucesos/encanona-escopeta-grupo-motoristas-malaga-entro-error-20261210200310-nt.html"
+    },
+    {
+     "date": "2026-12-10",
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/andalucia/noticia-investigan-altercado-hombre-armado-motoristas-entraron-error-finca-gorafe-granada-20261210190451.html"
+    },
+    {
+     "date": "2026-12-10",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/investigado-amenazar-muerte-motoristas-malaga_0_2008708238.html"
+    }
+   ],
+   "photo": "_photos/commons/guardia-civil-patrol-car/03.jpg",
+   "credit": "Fot. Contando Estrelas / Wikimedia Commons, CC BY-SA 2.0",
+   "poolId": "_n-gorafe-strzelba-motocyklisci-z-malagi-1112"
+  },
+  {
+   "town": "Málaga – Madryt",
+   "cat": "Transport",
+   "title": "AVE do Madrytu wciąż stoi. Sprzedaż biletów dopiero od 17.12",
+   "text": "Linia dużych prędkości Madryt–Andaluzja jest nieczynna od wypadku pod Urdą (Toledo) 28.10. Renfe, Iryo i Ouigo wstrzymały sprzedaż biletów do czwartku 17.12, a oficjalnej daty wznowienia kursów nie ma – rząd chce zdążyć przed świętami. Hotelarze liczą straty: obłożenie w listopadzie 62%, o prawie 6 pkt mniej niż rok temu. Na święta warto mieć plan B.",
+   "src": "Malagaes.com, AZ Costa del Sol",
+   "sources": [
+    {
+     "date": "2026-12-11",
+     "name": "Malagaes.com",
+     "url": "https://www.malagaes.com/ave-madrid-malaga-turismo-costa-del-sol-ocupacion-diciembre/"
+    },
+    {
+     "date": "2026-12-11",
+     "name": "AZ Costa del Sol",
+     "url": "https://www.azcostadelsol.com/andalucia/andalucia-sigue-esperando-el-ave-y-las-operadoras-retrasan-la-venta-de-billetes-hasta-el-17-de-diciembre/"
+    }
+   ],
+   "photo": "_photos/commons/renfe-ave-tren/02.jpg",
+   "credit": "Fot. dewet / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "town": "Marbella",
+   "cat": "Praca",
+   "title": "Bezrobocie w Marbelli w górę o 199 osób",
+   "text": "Według SEPE w listopadzie w Marbelli przybyło 199 bezrobotnych – jest ich 6714. Wzrost był też w Benalmádenie (+147), Mijas (+119), Torremolinos (+117) i Esteponie (+65). Prowincja Málaga (99 571 osób) jako jedyna w Andaluzji odnotowała wzrost, i to trzeci miesiąc z rzędu. Rok do roku bezrobocie jest jednak o 10,2% niższe.",
+   "src": "InforMálaga, SEPE",
+   "sources": [
+    {
+     "date": "2026-12-10",
+     "name": "InforMálaga (dane SEPE)",
+     "url": "https://informalaga.es/noticias/paro-sube-noviembre-12-18-municipios-provincia-malaga-nerja-uy23s"
+    },
+    {
+     "date": "2026-12-10",
+     "name": "Cómo va España (dane SEPE)",
+     "url": "https://comovaespana.es/como-va/provincia-de-malaga/"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Cuatro de Diciembre",
+     "url": "https://cuatrodediciembre.es/malaga/malaga-paro-sube-noviembre-2026/"
+    }
+   ],
+   "photo": "_photos/commons/ayuntamiento-de-marbella/04.jpg",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0",
+   "poolId": "_n-bezrobocie-listopad-marbella-plus-199-1112"
+  },
+  {
+   "town": "Málaga (lotnisko)",
+   "cat": "Transport",
+   "title": "Alarm dymu w toalecie. Lot do Wiednia lądował awaryjnie w Maladze",
+   "text": "W czwartek samolot Lauda Europe z Gran Canarii do Wiednia awaryjnie wylądował na lotnisku Málaga-Costa del Sol. Alarm dymu włączył czujnik w toalecie – prawdopodobnie palił tam pasażer. Przez chwilę lotnisko działało na jednym pasie, a maszynę przyjęły służby ratunkowe i Guardia Civil. Nikt nie ucierpiał, ruch szybko wrócił do normy.",
+   "src": "Diario Sur, La Opinión de Málaga",
+   "sources": [
+    {
+     "date": "2026-12-10",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/malaga/vuelo-canarias-viena-aterriza-emergencia-malaga-alarma-20261210180304-nt.html"
+    },
+    {
+     "date": "2026-12-10",
+     "name": "La Opinión de Málaga",
+     "url": "https://www.laopiniondemalaga.es/malaga/2026/12/10/aterrizaje-urgencia-malaga-aviso-humo-137370126.html"
+    },
+    {
+     "date": "2026-12-10",
+     "name": "elDiario.es Canarias Ahora",
+     "url": "https://www.eldiario.es/canariasahora/sucesos/vuelo-gran-canaria-viena-aterriza-malaga-posible-humo-cabina_1_13728658.html"
+    }
+   ],
+   "photo": "_photos/commons/malaga-airport-aircraft/01.jpg",
+   "credit": "Fot. Dbx54 / Wikimedia Commons, domena publiczna",
+   "poolId": "_n-lot-gran-canaria-wieden-awaryjnie-malaga-dym-1112"
+  },
+  {
+   "town": "Mijas",
+   "cat": "Miasto",
+   "title": "12 tys. sosen pod ochroną przed korowódką. Uwaga na psy",
+   "text": "Ratusz Mijas rozpoczął zabiegi na ok. 12 tys. miejskich sosen przeciw korowódce sosnówce. Gąsienice tego motyla mają parzące włoski – groźne dla ludzi, a szczególnie dla psów, które chwytają je pyskiem. Na spacerach warto omijać sosny z białymi oprzędami i gąsienice idące „w korowodzie”. Po kontakcie psa z gąsienicą – od razu do weterynarza.",
+   "src": "The Spanish Eye, Al Sol de la Costa",
+   "sources": [
+    {
+     "date": "2026-12-11",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/11/mijas-treats-12000-pine-trees-to-combat-deadly-processionary-caterpillars/"
+    },
+    {
+     "date": "2026-12-11",
+     "name": "Al Sol de la Costa",
+     "url": "https://alsoldelacosta.com/el-ayuntamiento-de-mijas-trata-12-000-pinos-en-todo-el-municipio-para-prevenir-la-proliferacion-de-la-oruga-procesionaria/"
+    }
+   ],
+   "photo": "_photos/commons/pine-processionary-caterpillar-nest/05.jpg",
+   "credit": "Fot. Kolforn / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-mijas-12-tys-sosen-korowodka-1112"
+  },
+  {
+   "town": "Costa del Sol",
+   "cat": "Apartamenty",
+   "title": "Agenci: „absurdalne” ceny sprzedających psują rynek",
+   "text": "Agenci z Costa del Sol ostrzegają, że coraz więcej właścicieli żąda za domy i apartamenty cen oderwanych od rynku, co wydłuża sprzedaż. Dane to potwierdzają: według Idealisty w III kwartale 11% ofert w prowincji Málaga potaniało, średnio o 44 tys. €. Dla kupujących to argument w negocjacjach – zawyżona oferta często potem tanieje.",
+   "src": "The Spanish Eye, Diario Sur",
+   "sources": [
+    {
+     "date": "2026-12-11",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/11/exc-estate-agents-on-the-costa-del-sol-warn-ridiculous-prices-are-distorting-the-market/"
+    },
+    {
+     "date": "2026-12-09",
+     "name": "Diario Sur (dane Idealista)",
+     "url": "https://www.diariosur.es/malaga/diez-viviendas-venta-malaga-bajar-precio-20261209132710-nt.html"
+    }
+   ],
+   "photo": "_photos/commons/marbella-apartment-buildings/06.jpg",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0",
+   "poolId": "_n-costa-del-sol-agenci-zawyzone-ceny-1212"
+  }
+ ],
+ "igCaption": "Relacje – Poranek na wybrzeżu (8 plansz)",
+ "fbCaption": "☀️ PORANEK NA WYBRZEŻU | 12.12\n\n▪️ GRANADA / MÁLAGA – Zabłądzili na motorach. Właściciel finki wycelował w nich strzelbę\nSiedmiu motocyklistów off-road z prowincji Málaga zabłądziło między Gorafe a Fonelas (Granada) i wjechało na nieogrodzony, nieoznakowany teren prywatny. Właściciel wyszedł ze strzelbą, groził im śmiercią i kazał oddać kluczyki. Guardia Civil prowadzi postępowanie wobec mężczyzny – obowiązuje domniemanie niewinności.\n\n▪️ MÁLAGA – MADRYT – AVE do Madrytu wciąż stoi\nLinia dużych prędkości Madryt–Andaluzja jest nieczynna od wypadku pod Urdą 28.10, a Renfe, Iryo i Ouigo wstrzymały sprzedaż biletów do 17.12. Oficjalnej daty wznowienia kursów nie ma – rząd chce zdążyć przed świętami, więc warto mieć plan B.\n\n▪️ MARBELLA – Bezrobocie w górę o 199 osób\nWedług SEPE w listopadzie w Marbelli przybyło 199 bezrobotnych (razem 6714), wzrosty były też w Benalmádenie, Mijas, Torremolinos i Esteponie. Prowincja Málaga jako jedyna w Andaluzji odnotowała wzrost, choć rok do roku bezrobocie jest o 10,2% niższe.\n\n▪️ MÁLAGA – Alarm dymu w toalecie – lot do Wiednia lądował w Maladze\nSamolot z Gran Canarii do Wiednia awaryjnie wylądował w czwartek na lotnisku Málaga-Costa del Sol, gdy czujnik w toalecie wykrył dym – prawdopodobnie palił tam pasażer. Nikt nie ucierpiał, a ruch szybko wrócił do normy.\n\n▪️ MIJAS – 12 tys. sosen pod ochroną przed korowódką\nRatusz Mijas rozpoczął zabiegi na ok. 12 tys. miejskich sosen przeciw korowódce sosnówce. Parzące włoski gąsienic są groźne zwłaszcza dla psów – na spacerach omijajcie sosny z białymi oprzędami.\n\n▪️ COSTA DEL SOL – Agenci: „absurdalne” ceny psują rynek\nAgenci ostrzegają, że coraz więcej właścicieli żąda za domy i apartamenty cen oderwanych od rynku. Według Idealisty w III kwartale 11% ofert w prowincji Málaga potaniało, średnio o 44 tys. € – to argument w negocjacjach.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacyWHiszpanii\n\nZdjęcia: Fot. Contando Estrelas / Wikimedia Commons, CC BY-SA 2.0; Fot. dewet / Wikimedia Commons, CC BY-SA 2.0; Fot. Zarateman / Wikimedia Commons, CC0; Fot. Dbx54 / Wikimedia Commons, domena publiczna; Fot. Kolforn / Wikimedia Commons, CC BY-SA 4.0",
+ "repoFiles": {
+  "dir": "_pending/poranek-20261212",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg",
+   "ig-07.jpg",
+   "ig-08.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg",
+   "story-07.jpg",
+   "story-08.jpg"
+  ]
+ }
+}
