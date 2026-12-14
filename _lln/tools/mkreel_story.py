@@ -16,7 +16,7 @@ from pathlib import Path
 D = json.load(open(sys.argv[1])); OUT = Path(sys.argv[2]).resolve(); OUT.mkdir(parents=True, exist_ok=True)
 TMP = OUT / "st_tmp"; TMP.mkdir(exist_ok=True)
 ROOT = Path(__file__).resolve().parent
-NAVY = "#0f1a33"; ACC = "#e8a04e"; INK = "#f3efe6"; MUTED = "#9aa6bf"; FPS = 30; XF = 0.25
+NAVY = "#0f1a33"; ACC = "#e8a04e"; INK = "#f3efe6"; MUTED = "#9aa6bf"; FPS = 30; XF = D.get("xf", 0.25)
 FONTS = "".join(f'<link rel="stylesheet" href="file:///home/claude/tools/node_modules/@fontsource/{p}">' for p in [
     "cormorant-garamond/500.css", "cormorant-garamond/500-italic.css", "cormorant-garamond/600.css", "jost/300.css", "jost/400.css", "jost/500.css", "jetbrains-mono/400.css", "jetbrains-mono/500.css"])
 CSS = f"""*{{margin:0;padding:0;box-sizing:border-box}} body{{width:1080px;height:1920px;color:{INK};font-family:Jost;overflow:hidden;position:relative}}
@@ -98,6 +98,7 @@ for si, s in enumerate(SC):
             e = 1 - (1 - f / n) ** 3; rows = ""
             for i, (v, lab) in enumerate(s["items"]):
                 try:
+                    if v.isdigit() and 1800 <= int(v) <= 2100: raise ValueError
                     tv = float(v.replace(",", ".").replace(" ", "")); cur = tv * e
                     show = (f"{cur:.1f}".replace(".", ",") if "," in v else f"{int(round(cur)):,}".replace(",", " "))
                 except ValueError:
@@ -171,7 +172,7 @@ ins = []; [ins.extend(["-i", str(p)]) for p, _ in parts]
 fc = []; last = "[0:v]"; off = 0
 for i in range(1, len(parts)):
     off += parts[i - 1][1] - XF; o = f"[x{i}]"
-    fc.append(f"{last}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.2f}{o}"); last = o
+    fc.append(f"{last}[{i}:v]xfade=transition={SC[i].get('tr', 'fade') if i < len(SC) else 'fade'}:duration={XF}:offset={off:.2f}{o}"); last = o
 total = off + parts[-1][1]
 AUD = ["-f", "lavfi", "-t", str(total), "-i", "anullsrc=r=44100:cl=stereo"]; AF = ""
 NP = len(parts)

@@ -1,0 +1,168 @@
+{
+ "tag": "CO SIĘ DZIEJE · 51. TYDZIEŃ",
+ "audio": "/home/claude/solysol-media/_tts/lln-csd51-lektor.mp3",
+ "audio_delay": 0.3,
+ "music": "/home/claude/solysol-media/_tts/music-lln-2.mp3",
+ "music_volume": 0.22,
+ "xf": 0.4,
+ "cover": {
+  "photo": "/home/claude/lln/csd/src/marbella-aerial-view_01.jpg",
+  "pos": "50% 50%",
+  "kicker": "6 DOBRYCH WIADOMOŚCI",
+  "title1": "Co się dzieje",
+  "title2": "na Costa del Sol",
+  "sub": "51. tydzień"
+ },
+ "scenes": [
+  {
+   "t": "title",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-aerial.mp4"
+   ],
+   "kicker": "6 DOBRYCH WIADOMOŚCI",
+   "title1": "Co się dzieje",
+   "title2": "na Costa del Sol",
+   "sub": "Jeden tydzień, sześć newsów",
+   "dur": 4.08
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-aerial.mp4"
+   ],
+   "vz": 1.5,
+   "vy": 0.7,
+   "label": "MARBELLA · 21 GRUDNIA",
+   "title": "Hotelowa legenda <em>wraca</em>",
+   "dur": 3.44,
+   "tr": "slideleft"
+  },
+  {
+   "t": "stats",
+   "kicker": "PIERWSZY HOTEL GRAN LUJO WYBRZEŻA",
+   "title": "W <em>liczbach</em>",
+   "items": [
+    [
+     "1964",
+     "rok otwarcia hotelu"
+    ],
+    [
+     "178",
+     "apartamentów"
+    ],
+    [
+     "14",
+     "z prywatnym basenem"
+    ]
+   ],
+   "dur": 3.84,
+   "tr": "circleopen"
+  },
+  {
+   "t": "counter",
+   "from": 0,
+   "to": 50,
+   "prefix": "",
+   "suffix": " mln €",
+   "label": "REMONT",
+   "title": "Ponad <em>50 mln €</em>",
+   "photo": "/home/claude/lln/csd/src/la-concha-marbella_01.jpg",
+   "dur": 5.84,
+   "tr": "wipeup"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-airport.mp4"
+   ],
+   "label": "LOTNISKO W MALADZE",
+   "title": "1,86 mln <em>w listopadzie</em>",
+   "dur": 4.32,
+   "tr": "smoothleft"
+  },
+  {
+   "t": "counter",
+   "from": 20,
+   "to": 26.69,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " mln",
+   "label": "PASAŻEROWIE · STYCZEŃ–LISTOPAD",
+   "title": "O krok <em>od rekordu</em>",
+   "photo": "/home/claude/lln/csd/src/airbus-malaga-airport_06.jpg",
+   "dur": 3.92,
+   "tr": "zoomin"
+  },
+  {
+   "t": "map",
+   "lon": -5.046,
+   "lat": 36.524,
+   "name": "Benahavís",
+   "sub": "Oficjalnie gmina turystyczna Andaluzji",
+   "dur": 2.48,
+   "tr": "radial"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-benahavis.mp4"
+   ],
+   "label": "BENAHAVÍS",
+   "title": "Gmina <em>turystyczna</em>",
+   "dur": 2.16,
+   "tr": "slideup"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-estepona.mp4"
+   ],
+   "label": "ESTEPONA · DO 28.03.2027",
+   "title": "6 obrazów <em>El Greca</em>",
+   "dur": 3.92,
+   "tr": "circlecrop"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-concha.mp4"
+   ],
+   "label": "NUEVA ANDALUCÍA",
+   "title": "Nowy stadion <em>pod La Conchą</em>",
+   "dur": 2.4,
+   "tr": "smoothup"
+  },
+  {
+   "t": "counter",
+   "from": 0,
+   "to": 65,
+   "prefix": "",
+   "suffix": "%",
+   "label": "STAN BUDOWY STADIONU",
+   "title": "Gotowy <em>w 65%</em>",
+   "photo": "/home/claude/lln/csd/src/la-concha-marbella_01.jpg",
+   "dur": 2.56,
+   "tr": "pixelize"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/solysol-media/_tts/csd-snow.mp4"
+   ],
+   "label": "ESTEPONA · 21.12, 16:00–20:00",
+   "title": "Śnieg <em>na Costa del Sol</em>",
+   "dur": 7.44,
+   "tr": "fadewhite"
+  },
+  {
+   "t": "end",
+   "kicker": "LLN MARBELLA · CO SIĘ DZIEJE",
+   "title1": "Który news",
+   "title2": "najlepszy?",
+   "text": "Napisz w komentarzu – co tydzień nowe wiadomości z wybrzeża.",
+   "price": "",
+   "dur": 4.6,
+   "tr": "dissolve"
+  }
+ ]
+}
