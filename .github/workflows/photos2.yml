@@ -1,0 +1,23 @@
+name: Zdjęcia – Commons 2 (kategorie)
+on:
+  workflow_dispatch:
+    inputs:
+      query: { description: "Category:X || szukaj", required: true }
+      count: { description: "Ile na zapytanie", required: false, default: "12" }
+      out: { description: "Folder", required: false, default: "_photos/c2" }
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: python3 _tools/commons2.py "${{ github.event.inputs.query }}" "${{ github.event.inputs.count }}" "${{ github.event.inputs.out }}"
+      - run: |
+          git config user.name Oliwiana; git config user.email noreply@solysol.pl
+          git add "${{ github.event.inputs.out }}"
+          git diff --cached --quiet && exit 0
+          git commit -qm "zdjęcia c2"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done
