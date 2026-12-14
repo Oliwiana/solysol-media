@@ -12,7 +12,9 @@ def get(params):
     return {}
 def titles_for(q):
     if q.startswith("Category:"):
-        d = get({"action":"query","format":"json","list":"categorymembers","cmtitle":q,"cmtype":"file","cmlimit":200})
+        d = get({"action":"query","format":"json","list":"categorymembers","cmtitle":q,"cmtype":"file","cmlimit":500})
+        sc = get({"action":"query","format":"json","list":"categorymembers","cmtitle":q,"cmtype":"subcat","cmlimit":200})
+        print("SUBCATS", q, [m["title"] for m in sc.get("query",{}).get("categorymembers",[])])
         return [m["title"] for m in d.get("query",{}).get("categorymembers",[])]
     d = get({"action":"query","format":"json","list":"search","srsearch":q,"srnamespace":6,"srlimit":60})
     return [m["title"] for m in d.get("query",{}).get("search",[])]
