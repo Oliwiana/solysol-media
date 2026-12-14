@@ -1,0 +1,146 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "wieczor",
+ "tag": "Wieczór na wybrzeżu",
+ "title": "Wieczór na wybrzeżu – 14.12",
+ "status": "pending",
+ "created": "2026-12-14T16:45:31Z",
+ "date": "14.12.2026",
+ "publishAt": "2026-12-14T19:00:00+01:00",
+ "why": "4 sprawy: Marbella, Madryt–Andaluzja (AVE), Málaga, Benalmádena – relacje IG, FB, strona. UWAGA: aplikacja ma limit 512 plików (zajęte 510), więc w aplikacji są tylko podglądy grafik; pełne pliki 1080 px (ig-01…06, story-01…06 1080×1920, fb) są w repozytorium: _pending/wieczor-20261214/",
+ "sources": "Marbella Directo, Málaga Hoy, Diario Sur, The Spanish Eye, El País, El Confidencial, The Olive Press, Ayuntamiento de Málaga, 101TV, Ayuntamiento de Benalmádena",
+ "photo": "_photos/commons/polic-a-nacional-spain-car/04.jpg",
+ "repoFiles": {
+  "dir": "_pending/wieczor-20261214",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg"
+  ]
+ },
+ "items": [
+  {
+   "town": "Marbella",
+   "cat": "Kryminalne",
+   "title": "„Telecoca” w porcie: broń, tłumik i 2000 balonów",
+   "text": "Policja Narodowa zlikwidowała punkt handlu narkotykami działający w apartamencie w Puerto Deportivo w Marbelli. Kokainę, marihuanę i haszysz sprzedawano na miejscu i z dowozem na motocyklu. W lokalu znaleziono 4 sztuki broni palnej, tłumik, amunicję, ok. 3000 € w gotówce, 5 butli gazu rozweselającego i ponad 2000 balonów. 3 osoby zatrzymano, 2 trafiły do aresztu.",
+   "src": "Marbella Directo, Málaga Hoy, Diario Sur",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "name": "Marbella Directo",
+     "url": "https://marbelladirecto.com/hallan-armas-de-fuego-durante-la-desarticulacion-de-un-entramado-de-venta-de-droga-en-el-puerto-deportivo-de-marbella/"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/malaga/armas-fuego-droga-gas-risa-puerto-deportivo-marbella_0_2008734832.html"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/sucesos/hallan-armas-fuego-tras-caer-red-venta-20261214123049-nt.html"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/12/14/cocaine-takeaway-gang-busted-in-marbella-marina-police-seize-guns-silencer-and-more/"
+    }
+   ],
+   "photo": "_photos/commons/polic-a-nacional-spain-car/04.jpg",
+   "credit": "Fot. Dickelbers / Wikimedia Commons, CC BY-SA 3.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-marbella-telecoca-port-bron-tlumik-1412"
+  },
+  {
+   "town": "Madryt – Andaluzja",
+   "cat": "Transport",
+   "title": "Aktualizacja: AVE – maszyniści akceptują naprawy, bilety od 17.12",
+   "text": "Związek maszynistów po przejazdach próbnych uznał naprawy na linii dużych prędkości Madryt–Andaluzja za wystarczające – w miejscu wypadku pod Urdą zostaje limit 160 km/h. Renfe, Iryo i Ouigo sprzedają już bilety na kursy od czwartku 17.12, ale Adif nie wydał jeszcze zgody na ruch. Planujesz świąteczny wyjazd pociągiem – śledź komunikaty przewoźnika.",
+   "src": "El País, El Confidencial",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "name": "El País",
+     "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "El Confidencial",
+     "url": "https://www.elconfidencial.com/espana/2026-12-14/ave-madrid-sevilla-reapertura-hoy-1qrt_4483732/"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "The Olive Press",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/14/madrid-andalucia-trains-track-anomalies/"
+    }
+   ],
+   "photo": "_photos/commons/renfe-ave-tren/06.jpg",
+   "credit": "Fot. Usinex / Wikimedia Commons, CC BY-SA 4.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-aktualizacja-ave-maszynisci-bilety-17-12-1412"
+  },
+  {
+   "town": "Málaga",
+   "cat": "Transport",
+   "title": "Taksówki droższe w 2027: z lotniska co najmniej 19 €",
+   "text": "Komisja ds. mobilności ratusza Malagi przyjęła taryfy taxi na 2027 r. Kursy dzienne w dni robocze podrożeją o 4,5%, a nocne, świąteczne i dopłaty – o 3,5%. Minimalna opłata wyniesie 4,82 €, kilometr 1,10 €. Kurs z lotniska to co najmniej 19,06 € w dzień i 26,70 € w weekendową noc. Stawki muszą jeszcze przyjąć rada miasta i Junta.",
+   "src": "Ayuntamiento de Málaga, Diario Sur, 101TV",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "name": "Ayuntamiento de Málaga (komunikat)",
+     "url": "https://www.malaga.eu/visorcontenido/ANUDocumentDisplayer/180501/COMUNICADO.pdf"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/malaga-capital/taxi-malaga-mas-caro-2027-subidas-nuevos-criterios-equipaje-20261214123214-nt.html"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "101TV",
+     "url": "https://www.101tv.es/malaga/el-precio-de-los-taxis-sube-en-malaga-para-2027-tarifas-por-horario-aeropuerto-y-suplementos/"
+    }
+   ],
+   "photo": "_photos/commons/taxi-barcelona-seat/02.jpg",
+   "credit": "Fot. Juan Carlos Sánchez / Wikimedia Commons, CC BY 2.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-malaga-taksowki-2027-drozej-1412"
+  },
+  {
+   "town": "Benalmádena",
+   "cat": "Miasto",
+   "title": "5,8 mln € za stare wywłaszczenia, w tym 1 mln odsetek",
+   "text": "Ratusz Benalmádeny musi w tym roku wydać ok. 5,8 mln € na dwa dawne wywłaszczenia gruntów. Za działkę La Fabriquilla przy avenida de Las Palmeras sąd wycenił odszkodowanie na 3,06 mln €, do tego 947 tys. € odsetek liczonych od 2016 r. Za teren przy avenida Gamonal gmina zapłaciła już 1,72 mln € i 100 tys. € odsetek. Według ratusza tych pieniędzy zabraknie na nowe inwestycje.",
+   "src": "Ayuntamiento de Benalmádena, Diario Sur",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "name": "Ayuntamiento de Benalmádena",
+     "url": "https://www.benalmadena.es/noticias/N13678/El-Ayuntamiento-afronta-en-2026-cerca-de-seis-millones-de-euros-en-expropiaciones-e-intereses-derivados-de-expedientes-urbansticos-de-gobiernos-anteriores.html"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/costadelsol/benalmadena-pagar-millones-expropiaciones-intereses-anteriores-proyectos-20261214163800-nt.html"
+    }
+   ],
+   "photo": "_photos/commons/arroyo-de-la-miel-benalm-dena/04.jpg",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0",
+   "poolId": "_n-benalmadena-6-mln-wywlaszczenia-odsetki-1412"
+  }
+ ],
+ "igCaption": "Relacje – Wieczór na wybrzeżu (6 plansz)",
+ "fbCaption": "🌙 WIECZÓR NA WYBRZEŻU | 14.12\n\n▪️ MARBELLA – „Telecoca” w porcie: broń, tłumik i 2000 balonów\nPolicja Narodowa zlikwidowała punkt handlu narkotykami w apartamencie w Puerto Deportivo w Marbelli – kokainę, marihuanę i haszysz sprzedawano na miejscu i z dowozem na motocyklu. W lokalu znaleziono 4 sztuki broni palnej, tłumik, amunicję, ok. 3000 € oraz ponad 2000 balonów do gazu rozweselającego. 3 osoby zatrzymano, 2 trafiły do aresztu.\n\n▪️ MADRYT – ANDALUZJA – Aktualizacja: AVE – maszyniści akceptują naprawy, bilety od 17.12\nMaszyniści po przejazdach próbnych uznali naprawy na linii dużych prędkości za wystarczające, a Renfe, Iryo i Ouigo sprzedają już bilety na kursy od czwartku 17.12. Adif nie wydał jednak jeszcze zgody na ruch – kto planuje świąteczny wyjazd pociągiem, powinien śledzić komunikaty przewoźnika.\n\n▪️ MÁLAGA – Taksówki droższe w 2027: z lotniska co najmniej 19 €\nKomisja ds. mobilności ratusza przyjęła taryfy taxi na 2027 r.: kursy dzienne w dni robocze podrożeją o 4,5%, nocne i świąteczne o 3,5%. Kurs z lotniska będzie kosztował co najmniej 19,06 € w dzień i 26,70 € w weekendową noc. Stawki muszą jeszcze przyjąć rada miasta i Junta.\n\n▪️ BENALMÁDENA – 5,8 mln € za stare wywłaszczenia, w tym 1 mln odsetek\nRatusz musi w tym roku wydać ok. 5,8 mln € na dwa dawne wywłaszczenia gruntów – przy avenida de Las Palmeras i avenida Gamonal. Same odsetki to ok. 1 mln €. Według ratusza tych pieniędzy zabraknie na nowe inwestycje.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacyWHiszpanii\n\nZdjęcia (ilustracyjne): Fot. Dickelbers / Wikimedia Commons, CC BY-SA 3.0; Fot. Usinex / Wikimedia Commons, CC BY-SA 4.0; Fot. Juan Carlos Sánchez / Wikimedia Commons, CC BY 2.0; Fot. Zarateman / Wikimedia Commons, CC0"
+}
