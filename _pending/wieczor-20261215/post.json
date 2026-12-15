@@ -1,0 +1,165 @@
+{
+ "kind": "digest",
+ "storyOnly": true,
+ "edition": "wieczor",
+ "tag": "Wieczór na wybrzeżu",
+ "title": "Wieczór na wybrzeżu – 15.12",
+ "status": "pending",
+ "created": "2026-12-15T16:49:08Z",
+ "date": "15.12.2026",
+ "publishAt": "2026-12-15T19:00:00+01:00",
+ "why": "5 spraw: Marbella (2), Hiszpania, Málaga/Andaluzja (AVE), Benahavís – relacje IG, FB, strona. UWAGA: aplikacja ma limit 512 plików (zajęte 510), więc w aplikacji są tylko podglądy grafik; pełne pliki 1080 px (ig-01…07, story-01…07 1080×1920, fb) są w repozytorium: _pending/wieczor-20261215/",
+ "sources": "Europa Press, Málaga Hoy, ABC, The Olive Press, Kohen Avocats, Jorge Cortés Abogado, EFE, Diario Sur, 101TV Málaga, Cadena SER, La Opinión de Málaga",
+ "photo": "_photos/commons/money-laundering-cash/03.jpg",
+ "repoFiles": {
+  "dir": "_pending/wieczor-20261215",
+  "fb": "fb.jpg",
+  "ig": [
+   "ig-01.jpg",
+   "ig-02.jpg",
+   "ig-03.jpg",
+   "ig-04.jpg",
+   "ig-05.jpg",
+   "ig-06.jpg",
+   "ig-07.jpg"
+  ],
+  "story": [
+   "story-01.jpg",
+   "story-02.jpg",
+   "story-03.jpg",
+   "story-04.jpg",
+   "story-05.jpg",
+   "story-06.jpg",
+   "story-07.jpg"
+  ]
+ },
+ "items": [
+  {
+   "town": "Marbella",
+   "cat": "Kryminalne",
+   "title": "Aktualizacja: szef klanu Camorry z Marbelli zatrzymany w Madrycie",
+   "text": "Policía Nacional podała szczegóły akcji przeciw neapolitańskiej Camorze. Domniemany szef klanu, Włoch ścigany europejskim nakazem, został zatrzymany w czwartek w Madrycie. Na co dzień mieszkał w Marbelli i prowadził tam restaurację – policja przeszukała dom i lokal. Według śledczych klan prał pieniądze przez legalne z pozoru spółki. W całej akcji zatrzymano 23 osoby, 22 we Włoszech.",
+   "src": "Europa Press, Málaga Hoy",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-detenido-lider-clan-camorra-asentado-marbella-deja-22-arrestos-mas-italia-20261215125904.html"
+    },
+    {
+     "date": "2026-12-15",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/marbella/camorra-tenia-marbella-base-operaciones-lider-madrid_0_2008742969.html"
+    },
+    {
+     "date": "2026-12-15",
+     "name": "ABC",
+     "url": "https://www.abc.es/espana/sombra-camorra-estrecha-marbella-madrid-tras-redada-20261215135207-nt.html"
+    }
+   ],
+   "photo": "_photos/commons/money-laundering-cash/03.jpg",
+   "credit": "Fot. HM Revenue & Customs / Wikimedia Commons, CC BY 2.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-aktualizacja-camorra-szef-klanu-marbella-madryt-1512"
+  },
+  {
+   "town": "Hiszpania",
+   "cat": "Podatki",
+   "title": "Apartament w Hiszpanii, a mieszkasz w Polsce? Modelo 210 do 31.12",
+   "text": "Nierezydenci podatkowi, którzy mają tu apartament na własny użytek (niewynajmowany), muszą do 31.12 złożyć Modelo 210 za 2025 r. – to podatek od dochodu przypisanego (renta imputada). Przy płatności poleceniem zapłaty termin mija już 23.12. Od 2027 r. obowiązuje nowy wzór formularza. Rezydentów to nie dotyczy – rozliczają się w zwykłym IRPF.",
+   "src": "The Olive Press, Kohen Avocats",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "The Olive Press",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/15/modelo-210-spain-tax-deadline/"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "Kohen Avocats",
+     "url": "https://kohenavocats.com/es/impuesto-sobre-la-renta-no-residentes-modelo-210-plazos-diciembre-abril/"
+    },
+    {
+     "date": "2026-12-14",
+     "name": "Jorge Cortés Abogado",
+     "url": "https://www.jorgecortesabogado.es/novedades-del-irnr-modelo-210-2027/"
+    }
+   ],
+   "photo": "_photos/commons/agencia-tributaria/04.jpg",
+   "credit": "Fot. Zarateman / Wikimedia Commons, CC0",
+   "poolId": "_n-modelo-210-nierezydenci-termin-31-12-1512"
+  },
+  {
+   "town": "Málaga / Andaluzja",
+   "cat": "Transport",
+   "title": "Aktualizacja: AVE do Madrytu wraca w czwartek 17.12",
+   "text": "Adif oficjalnie potwierdził, że linia dużych prędkości Madryt–Andaluzja wraca do ruchu w czwartek 17.12 – prawie 2 miesiące po wypadku pod Urdą. Próby i kontrole bezpieczeństwa zakończone. Ruszają też pociągi Madryt–Málaga, ale na start tylko ok. 60% zwykłych kursów – przed świętami biletów może brakować, lepiej kupić je wcześniej.",
+   "src": "EFE, Diario Sur",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "EFE",
+     "url": "https://efe.com/economia/2026-12-15/linea-alta-velocidad-madrid-sevilla-reabre-jueves-17-tras-accidente-urda/"
+    },
+    {
+     "date": "2026-12-15",
+     "name": "Diario Sur",
+     "url": "https://www.diariosur.es/malaga/alta-velocidad-madrid-malaga-volvera-rodar-jueves-20261215100012-nt.html"
+    },
+    {
+     "date": "2026-12-15",
+     "name": "101TV Málaga",
+     "url": "https://www.101tv.es/andalucia/el-ave-entre-madrid-y-sevilla-reabrira-este-jueves-17-de-diciembre-casi-dos-meses-despues-del-accidente-de-urda/"
+    }
+   ],
+   "photo": "_photos/commons/renfe-ave-tren/04.jpg",
+   "credit": "Fot. MNXANL / Wikimedia Commons, CC BY-SA 4.0 – zdjęcie ilustracyjne",
+   "poolId": "_n-aktualizacja-ave-adif-potwierdza-17-12-60-proc-1512"
+  },
+  {
+   "town": "Marbella",
+   "cat": "Oszustwo",
+   "title": "„Prawo jazdy bez egzaminu” z TikToka. Stracił 2000 €",
+   "text": "Mieszkaniec Marbelli wpłacił ok. 2000 € fałszywej szkole jazdy z TikToka, która obiecywała prawo jazdy bez egzaminu. Po pierwszej wpłacie przychodziły kolejne żądania: „opłaty DGT”, koszt wysyłki dokumentu. Guardia Civil ustaliła 2 podejrzanych, sprawa trafiła do sądu. W Hiszpanii prawa jazdy nie da się dostać bez egzaminu w DGT – taka oferta to zawsze oszustwo.",
+   "src": "Cadena SER, 101TV",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "Cadena SER",
+     "url": "https://cadenaser.com/andalucia/2026/12/15/una-falsa-autoescuela-en-tiktok-estafa-2000-euros-a-un-vecino-de-marbella-con-la-promesa-de-conseguir-el-carne-sin-examen-ser-malaga/"
+    },
+    {
+     "date": "2026-12-15",
+     "name": "101TV Málaga",
+     "url": "https://www.101tv.es/malaga-provincia/una-falsa-autoescuela-en-tiktok-estafa-2-000-euros-a-un-vecino-de-marbella-con-la-promesa-de-conseguir-el-carne-sin-examinarse/"
+    }
+   ],
+   "photo": "_photos/commons/driving-school-car/02.jpg",
+   "credit": "Fot. WrS.tm.pl / Wikimedia Commons, domena publiczna – zdjęcie ilustracyjne",
+   "poolId": "_n-marbella-szkola-jazdy-tiktok-2000-euro-1512"
+  },
+  {
+   "town": "Benahavís",
+   "cat": "Nieruchomości",
+   "title": "Benahavís ma projekt nowego planu zabudowy – stary jest z 1997 r.",
+   "text": "Diputación de Málaga przekazała burmistrzowi Benahavís projekt nowego planu urbanistycznego (PGOM). Zastąpi on plan z 1997 r., który nie pasuje już do obecnego prawa andaluzyjskiego. Teraz dokument musi wstępnie przyjąć rada gminy, potem ruszą konsultacje – mieszkańcy i właściciele zgłoszą uwagi. Dla kupujących wille i apartamenty to sygnał, że zasady zabudowy się zmienią.",
+   "src": "Málaga Hoy, La Opinión de Málaga",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "Málaga Hoy",
+     "url": "https://www.malagahoy.es/provincia/benahavis-nuevo-planeamiento-urbanistico-30-anos_0_2008743456.html"
+    },
+    {
+     "date": "2026-12-15",
+     "name": "La Opinión de Málaga",
+     "url": "https://www.laopiniondemalaga.es/costa-sol-occidental/2026/12/15/benahavis-nuevo-plan-urbanistico-pgom-planeamiento-1997-137504771.html"
+    }
+   ],
+   "photo": "_photos/commons/benahav-s/01.jpg",
+   "credit": "Fot. Tyk / Wikimedia Commons, CC BY-SA 4.0",
+   "poolId": "_n-benahavis-nowy-plan-urbanistyczny-po-30-latach-1512"
+  }
+ ],
+ "igCaption": "Relacje – Wieczór na wybrzeżu (7 plansz)",
+ "fbCaption": "🌙 WIECZÓR NA WYBRZEŻU | 15.12\n\n▪️ MARBELLA – Szef klanu Camorry z Marbelli zatrzymany w Madrycie\nPolicía Nacional podała szczegóły akcji przeciw neapolitańskiej Camorze: domniemany szef klanu, Włoch ścigany europejskim nakazem, został zatrzymany w czwartek w Madrycie. Na co dzień mieszkał w Marbelli i prowadził tam restaurację – policja przeszukała dom i lokal. W całej akcji zatrzymano 23 osoby, 22 we Włoszech.\n\n▪️ HISZPANIA – Apartament w Hiszpanii, a mieszkasz w Polsce? Modelo 210 do 31.12\nNierezydenci podatkowi z apartamentem na własny użytek (niewynajmowanym) muszą do 31.12 złożyć Modelo 210 za 2025 r. – podatek od dochodu przypisanego. Przy płatności poleceniem zapłaty termin mija już 23.12. Rezydentów to nie dotyczy – rozliczają się w zwykłym IRPF.\n\n▪️ MÁLAGA / ANDALUZJA – AVE do Madrytu wraca w czwartek 17.12\nAdif oficjalnie potwierdził, że linia dużych prędkości Madryt–Andaluzja wraca do ruchu w czwartek, prawie 2 miesiące po wypadku pod Urdą. Ruszają też pociągi Madryt–Málaga, ale na start tylko ok. 60% zwykłych kursów. Przed świętami biletów może brakować – lepiej kupić je wcześniej.\n\n▪️ MARBELLA – „Prawo jazdy bez egzaminu” z TikToka. Stracił 2000 €\nMieszkaniec Marbelli wpłacił ok. 2000 € fałszywej szkole jazdy z TikToka, a po pierwszej wpłacie dostawał kolejne żądania „opłat DGT”. Guardia Civil ustaliła 2 podejrzanych, sprawa trafiła do sądu. W Hiszpanii prawa jazdy nie da się dostać bez egzaminu w DGT – taka oferta to zawsze oszustwo.\n\n▪️ BENAHAVÍS – Projekt nowego planu zabudowy – stary jest z 1997 r.\nDiputación de Málaga przekazała burmistrzowi projekt nowego planu urbanistycznego (PGOM). Teraz musi go wstępnie przyjąć rada gminy, potem ruszą konsultacje, w których mieszkańcy i właściciele zgłoszą uwagi. Dla kupujących wille i apartamenty to sygnał, że zasady zabudowy się zmienią.\n\nWięcej wiadomości z wybrzeża: solysol.pl\n\n#CostaDelSol #PolacyWHiszpanii\n\nZdjęcia: Fot. HM Revenue & Customs / Wikimedia Commons, CC BY 2.0 (ilustracyjne); Fot. Zarateman / Wikimedia Commons, CC0; Fot. MNXANL / Wikimedia Commons, CC BY-SA 4.0 (ilustracyjne); Fot. WrS.tm.pl / Wikimedia Commons, domena publiczna (ilustracyjne); Fot. Tyk / Wikimedia Commons, CC BY-SA 4.0"
+}
