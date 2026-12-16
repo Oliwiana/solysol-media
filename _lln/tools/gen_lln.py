@@ -14,6 +14,7 @@ W0=min(lons)-0.08; E0=max(lons)+0.08
 if E0-W0<0.5: c=(E0+W0)/2; W0,E0=c-0.25,c+0.25
 latc=sum(lats)/len(lats); hspan=(E0-W0)*math.cos(math.radians(latc))*667/1080
 S0=latc-hspan*0.62; N0=latc+hspan*0.38
+if max(lats)+0.03>N0: S0=min(lats)-0.06; N0=S0+hspan
 
 
 coast = json.load(open(ROOT / "coast.json"))[1]  # Iberia
@@ -40,7 +41,7 @@ def map_svg(W, E, S, N, w, labels=True, highlight=None, pin_r=17, towns=True, la
     if towns:
         for name, lon, lat, dx, dy in [("SOTOGRANDE",-5.285,36.290,14,62),("ESTEPONA",-5.146,36.427,-40,-26),("MARBELLA",-4.885,36.510,-60,-26),("FUENGIROLA",-4.625,36.540,-40,-26),("BENALMÁDENA",-4.52,36.600,-150,-26),("MÁLAGA",-4.42,36.715,-50,-26),("NERJA",-3.876,36.745,-30,-26)]:
             x, y = f(lon, lat)
-            if 0 < x < w and not any(abs(f(a["lon"],a["lat"])[0]-(x+dx+70))<110 and abs(f(a["lon"],a["lat"])[1]-(y+dy))<40 for a in APTS):
+            if 0 < x < w and y+dy < h-8 and not any(abs(f(a["lon"],a["lat"])[0]-(x+dx+70))<110 and abs(f(a["lon"],a["lat"])[1]-(y+dy))<40 for a in APTS):
                 s.append(f'<circle cx="{x:.0f}" cy="{y-4:.0f}" r="3.5" fill="{MUTED}"/>')
                 s.append(f'<text x="{x+dx:.0f}" y="{y+dy:.0f}" font-family="JetBrains Mono" font-size="{17*label_scale:.0f}" letter-spacing="3" fill="{MUTED}">{name}</text>')
         x, y = f(W0+0.06, N0-0.03)
