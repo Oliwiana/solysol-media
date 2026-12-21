@@ -27,7 +27,7 @@ DASH = lambda h: h.replace("–", '<span style="font-family:\'Cormorant Garamond
 page = lambda b, bg="transparent": f'<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>{CSS} body{{background:{bg}}}</style></head><body>{DASH(b)}</body></html>'
 shade = f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,51,.55) 0%,rgba(15,26,51,0) 20%,rgba(15,26,51,0) 42%,rgba(15,26,51,.78) 62%,rgba(15,26,51,.94) 80%,{NAVY} 100%)"></div>'
 TAG = D.get("tag", "LLN MARBELLA")
-SC = D["scenes"]; NF = sum(1 for s in SC if s["t"] in ("fact", "shot", "counter", "map", "stats"))
+SC = D["scenes"]; NF = sum(1 for s in SC if s["t"] in ("fact", "shot", "counter", "map", "stats", "clip"))
 def bar(k):  # pasek postępu u góry (wizualnie „oś czasu”)
     segs = "".join(f'<div style="flex:1;height:6px;border-radius:3px;background:{ACC if i <= k else "rgba(255,255,255,.28)"}"></div>' for i in range(NF))
     return f'<div style="position:absolute;left:70px;right:150px;top:200px;display:flex;gap:8px">{segs}</div>'
@@ -36,7 +36,7 @@ pages = {}; plan = []  # plan: (rodzaj, dane)
 k = -1
 for si, s in enumerate(SC):
     t = s["t"]
-    if t in ("fact", "shot", "counter", "map", "stats"): k += 1
+    if t in ("fact", "shot", "counter", "map", "stats", "clip"): k += 1
     if t == "title":
         pages[f"s{si}"] = page(shade + f'''<div class="top"><span>{TAG}</span><span>LLN MARBELLA</span></div>
 <div class="sh" style="position:absolute;left:70px;right:150px;top:1020px">
@@ -84,7 +84,7 @@ for si, s in enumerate(SC):
             e = min(1, f / n); r = 60 * (1 - e) + 26; op = e
             pin = (f'<circle cx="{px:.0f}" cy="{py:.0f}" r="{r*2.2:.0f}" fill="none" stroke="{ACC}" stroke-width="3" opacity="{(1-e)*.9:.2f}"/>'
                    f'<circle cx="{px:.0f}" cy="{py:.0f}" r="{r if f<n else 22:.0f}" fill="{ACC}" opacity="{op:.2f}"/><circle cx="{px:.0f}" cy="{py:.0f}" r="8" fill="{NAVY}" opacity="{op:.2f}"/>')
-            lab = f'<text x="{px-20:.0f}" y="{py+90:.0f}" fill="{INK}" font-family="Cormorant Garamond" font-style="italic" font-size="64" opacity="{op:.2f}">{s["name"]}</text>'
+            lab = f'<text x="{px-20 if px < 760 else px+20:.0f}" y="{py+90:.0f}" text-anchor="{'start' if px < 760 else 'end'}" fill="{INK}" font-family="Cormorant Garamond" font-style="italic" font-size="64" opacity="{op:.2f}">{s["name"]}</text>'
             svg = f'''<svg width="1080" height="1920" style="position:absolute;inset:0"><path d="{land}" fill="#1b2a4b"/><polyline points="{line}" fill="none" stroke="#3a4d78" stroke-width="3"/>{tw}{pin}{lab}
 <text x="420" y="1640" fill="#33456d" font-family="Cormorant Garamond" font-size="40" letter-spacing="14">MORZE ŚRÓDZIEMNE</text></svg>'''
             pages[f"s{si}_{f:02d}"] = page(svg + bar(k) + f'''<div class="top"><span>{TAG}</span><span>{k+1:02d} / {NF:02d}</span></div>
@@ -110,6 +110,8 @@ for si, s in enumerate(SC):
 <div style="position:absolute;left:70px;right:150px;top:420px"><div class="mono" style="font-size:30px;color:{ACC};letter-spacing:6px">{s.get("kicker","W LICZBACH")}</div>
 <div class="serif" style="font-size:100px;margin:16px 0 60px">{s.get("title","")}</div>{rows}</div>''', NAVY)
         plan.append(("seq", si, n + 1, s["dur"] - (n + 1) / 20 if s.get("dur") else s.get("hold", 2.6)))
+    elif t == "clip":  # gotowy klip mp4 1080×1920 (np. przewijana analiza)
+        plan.append(("clip", si, s["clip"], s["dur"]))
     elif t == "end":
         price = f'<div style="font:500 96px Jost;color:{ACC};margin-top:36px">{s["price"]}</div>' if s.get("price") else ""
         pages[f"s{si}"] = page(f'''<div style="position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,#1c2b4c 0,{NAVY} 60%)"></div>
@@ -161,6 +163,10 @@ for pi, (kind, si, data, dur) in enumerate(plan):
                  f"[0:v]scale=1188:2112:force_original_aspect_ratio=increase,crop=1188:2112,zoompan=z={z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps={FPS}[bg];"
                  f"[1:v]format=rgba,{fade}null[ov];[bg][ov]overlay=0:0", "-t", str(dur0)], o)
             parts.append((o, dur0))
+    elif kind == "clip":
+        o = TMP / f"p{si:02d}.mp4"; dur = dur + (0 if last_scene else XF)
+        enc(["-i", data, "-vf", f"tpad=stop_mode=clone:stop_duration=30,fps={FPS},scale=1080:1920,format=yuv420p", "-t", str(dur), "-an"], o)
+        parts.append((o, dur))
     elif kind == "seq":
         o = TMP / f"p{si:02d}.mp4"; anim = data / 20; dur = dur + (0 if last_scene else XF)
         enc(["-framerate", "20", "-i", str(TMP / f"s{si}_%02d.png"), "-vf", f"tpad=stop_mode=clone:stop_duration={dur},fps={FPS},format=yuv420p", "-t", str(anim + dur)], o)
@@ -189,6 +195,11 @@ if MUS:
               f";[mduck][v2]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]")
     else:
         AF = f";[{mi}:a]atrim=0:{total:.2f},volume={mv*2.5},afade=t=in:d=0.8,afade=t=out:st={max(total-2.0,0):.2f}:d=2,loudnorm=I=-16:TP=-1.5[aout]"
+WM = D.get("watermark")
+if WM:
+    wmi = len(parts) + sum(1 for x in AUD if x == "-i")
+    AUD += ["-loop", "1", "-i", WM]
+    fc.append(f"{last}[{wmi}:v]overlay=0:0:shortest=0[wm]"); last = "[wm]"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, *AUD,
                 "-filter_complex", ";".join(fc) + AF, "-map", last, "-map", "[aout]" if AF else f"{len(parts)}:a", "-t", str(total), "-c:v", "libx264", "-preset", "veryfast",
                 "-crf", "25", "-maxrate", "1000k", "-bufsize", "2000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(OUT / "reel.mp4")], check=True)

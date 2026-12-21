@@ -1,0 +1,103 @@
+{
+ "tag": "ŚLEDZTWO · EL GORDO",
+ "audio": "/home/claude/solysol-media/_tts/lln-gordo-lektor2.mp3",
+ "audio_delay": 0.3,
+ "music": "/home/claude/solysol-media/_tts/noir-music1.mp3",
+ "music_volume": 0.2,
+ "xf": 0.4,
+ "cover": {
+  "photo": "/home/claude/lln/gordo/film/src/loter-a-de-navidad_02.jpg",
+  "pos": "50% 50%",
+  "kicker": "ŚLEDZTWO · LOTERÍA DE NAVIDAD",
+  "title1": "Sprawa:",
+  "title2": "El Gordo",
+  "sub": "Jutro o 9:00. Jak to się stało?"
+ },
+ "scenes": [
+  {
+   "t": "title",
+   "photos": [
+    "/home/claude/lln/gordo/film/clips/gordo-sol.mp4",
+    "/home/claude/lln/gordo/film/clips/gordo-decimo.mp4"
+   ],
+   "kicker": "MADRYT · 22.12 · 9:00",
+   "title1": "Sprawa:",
+   "title2": "El Gordo",
+   "sub": "Cała Hiszpania przed telewizorami",
+   "dur": 14.3,
+   "vy": 0.5
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/lln/gordo/film/src/c-diz-catedral_04.jpg",
+    "/home/claude/lln/gordo/film/src/loter-a-de-navidad_01.jpg"
+   ],
+   "label": "TROP 1 · KADYKS 1812",
+   "title": "Losowanie <em>pod ostrzałem</em>",
+   "text": "Miasto oblężone przez wojska Napoleona",
+   "dur": 10.8,
+   "tr": "slideleft"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/lln/gordo/film/clips/gordo-bombo.mp4",
+    "/home/claude/lln/gordo/film/src/loter-a-de-navidad_06.jpg"
+   ],
+   "label": "TROP 2 · SAN ILDEFONSO",
+   "title": "Numery <em>śpiewają dzieci</em>",
+   "text": "Od ponad 200 lat",
+   "dur": 7.0,
+   "tr": "circlecrop"
+  },
+  {
+   "t": "clip",
+   "clip": "/home/claude/lln/gordo/film/an/clip.mp4",
+   "dur": 12.5,
+   "tr": "zoomin"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/lln/gordo/film/clips/gordo-cola.mp4"
+   ],
+   "label": "ŚLADY · DOÑA MANOLITA",
+   "title": "Kolejka <em>na godziny</em>",
+   "dur": 5.0,
+   "tr": "smoothleft"
+  },
+  {
+   "t": "map",
+   "lon": -4.42,
+   "lat": 36.72,
+   "name": "Málaga",
+   "title": "A <em>Costa del Sol</em>?",
+   "sub": "Ok. 60 € na osobę · 107,6 mln € w prowincji",
+   "dur": 4.8,
+   "tr": "radial"
+  },
+  {
+   "t": "shot",
+   "photos": [
+    "/home/claude/lln/gordo/film/src/puerta-del-sol-madrid-christmas_02.jpg",
+    "/home/claude/lln/gordo/film/src/administraci-n-de-loter-as_04.jpg"
+   ],
+   "label": "SPRAWA ZAMKNIĘTA?",
+   "title": "Jeszcze <em>nie</em>",
+   "text": "Rozstrzygnie się jutro o 9:00",
+   "dur": 6.3,
+   "tr": "fadeblack"
+  },
+  {
+   "t": "end",
+   "kicker": "LLN MARBELLA · OD 2010",
+   "title1": "Trzymamy kciuki",
+   "title2": "za Wasze numery",
+   "text": "A jeśli szczęście dopisze – wiecie, gdzie szukać domu nad morzem.",
+   "dur": 8.1,
+   "tr": "fade"
+  }
+ ],
+ "watermark": "/home/claude/lln/gordo/film/an/wm.png"
+}
