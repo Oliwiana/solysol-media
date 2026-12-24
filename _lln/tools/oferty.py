@@ -82,8 +82,9 @@ if not L and not qid:  # wyszukiwarka zablokowana – lista domyślna z /rynek-w
     print("wyszukiwarka nie działa – używam listy /rynek-wtorny/?page_num=N i filtruję lokalnie")
     open(f"{OUT}/debug_page.html", "w").write(page)
     L = cards(page)
+    dq = re.search(r"page_num=\d+&amp;query_id=([0-9a-f-]{20,})", page)
     for p in range(2, int(Q.get("pages", 3)) + 1):
-        L += cards(S.get(f"{BASE}/rynek-wtorny/?page_num={p}", timeout=60).text); time.sleep(1)
+        L += cards(S.get(f"{BASE}/rynek-wtorny/?page_num={p}" + (f"&query_id={dq.group(1)}" if dq else ""), timeout=60).text); time.sleep(1)
     def num(x):
         d = re.sub(r"[^0-9]", "", x or ""); return int(d) if d else 0
     L = [x for x in L if Q.get("min", 0) <= num(x["price"]) <= Q.get("max", 10**9)]
@@ -91,6 +92,8 @@ if not L and not qid:  # wyszukiwarka zablokowana – lista domyślna z /rynek-w
 for p in range(2, int(Q.get("pages", 3)) + 1):
     if not qid: break
     L += cards(S.get(RES(p), timeout=60).text); time.sleep(1)
+if Q.get("urls"):  # bezpośrednio wskazane oferty (adresy stron ofert)
+    L = [{"url": u, "title": "", "price": "", "ref": "R" + (re.search(r"/(\d{6,8})/", u).group(1) if re.search(r"/(\d{6,8})/", u) else ""), "beds": "", "baths": "", "built": "", "terrace": "", "plot": ""} for u in Q["urls"]]
 seen = set(); L = [x for x in L if not (x["url"] in seen or seen.add(x["url"]))]
 print("ofert na liście:", len(L))
 
