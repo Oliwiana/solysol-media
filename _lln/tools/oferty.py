@@ -58,6 +58,8 @@ SORT = dict(data)["p_sorttype"]
 RES = lambda p: f"{BASE}/rynek-wtorny/?mls_search_performed=1&query_id={qid.group(1)}&page_num={p}&p_sorttype={SORT}"
 res = S.get(RES(1), timeout=60).text if qid else r.text
 print("wyniki:", RES(1) if qid else r.url)
+if not qid:
+    open(f"{OUT}/debug_post.html","w").write(f"<!-- {r.status_code} {r.url} {[h.url for h in r.history]} -->\n"+r.text); open(f"{OUT}/debug_form.html","w").write(form); json.dump(data, open(f"{OUT}/debug_data.json","w"), ensure_ascii=False, indent=1)
 
 def cards(h):
     out = []
