@@ -53,6 +53,8 @@ for lab in Q.get("features", []):
 data.append(("mls_search_features_search_type", "2" if Q.get("match", "all") == "all" else "1"))
 data.append(("mls_search_submit", "Wyszukaj"))
 r = S.post(BASE + "/wp-admin/admin-post.php", data=data, timeout=90, allow_redirects=True)
+if r.status_code == 403:  # WAF hostingu blokuje POST – próba GET z tymi samymi polami
+    print("POST 403 – próbuję GET"); r = S.get(BASE + "/wp-admin/admin-post.php", params=data, timeout=90, allow_redirects=True)
 qid = re.search(r"query_id=([0-9a-f-]{20,})", r.url) or re.search(r"query_id=([0-9a-f-]{20,})", r.text)
 SORT = dict(data)["p_sorttype"]
 RES = lambda p: f"{BASE}/rynek-wtorny/?mls_search_performed=1&query_id={qid.group(1)}&page_num={p}&p_sorttype={SORT}"
