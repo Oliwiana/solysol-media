@@ -1,0 +1,29 @@
+# Sol y Sól – STANDARD OKŁADEK I FILMÓW (od 25.12.2026, decyzja Oliwii)
+
+Obowiązuje dla WSZYSTKIEGO, co trafia do Studio (karuzele, reelsy, Shorty, okładki YouTube).
+
+## 1. Okładki – jeden styl dla całego profilu
+Wzór: okładka „Skąd się wzięły nazwy hiszpańskich wybrzeży?” z 24.12.2026 (Oliwia: „szczególnie środkowa”).
+Generator: `_tools/okladka.py dane.json out` → cover-feed.jpg (1080×1350) i cover-reel.jpg (1080×1920).
+- KOLOROWE, jasne zdjęcie na cały kadr, które pokazuje temat (miejsce, budynek, obiekt). Nie panorama „na zapchajdziurę”.
+- Granatowy gradient od dołu (#0A1230), złote akcenty (#C9A24A), logo „SOL y SÓL” w Playfair, u góry „COSTA DEL SOL PO POLSKU”.
+- Kicker złoty wersalikami: „– Czy wiesz · DD.MM.RRRR”, „– Temat tygodnia · Marbella”, „– Zagadki Costa del Sol #N”.
+- Tytuł Playfair Display 700, 4–9 słów, JEDNO słowo kursywą w <em>. Pod spodem 1 zdanie (do ~110 znaków) Montserrat.
+- Złote kółko z 2 linijkami: karuzela „N FAKTÓW / przesuń →”, reel „▶ FILM / z dźwiękiem”, Short „CZ. 1/4 / z dźwiękiem”.
+- Credit zdjęcia na dole. Ilustracyjne – „zdjęcie ilustracyjne”.
+- ZAKAZANE na okładkach: naklejki-wycinanki, rastrowe kółka (halftone), losowe przedmioty (konie, daktyle, zegarki), tekst nachodzący na obiekty, polskie znaki rozjechane – zawsze czcionki z latin-ext, każdą okładkę obejrzyj (Read) przed wgraniem.
+- Krótki myślnik „–”, nigdy „-” ani „—”.
+- Akceptowane wyjątki: okładki kolażowe z żółtym tłem jak „Dzwonek do furtki to zwiad?” (czysty kolaż, 2–4 pasujące naklejki, tytuł czytelny) – najwyżej 1 na 6 postów.
+
+## 2. Filmy (reelsy IG/FB/TikTok, Shorty YT) – jak reel o Bondzie
+Wzór: `_assets/reel-noir/wzor-bond.mp4` (53 s) + silnik tablicy `_tools/tablica/` (board.py, gen.py, run.py, hook.py, rend.js – użyty przy „Gwiazdach”).
+- Hak 0–3 s: duży napis-pytanie + lektor zadaje pytanie. Pierwsze słowa = najbardziej zaskakujący fakt.
+- Potem TABLICA ŚLEDCZA: ciemne brązowe tło z rastrem, kartki i polaroidy przypinane PO KOLEI pinezkami, czerwona nitka łączy kolejne elementy, kamera zjeżdża w dół za historią.
+- Elementy (mieszaj, każdy wchodzi animacją): polaroid ze zdjęciem i podpisem maszynowym; kartka z tekstem pisanym na maszynie (litera po literze); pieczątki (SPRZEDANA, UMORZONO, 1999); żółte naklejki-strzałki „→ BAHAMY”; licznik rosnący (5 → 63 → 72); akta sprawy; lista punktów odhaczanych z lektorem; banknoty/dokumenty jako wycinki; mapa z pinezką.
+- MINIMUM 20 różnych zdjęć/elementów na 45–60 s, nowy element co 1,5–2,5 s, nic nie stoi dłużej niż 3 s. „Dużo dodatkowo”: do każdego zdania lektora coś nowego na ekranie.
+- Napisy słowo po słowie na dole (biało-żółte, Inter 900), zsynchronizowane z transkrypcją lektora.
+- Muzyka `_assets/zagadki/noir-bed.mp3` ~0,3 pod lektorem. Na końcu „Obserwuj @solysol.pl” + pytanie do komentarzy.
+- Lektor ElevenLabs eleven_v4, voice mGixAdrjHFNdj6tN93zP, generations_count 1; marka „Sol i Sól”; „Marbeja”, nie „Marbella” w tekście dla lektora; liczby słownie.
+- Tematy lżejsze (Czy wiesz, kulinaria, święta) – ta sama mechanika tablicy, ale tło jasne kremowe zamiast brązu i bez pieczątek kryminalnych.
+- Plik < 4 MB (crf 28, veryfast, aac 128k; w razie potrzeby 720×1280). Przed wgraniem arkusz 14 kadrów (fps=1/4, tile 7x2) – obejrzyj.
+- Okładka filmu = cover-reel.jpg z pkt 1 (NIE kadr z filmu).
