@@ -1,0 +1,113 @@
+{
+ "theme": "noir",
+ "label": "CZY WIESZ?",
+ "audio": "_tts/czywiesz-afryka-1012.mp3",
+ "words": "_reels/czywiesz-afryka-1012/words.json",
+ "audio_end": "sześćdziesiąt kilometrów",
+ "music": "_assets/zagadki/noir-bed.mp3",
+ "hook": {
+  "line1": "Afryka widoczna",
+  "line2": "z _plaży_ w *Esteponie?*",
+  "photo": "jebel-musa-morocco/05",
+  "scrap": "estepona-playa/06",
+  "series": "Czy wiesz? · Costa del Sol"
+ },
+ "beats": [
+  {
+   "type": "photo",
+   "at_word": "Wystarczy",
+   "src": "estepona-playa/06",
+   "caption": "Estepona · plaża",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "czysty",
+   "text": "→ czysty poranek"
+  },
+  {
+   "type": "photo",
+   "at_word": "horyzoncie",
+   "src": "jebel-musa-morocco/02",
+   "caption": "Na horyzoncie…",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "ciemny",
+   "src": "tangier-morocco-coast/03",
+   "caption": "Tanger · Maroko",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Maroko",
+   "text": "MAROKO",
+   "fs": 64
+  },
+  {
+   "type": "map",
+   "at_word": "Najbliżej",
+   "title": "CIEŚNINA GIBRALTARSKA",
+   "pins": [
+    {
+     "name": "estepona",
+     "at_word": "Najbliżej"
+    },
+    {
+     "name": "tarifa",
+     "at_word": "Cieśninie"
+    },
+    {
+     "name": "tanger",
+     "at_word": "między"
+    }
+   ],
+   "routes": [
+    {
+     "from": 1,
+     "to": 2,
+     "at_word": "kontynentami",
+     "label": "~14 KM",
+     "dx": 80
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "at_word": "około",
+   "from": 0,
+   "to": 14,
+   "unit": "km",
+   "label": "Europa – Afryka, najwęższe miejsce",
+   "cells": false,
+   "dur": 0.9,
+   "count_word": "czternastu"
+  },
+  {
+   "type": "photo",
+   "at_word": "Estepony",
+   "src": "jebel-musa-morocco/01",
+   "caption": "Dżebel Musa · Maroko",
+   "size": "l"
+  },
+  {
+   "type": "note",
+   "at_word": "ponad",
+   "lab": "Z Estepony na szczyt:",
+   "text": "ponad 60 km",
+   "type_word": "sześćdziesiąt"
+  },
+  {
+   "type": "stamp",
+   "at_word": "kilometrów",
+   "offset": 0.1,
+   "text": "60+ KM",
+   "green": true
+  },
+  {
+   "type": "end",
+   "question": "Widziałeś kiedyś Afrykę z Costa del Sol?"
+  }
+ ]
+}

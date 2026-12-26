@@ -27,3 +27,11 @@ Wzór: `_assets/reel-noir/wzor-bond.mp4` (53 s) + silnik tablicy `_tools/tablica
 - Tematy lżejsze (Czy wiesz, kulinaria, święta) – ta sama mechanika tablicy, ale tło jasne kremowe zamiast brązu i bez pieczątek kryminalnych.
 - Plik < 4 MB (crf 28, veryfast, aac 128k; w razie potrzeby 720×1280). Przed wgraniem arkusz 14 kadrów (fps=1/4, tile 7x2) – obejrzyj.
 - Okładka filmu = cover-reel.jpg z pkt 1 (NIE kadr z filmu).
+
+## 3. Szybka ścieżka: _tools/reel_tablica/make.py
+Stały szablon reela „tablica śledcza” (jak wzor-bond.mp4) – zamiast budować animację od zera piszesz tylko `film.json`.
+- `python3 _tools/reel_tablica/make.py film.json out_dir` → `reel.mp4` (1080×1920 30 kl./s, crf 28 veryfast, −16 LUFS, < 4 MB, w razie potrzeby sam schodzi do 720×1280), `preview.mp4` 540×960, `sheet.jpg` (fps=1/4, 7x2), `render.json` (credity, ostrzeżenia o rytmie).
+- Najpierw `--stills 1,5,12,…` (kilka sekund) – obejrzyj klatki, popraw film.json, dopiero potem pełny render (ok. 75 s na 25 s filmu, ok. 4–5 min na 50 s przy 2 rdzeniach).
+- film.json: `theme` noir/krem, `audio` + `words` (dowolny format znaczników z repo), `hook` {line1, line2, photo}, `beats` z `at` albo `at_word`: photo, note, stamp, sticker, counter, list, map (ręcznie rysowane wybrzeże Tarifa–Nerja + Maroko, pinezki po nazwie), timeline, money (banknoty/wycinek), end (pytanie do komentarzy).
+- Wzory: `_tools/reel_tablica/przyklad.json` (noir, 24 s) i `przyklad-krem.json` (jasny, 50 s, wszystkie typy). Pełna instrukcja: `_tools/reel_tablica/README.md`.
+- Zasady z pkt 2 obowiązują dalej: element co 1,5–2,5 s (skrypt ostrzega o dziurach > 3 s), min. 20 elementów na 45–60 s, okładka z `okladka.py`, arkusz obejrzany przed wgraniem.

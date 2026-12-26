@@ -1,0 +1,35 @@
+{
+ "theme": "krem",
+ "label": "CZY WIESZ?",
+ "audio": "_tts/czywiesz-afryka-1012.mp3",
+ "words": "_reels/czywiesz-afryka-1012/words.json",
+ "audio_end": "przegoni pył",
+ "hook": {"line1": "Afryka widoczna", "line2": "z _plaży_ w *Esteponie?*", "photo": "jebel-musa-morocco/05", "scrap": "estepona-playa/06"},
+ "beats": [
+  {"type": "photo", "at_word": "Wystarczy", "src": "estepona-playa/06", "caption": "Estepona · plaża"},
+  {"type": "sticker", "at_word": "czysty", "text": "→ czysty poranek"},
+  {"type": "photo", "at_word": "horyzoncie", "src": "jebel-musa-morocco/02", "caption": "Na horyzoncie…"},
+  {"type": "photo", "at_word": "ciemny", "src": "tangier-morocco-coast/03", "caption": "Tanger · Maroko"},
+  {"type": "stamp", "at_word": "Maroko", "text": "MAROKO"},
+  {"type": "map", "at_word": "Najbliżej", "title": "CIEŚNINA GIBRALTARSKA",
+   "pins": [{"name": "estepona", "at_word": "Najbliżej"}, {"name": "tarifa", "at_word": "Cieśninie"}, {"name": "tanger", "at_word": "między"}],
+   "routes": [{"from": 1, "to": 2, "at_word": "kontynentami", "label": "~14 KM", "dx": 80}]},
+  {"type": "counter", "at_word": "około", "count_word": "czternastu", "to": 14, "unit": "km", "label": "Europa – Afryka, najwęższe miejsce", "cells": false, "dur": 0.9},
+  {"type": "photo", "at_word": "Estepony", "src": "jebel-musa-morocco/01", "caption": "Dżebel Musa · Maroko"},
+  {"type": "note", "at_word": "ponad", "lab": "Z Estepony na szczyt:", "text": "ponad 60 km", "type_word": "sześćdziesiąt"},
+  {"type": "counter", "at_word": "Widać", "count_word": "osiemset", "to": 851, "unit": "m n.p.m.", "label": "Dżebel Musa – wysokość", "dur": 1.0},
+  {"type": "note", "at_word": "szczyt", "dark": true, "text": "Szczyt wystaje ponad krzywiznę Ziemi"},
+  {"type": "photo", "at_word": "Nerji", "src": "nerja-balc-n-de-europa/01", "caption": "Nerja", "size": "s"},
+  {"type": "photo", "at_word": "góry Rif", "src": "rif-mountains-morocco/03", "caption": "Góry Rif", "size": "s"},
+  {"type": "list", "at_word": "Dlaczego", "title": "Dlaczego nie codziennie?", "items": [
+    {"text": "wilgotne powietrze", "at_word": "Wilgotne"}, {"text": "mgiełka", "at_word": "mgiełkę"},
+    {"text": "lewante ze wschodu", "at_word": "lewante"}, {"text": "pył znad Sahary", "at_word": "Sahary"}]},
+  {"type": "money", "style": "clip", "at_word": "calima", "kicker": "POGODA · COSTA DEL SOL", "headline": "Calima: pył z Sahary nad wybrzeżem"},
+  {"type": "sticker", "at_word": "znika", "text": "→ Afryka znika"},
+  {"type": "timeline", "at_word": "Najlepiej", "title": "Kiedy patrzeć?", "items": [
+    {"year": "WSCHÓD", "label": "lewante niesie pył", "at_word": "wiatr"},
+    {"year": "ZACHÓD", "label": "wiatr się zmienia", "at_word": "zachodni"},
+    {"year": "RANO", "label": "czyste powietrze", "at_word": "przegoni"}]},
+  {"type": "end", "question": "Z której plaży widziałeś Afrykę?"}
+ ]
+}
