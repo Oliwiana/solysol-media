@@ -1,3 +1,4 @@
+# Logo od 26.12.2026: piętrowe SOL / – y – / SÓL (wybór Oliwii). Gradient lżejszy – więcej zdjęcia.
 # STANDARD OKŁADKI Sol y Sól od 25.12.2026 (wybór Oliwii: okładka „Skąd się wzięły nazwy hiszpańskich wybrzeży?” z 24.12).
 # Kolorowe pełne zdjęcie, granat #0A1230 od dołu, złoto #C9A24A, Playfair Display (tytuł z kursywą <em>), Montserrat.
 # Użycie: python3 okladka.py dane.json out_dir
@@ -20,12 +21,12 @@ def page(d, W=1080, H=1350):
     return f'''<!doctype html><html><head><meta charset="utf-8">{CSS}<style>*{{box-sizing:border-box}}body{{margin:0;width:{W}px;height:{H}px;overflow:hidden;background:#0A1230;font-family:Montserrat}}
 .logo{{font:700 34px/1 'Playfair Display'}}.logo em{{font-style:italic;font-weight:500}}h1 em{{font-style:italic;font-weight:500}}</style></head><body>
 <img src="file://{d['img']}" style="position:absolute;left:0;top:0;width:100%;height:{H}px;object-fit:cover;object-position:{d.get('pos','center')}">
-<div style="position:absolute;left:0;right:0;top:0;height:{H}px;background:linear-gradient(180deg,rgba(10,18,48,.55) 0%,rgba(10,18,48,0) {22 if H==1350 else 30}%,rgba(10,18,48,0) {38 if H==1350 else 42}%,rgba(10,18,48,.92) {62 if H==1350 else 60}%,#0A1230 {100 if H==1350 else 80}%)"></div>
-<div style="position:absolute;left:72px;right:72px;top:{off+60}px;display:flex;justify-content:space-between;align-items:center;color:#fff;font:600 22px/1 Montserrat;letter-spacing:.2em;text-transform:uppercase"><span class="logo" style="letter-spacing:0;text-transform:none">SOL <em>y</em> SÓL</span><span>Costa del Sol po polsku</span></div>
+<div style="position:absolute;left:0;right:0;top:0;height:{H}px;background:linear-gradient(180deg,rgba(10,18,48,.45) 0%,rgba(10,18,48,0) {18 if H==1350 else 26}%,rgba(10,18,48,0) {44 if H==1350 else 46}%,rgba(10,18,48,.55) {58 if H==1350 else 56}%,rgba(10,18,48,.9) {74 if H==1350 else 66}%,#0A1230 {100 if H==1350 else 84}%)"></div>
+<div style="position:absolute;left:72px;right:72px;top:{off+60}px;display:flex;justify-content:space-between;align-items:center;color:#fff;font:600 22px/1 Montserrat;letter-spacing:.2em;text-transform:uppercase"><span style="display:inline-flex;flex-direction:column;align-items:center;letter-spacing:.08em;text-transform:none;font:700 40px/0.95 'Playfair Display';text-shadow:0 1px 10px rgba(10,18,48,.7)">SOL<span style="display:flex;align-items:center;gap:8px;margin:2px 0;color:#E2BE62;font:700 italic 36px/1 'Playfair Display';letter-spacing:0"><i style="width:32px;height:2px;background:#C9A24A;display:block"></i>y<i style="width:32px;height:2px;background:#C9A24A;display:block"></i></span>SÓL</span><span>Costa del Sol po polsku</span></div>
 {badge}
 <div style="position:absolute;left:72px;right:72px;bottom:{(H-off-1350)+150}px">
-<div style="color:#C9A24A;margin-bottom:28px;font:600 24px/1.2 Montserrat;letter-spacing:.2em;text-transform:uppercase">{d['kicker']}</div>
-<h1 style="font:700 {ts}px/1.07 'Playfair Display';color:#fff;margin:0">{d['title']}</h1>
+<div style="color:#E2BE62;margin-bottom:28px;font:700 24px/1.2 Montserrat;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 12px rgba(10,18,48,.9)">{d['kicker']}</div>
+<h1 style="font:700 {ts}px/1.07 'Playfair Display';color:#fff;margin:0;text-shadow:0 2px 18px rgba(10,18,48,.6)">{d['title']}</h1>
 <p style="margin:30px 0 0;color:#F3EEE4;font:400 33px/1.5 Montserrat">{d.get('sub','')}</p></div>
 <div style="position:absolute;left:72px;right:72px;bottom:{(H-off-1350)+52}px;color:#fff;font:500 17px/1.3 Montserrat;opacity:.7">{d.get('credit','')}</div>
 </body></html>'''

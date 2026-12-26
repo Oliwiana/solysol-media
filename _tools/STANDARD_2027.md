@@ -35,3 +35,6 @@ Stały szablon reela „tablica śledcza” (jak wzor-bond.mp4) – zamiast budo
 - film.json: `theme` noir/krem, `audio` + `words` (dowolny format znaczników z repo), `hook` {line1, line2, photo}, `beats` z `at` albo `at_word`: photo, note, stamp, sticker, counter, list, map (ręcznie rysowane wybrzeże Tarifa–Nerja + Maroko, pinezki po nazwie), timeline, money (banknoty/wycinek), end (pytanie do komentarzy).
 - Wzory: `_tools/reel_tablica/przyklad.json` (noir, 24 s) i `przyklad-krem.json` (jasny, 50 s, wszystkie typy). Pełna instrukcja: `_tools/reel_tablica/README.md`.
 - Zasady z pkt 2 obowiązują dalej: element co 1,5–2,5 s (skrypt ostrzega o dziurach > 3 s), min. 20 elementów na 45–60 s, okładka z `okladka.py`, arkusz obejrzany przed wgraniem.
+
+## 0. Logo (od 26.12.2026, wybór Oliwii)
+Piętrowe: SOL / – y – / SÓL. Playfair Display 700, „y” kursywa złota #C9A24A ze złotymi kreskami po bokach, napisy białe (na jasnym tle granat #0A1230). Awatar IG: _assets/logo/avatar-ig.png. okladka.py rysuje je w lewym górnym rogu. Gradient okładki lżejszy – więcej zdjęcia, nadtytuł i tytuł z cieniem.
