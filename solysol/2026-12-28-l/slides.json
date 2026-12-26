@@ -1,10 +1,114 @@
 [
-{"type":"cover","bg":"nv","img":"file:///home/claude/solysol-media/_photos/commons/malaga-skyline/03.jpg","pos":"center 40%","kicker":"– Poradnik · 28.12.2026","title":"Rezydent w Polsce czy w <em>Hiszpanii</em>?","sub":"Zasada 183 dni to nie wszystko – sprawdź, co liczy urząd, zanim skończy się rok.","badge":["6 KROKÓW","przesuń →"],"credit":"Malaga · Fot. ImprovedWikiImprovment / Wikimedia Commons, CC BY-SA 4.0"},
-{"type":"big","bg":"iv","img":"file:///home/claude/solysol-media/_photos/commons/wall-calendar/01.jpg","pos":"center 40%","credit":"Zdjęcie ilustracyjne · Fot. Claudio Elias / Wikimedia Commons, domena publiczna","kicker":"Hiszpania · rok kalendarzowy","big":"183+","text":"Tyle dni w roku w Hiszpanii wystarczy, by urząd uznał Cię za rezydenta. Krótkie wyjazdy też się liczą – chyba że udowodnisz rezydencję podatkową w innym kraju."},
-{"type":"photo","bg":"nv","img":"file:///home/claude/solysol-media/_photos/commons/keys-house-door/05.jpg","pos":"center 50%","credit":"Zdjęcie ilustracyjne · Fot. Shixart1985 / Wikimedia Commons, CC BY 2.0","kicker":"Hiszpania · nie tylko dni","title":"Interesy i <em>rodzina</em>","text":"Rezydentem jesteś też, gdy w Hiszpanii masz główne źródło dochodów lub majątku. A jeśli mieszkają tu Twój małżonek i nieletnie dzieci, urząd zakłada, że Ty też – dopóki nie udowodnisz inaczej."},
-{"type":"photo","bg":"iv","img":"file:///home/claude/solysol-media/_photos/commons/warsaw-skyline-night/05.jpg","pos":"center 50%","credit":"Warszawa · Fot. MichalPL / Wikimedia Commons, CC BY-SA 4.0","kicker":"Polska · ta sama logika","title":"Ośrodek <em>interesów</em> życiowych","text":"Polska też liczy ponad 183 dni w roku. Ale wystarczy, że masz w kraju ośrodek interesów życiowych – rodzinę, pracę, majątek – i dla polskiego fiskusa wciąż jesteś rezydentem."},
-{"type":"list","bg":"nv","kicker":"Umowa PL–ES z 1979 r.","title":"Oba kraje Cię <em>chcą</em>?","rows":[["1. Stały dom","gdzie masz mieszkanie do stałej dyspozycji"],["2. Ośrodek interesów","gdzie są rodzina, praca i majątek"],["3. Zwykły pobyt","gdzie po prostu częściej przebywasz"],["4. Obywatelstwo","a gdy i to nie rozstrzyga – porozumienie urzędów"]],"note":"liczy się kolejność – kolejne kryterium sprawdza się dopiero wtedy, gdy poprzednie nie rozstrzyga.","notelab":"Ważne:"},
-{"type":"photo","bg":"iv","img":"file:///home/claude/solysol-media/_photos/commons/ayuntamiento-de-m-laga/04.jpg","pos":"center 40%","credit":"Ratusz w Maladze · Fot. Olaf Tausch / Wikimedia Commons, CC BY 3.0","kicker":"Przed 31 grudnia","title":"Zbierz <em>dowody</em>","text":"Padrón z ratusza, umowa najmu lub akt własności apartamentu, rachunki, bilety lotnicze. Gdy urząd zapyta, gdzie żyłeś w 2026 r., liczą się papiery, a nie deklaracje."},
-{"type":"photo","bg":"nv","img":"file:///home/claude/solysol-media/_photos/commons/agencia-tributaria/05.jpg","pos":"center 50%","credit":"Zdjęcie ilustracyjne · Fot. Zarateman / Wikimedia Commons, CC0","kicker":"Agencia Tributaria","title":"Certyfikat <em>rezydencji</em>","text":"Online: sede.agenciatributaria.gob.es → Certificados → Censales, z Cl@ve lub certyfikatem elektronicznym; jako kraj wybierz Polonia. Osobiście: Modelo 01 w biurze AEAT po umówieniu wizyty – tel. 91 333 5 333.","ts":28},
-{"type":"src","bg":"iv","checked":"25.12.2026","src":["Agencia Tributaria – residencia habitual (art. 9 Ley IRPF)","Agencia Tributaria – solicitud del certificado de residencia fiscal","Umowa Polska–Hiszpania o unikaniu podwójnego opodatkowania (Madryt, 15.11.1979)","KPMG Polska – ustalanie rezydencji podatkowej (art. 3 ustawy o PIT)","To informacja ogólna – w swojej sprawie zapytaj gestora lub urząd."],"credits":["Malaga – ImprovedWikiImprovment, CC BY-SA 4.0","Kalendarz – Claudio Elias, domena publiczna","Klucze – Shixart1985, CC BY 2.0","Warszawa – MichalPL, CC BY-SA 4.0","Ratusz w Maladze – Olaf Tausch, CC BY 3.0","Agencia Tributaria – Zarateman, CC0"],"outro":"Zapisz i wyślij komuś, kto dzieli rok między Polskę a Hiszpanię."}
+{
+"type": "cover",
+"bg": "nv",
+"img": "file:///home/claude/solysol-media/_photos/commons/gibralfaro-m-laga-vista/04.jpg",
+"pos": "center 50%",
+"kicker": "– Poradnik · 28.12.2026",
+"title": "Rezydent w Polsce czy w <em>Hiszpanii</em>?",
+"sub": "Zasada 183 dni to nie wszystko – sprawdź, co liczy urząd, zanim skończy się rok.",
+"badge": [
+"6 KROKÓW",
+"przesuń →"
+],
+"credit": "Malaga z Gibralfaro · Fot. Zarateman / Wikimedia Commons, CC0 · zdjęcie ilustracyjne"
+},
+{
+"type": "big",
+"bg": "iv",
+"img": "file:///home/claude/solysol-media/_photos/commons/wall-calendar/01.jpg",
+"pos": "center 40%",
+"credit": "Zdjęcie ilustracyjne · Fot. Claudio Elias / Wikimedia Commons, domena publiczna",
+"kicker": "Hiszpania · rok kalendarzowy",
+"big": "183+",
+"text": "Tyle dni w roku w Hiszpanii wystarczy, by urząd uznał Cię za rezydenta. Krótkie wyjazdy też się liczą – chyba że udowodnisz rezydencję podatkową w innym kraju."
+},
+{
+"type": "photo",
+"bg": "nv",
+"img": "file:///home/claude/solysol-media/_photos/commons/keys-house-door/05.jpg",
+"pos": "center 50%",
+"credit": "Zdjęcie ilustracyjne · Fot. Shixart1985 / Wikimedia Commons, CC BY 2.0",
+"kicker": "Hiszpania · nie tylko dni",
+"title": "Interesy i <em>rodzina</em>",
+"text": "Rezydentem jesteś też, gdy w Hiszpanii masz główne źródło dochodów lub majątku. A jeśli mieszkają tu Twój małżonek i nieletnie dzieci, urząd zakłada, że Ty też – dopóki nie udowodnisz inaczej."
+},
+{
+"type": "photo",
+"bg": "iv",
+"img": "file:///home/claude/solysol-media/_photos/commons/warsaw-skyline-night/05.jpg",
+"pos": "center 50%",
+"credit": "Warszawa · Fot. MichalPL / Wikimedia Commons, CC BY-SA 4.0",
+"kicker": "Polska · ta sama logika",
+"title": "Ośrodek <em>interesów</em> życiowych",
+"text": "Polska też liczy ponad 183 dni w roku. Ale wystarczy, że masz w kraju ośrodek interesów życiowych – rodzinę, pracę, majątek – i dla polskiego fiskusa wciąż jesteś rezydentem."
+},
+{
+"type": "list",
+"bg": "nv",
+"kicker": "Umowa PL–ES z 1979 r.",
+"title": "Oba kraje Cię <em>chcą</em>?",
+"rows": [
+[
+"1. Stały dom",
+"gdzie masz mieszkanie do stałej dyspozycji"
+],
+[
+"2. Ośrodek interesów",
+"gdzie są rodzina, praca i majątek"
+],
+[
+"3. Zwykły pobyt",
+"gdzie po prostu częściej przebywasz"
+],
+[
+"4. Obywatelstwo",
+"a gdy i to nie rozstrzyga – porozumienie urzędów"
+]
+],
+"note": "liczy się kolejność – kolejne kryterium sprawdza się dopiero wtedy, gdy poprzednie nie rozstrzyga.",
+"notelab": "Ważne:"
+},
+{
+"type": "photo",
+"bg": "iv",
+"img": "file:///home/claude/solysol-media/_photos/commons/ayuntamiento-de-m-laga/04.jpg",
+"pos": "center 40%",
+"credit": "Ratusz w Maladze · Fot. Olaf Tausch / Wikimedia Commons, CC BY 3.0",
+"kicker": "Przed 31 grudnia",
+"title": "Zbierz <em>dowody</em>",
+"text": "Padrón z ratusza, umowa najmu lub akt własności apartamentu, rachunki, bilety lotnicze. Gdy urząd zapyta, gdzie żyłeś w 2026 r., liczą się papiery, a nie deklaracje."
+},
+{
+"type": "photo",
+"bg": "nv",
+"img": "file:///home/claude/solysol-media/_photos/commons/agencia-tributaria/05.jpg",
+"pos": "center 50%",
+"credit": "Zdjęcie ilustracyjne · Fot. Zarateman / Wikimedia Commons, CC0",
+"kicker": "Agencia Tributaria",
+"title": "Certyfikat <em>rezydencji</em>",
+"text": "Online: sede.agenciatributaria.gob.es → Certificados → Censales, z Cl@ve lub certyfikatem elektronicznym; jako kraj wybierz Polonia. Osobiście: Modelo 01 w biurze AEAT po umówieniu wizyty – tel. 91 333 5 333.",
+"ts": 28
+},
+{
+"type": "src",
+"bg": "iv",
+"checked": "25.12.2026",
+"src": [
+"Agencia Tributaria – residencia habitual (art. 9 Ley IRPF)",
+"Agencia Tributaria – solicitud del certificado de residencia fiscal",
+"Umowa Polska–Hiszpania o unikaniu podwójnego opodatkowania (Madryt, 15.11.1979)",
+"KPMG Polska – ustalanie rezydencji podatkowej (art. 3 ustawy o PIT)",
+"To informacja ogólna – w swojej sprawie zapytaj gestora lub urząd."
+],
+"credits": [
+"Malaga – ImprovedWikiImprovment, CC BY-SA 4.0",
+"Kalendarz – Claudio Elias, domena publiczna",
+"Klucze – Shixart1985, CC BY 2.0",
+"Warszawa – MichalPL, CC BY-SA 4.0",
+"Ratusz w Maladze – Olaf Tausch, CC BY 3.0",
+"Agencia Tributaria – Zarateman, CC0"
+],
+"outro": "Zapisz i wyślij komuś, kto dzieli rok między Polskę a Hiszpanię."
+}
 ]
