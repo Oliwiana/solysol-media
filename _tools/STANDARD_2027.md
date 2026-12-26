@@ -38,3 +38,6 @@ Stały szablon reela „tablica śledcza” (jak wzor-bond.mp4) – zamiast budo
 
 ## 0. Logo (od 26.12.2026, wybór Oliwii)
 Piętrowe: SOL / – y – / SÓL. Playfair Display 700, „y” kursywa złota #C9A24A ze złotymi kreskami po bokach, napisy białe (na jasnym tle granat #0A1230). Awatar IG: _assets/logo/avatar-ig.png. okladka.py rysuje je w lewym górnym rogu. Gradient okładki lżejszy – więcej zdjęcia, nadtytuł i tytuł z cieniem.
+
+## 0b. Ciekawe okładki (26.12, prośba Oliwii)
+Tytuł = haczyk (pytanie, zaskoczenie, „uważaj”, „kto…”), nie opis. Do wyboru w dane.json: "big" (duża złota liczba/data/znak, opcj. "big_note" kursywą, "big_size"), "mitfakt": true (pigułki MIT? / FAKT?). Liczby tylko potwierdzone. Zmieniaj układ co post, żeby siatka nie była monotonna.

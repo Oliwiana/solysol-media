@@ -13,6 +13,15 @@ import json, sys, os, subprocess, html
 F = 'file:///home/claude/tools/node_modules/@fontsource/'
 CSS = ''.join(f'<link rel="stylesheet" href="{F}{x}.css">' for x in
               ['playfair-display/500', 'playfair-display/700', 'playfair-display/500-italic', 'montserrat/500', 'montserrat/600', 'montserrat/700'])
+def big_html(d):
+    out=''
+    if d.get('mitfakt'):
+        out+='<div style="display:flex;gap:18px;margin-bottom:34px"><span style="font:700 30px/1 Montserrat;letter-spacing:.18em;padding:16px 26px;border:3px solid #fff;color:#fff;background:rgba(10,18,48,.35)">MIT?</span><span style="font:700 30px/1 Montserrat;letter-spacing:.18em;padding:16px 26px;background:#C9A24A;color:#0A1230">FAKT?</span></div>'
+    if d.get('big'):
+        sz=d.get('big_size',260)
+        out+=f'<div style="font:700 {sz}px/0.85 \'Playfair Display\';color:#E2BE62;letter-spacing:-.02em;margin:0 0 26px -6px;text-shadow:0 6px 40px rgba(10,18,48,.55)">{d["big"]}</div>'
+        if d.get('big_note'): out=out[:-6]+f'<span style="font:500 italic 54px \'Playfair Display\';color:#fff;letter-spacing:0;margin-left:18px">{d["big_note"]}</span></div>'
+    return out
 def page(d, W=1080, H=1350):
     off = (H - 1350) // 2  # w reelu treść trzymamy w środkowym kadrze 4:5 (siatka IG)
     b1, b2 = (d.get('badge') or ['', ''])[:2]
@@ -25,7 +34,7 @@ def page(d, W=1080, H=1350):
 <div style="position:absolute;left:72px;right:72px;top:{off+60}px;display:flex;justify-content:space-between;align-items:center;color:#fff;font:600 22px/1 Montserrat;letter-spacing:.2em;text-transform:uppercase"><span style="display:inline-flex;flex-direction:column;align-items:center;letter-spacing:.08em;text-transform:none;font:700 40px/0.95 'Playfair Display';text-shadow:0 1px 10px rgba(10,18,48,.7)">SOL<span style="display:flex;align-items:center;gap:8px;margin:2px 0;color:#E2BE62;font:700 italic 36px/1 'Playfair Display';letter-spacing:0"><i style="width:32px;height:2px;background:#C9A24A;display:block"></i>y<i style="width:32px;height:2px;background:#C9A24A;display:block"></i></span>SÓL</span><span>Costa del Sol po polsku</span></div>
 {badge}
 <div style="position:absolute;left:72px;right:72px;bottom:{(H-off-1350)+150}px">
-<div style="color:#E2BE62;margin-bottom:28px;font:700 24px/1.2 Montserrat;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 12px rgba(10,18,48,.9)">{d['kicker']}</div>
+{big_html(d)}<div style="color:#E2BE62;margin-bottom:28px;font:700 24px/1.2 Montserrat;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 12px rgba(10,18,48,.9)">{d['kicker']}</div>
 <h1 style="font:700 {ts}px/1.07 'Playfair Display';color:#fff;margin:0;text-shadow:0 2px 18px rgba(10,18,48,.6)">{d['title']}</h1>
 <p style="margin:30px 0 0;color:#F3EEE4;font:400 33px/1.5 Montserrat">{d.get('sub','')}</p></div>
 <div style="position:absolute;left:72px;right:72px;bottom:{(H-off-1350)+52}px;color:#fff;font:500 17px/1.3 Montserrat;opacity:.7">{d.get('credit','')}</div>
