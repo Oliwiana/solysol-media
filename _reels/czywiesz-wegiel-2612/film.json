@@ -1,0 +1,298 @@
+{
+ "theme": "krem",
+ "label": "CZY WIESZ?",
+ "audio": "_tts/czywiesz-wegiel-2612.mp3",
+ "words": "_reels/czywiesz-wegiel-2612/words.json",
+ "audio_end": "roku na węgiel",
+ "speed": 1.16,
+ "hook": {
+  "line1": "Węgiel, który",
+  "line2": "można *zjeść?*",
+  "photo": "reyes-magos-bel-n/01",
+  "series": "Czy wiesz? · Trzech Króli"
+ },
+ "beats": [
+  {
+   "type": "counter",
+   "at_word": "ponad",
+   "count_word": "93",
+   "from": 0,
+   "to": 93,
+   "unit": "%",
+   "label": "tyle cukru ma sklepowy carbón dulce (etykieta)",
+   "cells": false,
+   "dur": 0.9
+  },
+  {
+   "type": "sticker",
+   "at_word": "cukier.",
+   "text": "→ prawie sam cukier"
+  },
+  {
+   "type": "photo",
+   "at_word": "W Hiszpanii",
+   "src": "calle-larios-navidad/01",
+   "caption": "Hiszpania · świąteczne ulice (ilustr.)",
+   "size": "l"
+  },
+  {
+   "type": "note",
+   "at_word": "6",
+   "lab": "kalendarz:",
+   "text": "6 stycznia – Trzech Króli"
+  },
+  {
+   "type": "photo",
+   "at_word": "Królowie",
+   "src": "reyes-magos-bel-n/03",
+   "caption": "Trzej Królowie · szopka (ilustr.)",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "prezenty.",
+   "src": "cabalgata-de-reyes-magos/04",
+   "caption": "Parada Trzech Króli · Jerez",
+   "size": "m"
+  },
+  {
+   "type": "list",
+   "at_word": "Grzeczne",
+   "title": "Kto co dostaje?",
+   "items": [
+    {
+     "text": "grzeczni → zabawki",
+     "at_word": "zabawki."
+    },
+    {
+     "text": "niegrzeczni → węgiel",
+     "at_word": "Niegrzeczne"
+    }
+   ]
+  },
+  {
+   "type": "sticker",
+   "at_word": "carbón",
+   "text": "→ carbón dulce"
+  },
+  {
+   "type": "note",
+   "at_word": "dulce,",
+   "text": "sam cukier",
+   "lab": "w środku:",
+   "dark": false
+  },
+  {
+   "type": "note",
+   "at_word": "czyli",
+   "dark": true,
+   "text": "= słodki węgiel",
+   "lab": "carbón dulce"
+  },
+  {
+   "type": "note",
+   "at_word": "Jak",
+   "lab": "PRZEPIS · krok 1",
+   "text": "syrop z cukru na ogień",
+   "type_word": "Syrop"
+  },
+  {
+   "type": "counter",
+   "at_word": "około",
+   "count_word": "130",
+   "from": 20,
+   "to": 130,
+   "unit": "°C",
+   "label": "do takiej temperatury gotuje się syrop",
+   "cells": false,
+   "dur": 0.8
+  },
+  {
+   "type": "list",
+   "at_word": "Potem",
+   "title": "Krok 2 – dodaj:",
+   "items": [
+    {
+     "text": "lukier",
+     "at_word": "lukier"
+    },
+    {
+     "text": "białko jaja",
+     "at_word": "białkiem"
+    },
+    {
+     "text": "czarny barwnik",
+     "at_word": "barwnik."
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "at_word": "sekund",
+   "text": "KILKA SEKUND"
+  },
+  {
+   "type": "note",
+   "at_word": "rośnie",
+   "lab": "krok 3:",
+   "text": "rośnie jak pianka…"
+  },
+  {
+   "type": "note",
+   "at_word": "ostygnięciu",
+   "dark": true,
+   "text": "…stygnie i twardnieje"
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "Wygląda",
+   "kicker": "EFEKT",
+   "headline": "Jak prawdziwa bryłka węgla"
+  },
+  {
+   "type": "note",
+   "at_word": "Skąd",
+   "lab": "pytanie:",
+   "text": "Skąd ten zwyczaj?"
+  },
+  {
+   "type": "stamp",
+   "at_word": "nikt",
+   "text": "POCZĄTEK NIEZNANY"
+  },
+  {
+   "type": "note",
+   "at_word": "Według",
+   "lab": "legenda nr 1",
+   "text": "paź, który wszystko widzi",
+   "type_word": "legendy"
+  },
+  {
+   "type": "photo",
+   "at_word": "legendy",
+   "src": "reyes-magos-bel-n/02",
+   "caption": "Według legendy…"
+  },
+  {
+   "type": "note",
+   "at_word": "Carbonilla,",
+   "lab": "paź Trzech Króli:",
+   "text": "Carbonilla"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Króli.",
+   "text": "→ pilnuje niegrzecznych"
+  },
+  {
+   "type": "photo",
+   "at_word": "Inna",
+   "src": "/home/claude/solysol-media/_photos/p2412/q11/cat-epiphany-in-spain/02.jpg",
+   "caption": "Pokłon Trzech Króli · B. Bermejo",
+   "pos": "50% 40%"
+  },
+  {
+   "type": "list",
+   "at_word": "mówi",
+   "title": "Druga opowieść",
+   "items": [
+    {
+     "text": "popiół z kadzidła",
+     "at_word": "kadzidła"
+    },
+    {
+     "text": "i mirry",
+     "at_word": "mirry"
+    },
+    {
+     "text": "przyniesionych do Betlejem",
+     "at_word": "Betlejem."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Betlejem.",
+   "src": "/home/claude/solysol-media/_photos/p2412/q11/cat-epiphany-in-spain/05.jpg",
+   "caption": "Dary Królów · Maestro Felipe",
+   "size": "m",
+   "offset": 0.5
+  },
+  {
+   "type": "note",
+   "at_word": "Włoszech",
+   "lab": "Włochy:",
+   "text": "Befana"
+  },
+  {
+   "type": "sticker",
+   "at_word": "czarownica",
+   "text": "→ dobra czarownica na miotle"
+  },
+  {
+   "type": "stamp",
+   "at_word": "miotle.",
+   "text": "WŁOCHY"
+  },
+  {
+   "type": "timeline",
+   "at_word": "nocy",
+   "title": "Noc z 5 na 6 stycznia",
+   "items": [
+    {
+     "year": "5.01",
+     "label": "Befana przylatuje",
+     "at_word": "5"
+    },
+    {
+     "year": "6.01",
+     "label": "słodycze…",
+     "at_word": "słodycze"
+    },
+    {
+     "year": "albo",
+     "label": "carbone dolce",
+     "at_word": "carbone"
+    }
+   ]
+  },
+  {
+   "type": "sticker",
+   "at_word": "najstarsza",
+   "text": "→ a najstarsza parada?"
+  },
+  {
+   "type": "photo",
+   "at_word": "parada",
+   "src": "reyes-magos-bel-n/05",
+   "caption": "Parada Trzech Króli (ilustr.)"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Alcoy.",
+   "text": "ALCOY"
+  },
+  {
+   "type": "counter",
+   "at_word": "Pierwsza",
+   "count_word": "1866",
+   "from": 1800,
+   "to": 1866,
+   "unit": "r.",
+   "label": "pierwsza wzmianka o paradzie w Alcoy",
+   "cells": false,
+   "dur": 0.9
+  },
+  {
+   "type": "sticker",
+   "at_word": "1866",
+   "text": "→ najstarsza w Hiszpanii",
+   "offset": 1.0
+  },
+  {
+   "type": "end",
+   "question": "Zasłużyłeś w tym roku na węgiel?"
+  }
+ ]
+}

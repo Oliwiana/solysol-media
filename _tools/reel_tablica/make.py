@@ -542,13 +542,18 @@ def mux(film, outdir, dur, audio_end, speed):
          '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-t', f'{dur:.3f}',
          '-movflags', '+faststart', out])
     if os.path.getsize(out) > MAX_BYTES:
-        print(f'reel.mp4 = {os.path.getsize(out) / 1e6:.2f} MB > 4 MB → 720×1280')
-        tmp = os.path.join(outdir, 'reel720.mp4')
-        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-vf', 'scale=720:1280:flags=lanczos', '-c:v', 'libx264', '-preset', 'veryfast',
-             '-crf', '28', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp])
+        # STANDARD 2b: zostaje 1080×1920, kodowanie dwuprzebiegowe (ok. 380 kb/s), 720p tylko w ostateczności
+        vk = max(250, int(3.75 * 8 * 1024 * 1024 / dur / 1000) - 128 - 15)
+        print(f'reel.mp4 = {os.path.getsize(out) / 1e6:.2f} MB > 4 MB → 2 przebiegi 1080×1920 @ {vk} kb/s')
+        tmp = os.path.join(outdir, 'reel2p.mp4'); plog = os.path.join(outdir, 'x264pass')
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', f'{vk}k', '-pass', '1',
+             '-passlogfile', plog, '-pix_fmt', 'yuv420p', '-an', '-f', 'mp4', os.devnull])
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', f'{vk}k', '-pass', '2',
+             '-passlogfile', plog, '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp])
         if os.path.getsize(tmp) > MAX_BYTES:
+            print('2 przebiegi nadal > 4 MB → 720×1280')
             run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-vf', 'scale=720:1280:flags=lanczos', '-c:v', 'libx264', '-preset', 'veryfast',
-                 '-crf', '31', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp])
+                 '-crf', '30', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp])
         os.replace(tmp, out)
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-vf', 'fps=1/4,scale=270:480,tile=7x2', '-frames:v', '1', '-q:v', '3', os.path.join(outdir, 'sheet.jpg')])
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-vf', 'scale=540:960', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '30',

@@ -140,7 +140,7 @@ H_.note=(b,t)=>{ popMain(b,t); typ(b.el.querySelector('.lab'),b.lab||'',b.t+0.25
 H_.counter=(b,t)=>{ popMain(b,t); const k=EO(b.tt,b.td,t); const v=b.from+(b.to-b.from)*k; const el=b.el.querySelector('.num');
   const s=fmt(t<b.tt?b.from:v,b.dec); if(el._s!==s){el._s=s;el.textContent=s;} el.style.color=k>=1?C.red:C.ink;
   const cells=b.el.querySelectorAll('.cell'); const n=cells.length; cells.forEach((c,i)=>{const a=b.tt+b.td*(i/n)*0.95; const q=E(a,0.15,t); c.style.opacity=q; c.style.transform=`scale(${q.toFixed(3)})`}); };
-function fmt(v,dec){ return (dec?v.toFixed(dec):Math.round(v).toString()).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,' ') }
+function fmt(v,dec){ const r=(dec?v.toFixed(dec):Math.round(v).toString()).replace('.',','); return Math.abs(v)<10000?r:r.replace(/\B(?=(\d{3})+(?!\d))/g,' ') }
 H_.list=(b,t)=>{ popMain(b,t); b.items.forEach((it,i)=>{ const li=b.el.querySelector('#'+b.id+'i'+i); const a=it.t; li.style.opacity=cl((t-a)/0.15); li.style.transform=`translateX(${(-30*(1-EO(a,0.3,t))).toFixed(1)}px)`;
   typ(li.querySelector('.it'),it.text,a,Math.min(0.5,tdur(it.text)),t,false); const ck=li.querySelector('.ck path'); const L=60; ck.style.strokeDasharray=L; ck.style.strokeDashoffset=L*(1-EO(a+0.12,0.25,t)); }); };
 H_.map=(b,t)=>{ popMain(b,t); const g=b.el;
