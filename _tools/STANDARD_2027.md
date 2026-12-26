@@ -41,3 +41,15 @@ Piętrowe: SOL / – y – / SÓL. Playfair Display 700, „y” kursywa złota 
 
 ## 0b. Ciekawe okładki (26.12, prośba Oliwii)
 Tytuł = haczyk (pytanie, zaskoczenie, „uważaj”, „kto…”), nie opis. Do wyboru w dane.json: "big" (duża złota liczba/data/znak, opcj. "big_note" kursywą, "big_size"), "mitfakt": true (pigułki MIT? / FAKT?). Liczby tylko potwierdzone. Zmieniaj układ co post, żeby siatka nie była monotonna.
+
+## 2b. WZÓR FILMU od 26.12.2026 (wybór Oliwii): reel o La Bajadilli
+Każdy nowy i każdy przerabiany film ma wyglądać jak `solysol/2026-12-27-bajadilla/reel.mp4` (arkusz kadrów: `solysol/2026-12-27-bajadilla/arkusz.jpg`). Pliki robocze: `/home/claude/agents/bajadilla/build.py` (jeśli brak – odtwórz wg opisu).
+- Ciemna (noir) tablica śledcza, brązowe tło, czerwona nitka, pinezki; kamera jedzie od elementu do elementu.
+- 50–60 s, 1080×1920 (jeśli > 4 MB – kodowanie dwuprzebiegowe ok. 380 kb/s, nie zmniejszaj do 720p bez potrzeby), 30 kl./s.
+- 35–45 elementów, nowy co 1,3–2 s: kolorowe polaroidy z podpisem, mapa wybrzeża z pinezkami, licznik liczb (np. 268 → 750), oś czasu z latami, kartka maszynowa z faktami, wycinek dokumentu (BOE itp.), pieczątki (ZATWIERDZONE, PRZYZNANY, kwoty), szkic/rysunek techniczny, porównanie (np. vs Banús).
+- Hak w 1–2 s: zdjęcie + duży napis z liczbą/pytaniem; napisy słowo po słowie (cyfry, nie słownie; „Sol y Sól”).
+- Plansza końcowa: porównanie/pytanie + „Obserwuj @solysol.pl”.
+- Lektor jeden fragment, „Marbeja”, przyspieszony do ok. 60 s; noir-bed 0,3, loudnorm −16 LUFS.
+- Tylko fakty z 2 źródeł; zdjęcia ilustracyjne podpisane; bez twarzy osób prywatnych i publicznych.
+- Przed oddaniem: 3 rundy klatek kontrolnych + arkusz 14 kadrów; okładka = cover-reel.jpg z repo (nie twórz nowej).
+- Tematy lekkie (tradycje, kuchnia) – ta sama mechanika, ale tablica jasna (kremowa); reszta – noir.
