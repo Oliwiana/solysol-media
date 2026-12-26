@@ -59,7 +59,7 @@ def build(spec,outdir,Wd=1080,Hd=1920):
                 js.append(f"typ('{eid}q',{json.dumps(b['text'])},{b.get('tt',t+0.3)},{b.get('td',1.6)},t);")
                 pad='44px 50px'
             cls='paper dark' if k=='dark' else 'paper'
-            els.append(f'<div class="e {cls}" id={eid} style="left:{x}px;top:{y}px;width:{w}px;padding:{pad};box-sizing:border-box;transform:rotate({rot}deg)"><div class=pin></div>{inner}</div>')
+            els.append(f'<div class="e {cls}" id={eid} style="left:{x}px;top:{y}px;width:{w}px;padding:{pad};box-sizing:border-box;transform:rotate({rot}deg){';background:'+b['bg'] if b.get('bg') else ''}"><div class=pin></div>{inner}</div>')
             js.append(f"pop('{eid}',{t},t,1.12);")
             pin=(x+w//2,y+6)
             if prev:
