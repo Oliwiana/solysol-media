@@ -20,7 +20,7 @@ def build(spec,outdir,Wd=1080,Hd=1920):
             els.append(f'<div class=e id={eid}a style="left:70px;top:{y}px;font-family:T;color:#efe6d2;font-size:96px;letter-spacing:.04em"></div><div class=e id={eid}b style="left:74px;top:{y+120}px;font-family:T;color:#F6C343;font-size:60px"></div>')
             js.append(f"typ('{eid}a',{json.dumps(b['a'])},{t},0.6,t);typ('{eid}b',{json.dumps(b['b'])},{b['tb']},0.5,t);")
             cams.append((t,y+300 if Wd<1500 else y+250)); prev=(Wd//2,y+260); y+=300; continue
-        if k in('photo','note','dark','list','count'):
+        if k in('photo','note','dark','list','count','num','svg'):
             w=b.get('w',(760 if Wd<1500 else 880) if k=='photo' else (860 if Wd<1500 else 1100)); x=((120 if Wd<1500 else 230) if side==0 else Wd-w-(120 if Wd<1500 else 230)) if k=='photo' else (Wd-w)//2
             rot=b.get('rot',(-2.5 if side==0 else 2.5)); side^=1
             if k=='photo':
@@ -28,6 +28,18 @@ def build(spec,outdir,Wd=1080,Hd=1920):
                 h=int(w*0.75)+26+96
                 inner=f'<img src="img/{fn}" style="width:100%;display:block"><div class=pc>{html.escape(b["cap"])}</div>'
                 pad='26px 26px 96px'
+            elif k=='num':
+                h=b.get('h',420)
+                inner=f'<div style="font-size:40px">{html.escape(b["title"])}</div><div style="font-family:I;font-weight:900;font-size:{b.get("fs",200)}px;color:#c0281b;line-height:1;margin-top:30px;text-align:center"><span id={eid}n>{b["a"]}</span><span style="font-size:60px;color:#1d1a16"> {html.escape(b.get("unit",""))}</span></div>'
+                js.append(f"{{const k=E({b.get('tn',t+0.5)},{b.get('dur',1.4)},t);document.getElementById('{eid}n').textContent=Math.round({b['a']}+({b['b']}-{b['a']})*k).toLocaleString('pl-PL')}}")
+                pad='44px 50px'
+            elif k=='svg':
+                h=b.get('h',640)
+                inner=f'<div style="font-size:38px">{html.escape(b["title"])}</div><svg viewBox="0 0 760 {h-170}" width="100%" height="{h-170}" style="margin-top:14px">{b["svg"]}</svg><div style="font-size:24px;opacity:.7">{html.escape(b.get("note",""))}</div>'
+                for j,(pid,a,d) in enumerate(b.get('draw',[])): js.append(f"str('{eid}{pid}',{a},{d},t);")
+                for j,(pid,a) in enumerate(b.get('pops',[])): js.append(f"{{const el=document.getElementById('{eid}{pid}');el.style.opacity=E({a},0.3,t)}}")
+                inner=inner.replace('id="','id="'+eid)
+                pad='40px 40px'
             elif k=='list':
                 h=170+len(b['items'])*86
                 inner=f'<div style="font-family:I;font-weight:900;font-size:40px;letter-spacing:.08em">{b["title"]}</div>'+''.join(f'<div class=li id={eid}l{j} style="opacity:0">— {html.escape(n)}</div>' for j,(n,_) in enumerate(b['items']))
