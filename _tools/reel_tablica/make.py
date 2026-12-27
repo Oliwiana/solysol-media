@@ -94,6 +94,19 @@ def find_word(words, phrase, after=0.0, end=False):
             return words[i + len(toks) - 1][2] if end else words[i][1]
     return None
 
+def merge_caps(words, rules):
+    # rules: [["tysiąc dziewięćset pięćdziesiątym siódmym", "1957"], ...] – tylko napisy (cyfry zamiast słów)
+    out = list(words); 
+    for ph, rep in rules:
+        toks = [nz(x) for x in ph.split() if nz(x)]
+        i = 0
+        while i <= len(out) - len(toks):
+            if all(nz(out[i + j][0]) == toks[j] for j in range(len(toks))):
+                tail = re.sub(r'^[\w\-]+', '', out[i + len(toks) - 1][0])
+                out[i:i + len(toks)] = [(rep + tail, out[i][1], out[i + len(toks) - 1][2])]
+            i += 1
+    return out
+
 def phrases(words, maxc=24):
     out, cur = [], []
     for k, (d, a, b) in enumerate(words):
@@ -446,7 +459,7 @@ def page(film, th, els, jb, creds, phr, hook_end, endT, hook_html):
                 hookfs=film.get('hook', {}).get('fs', 132), stampblend='multiply' if tname == 'noir' else 'normal',
                 topbg='rgba(0,0,0,.62)' if tname == 'noir' else 'rgba(239,227,204,.95)',
                 brandy='#F6C343' if tname == 'noir' else '#C9A24A',
-                hookfilt='grayscale(1) contrast(1.12) brightness(.95)' if tname == 'noir' else 'contrast(1.05) saturate(1.05)',
+                hookfilt=film.get('hook_filter') or ('grayscale(1) contrast(1.12) brightness(.95)' if tname == 'noir' else 'contrast(1.05) saturate(1.05)'),
                 hooktint='linear-gradient(180deg,rgba(8,10,20,.5),rgba(8,10,20,.12) 30%,rgba(8,10,20,.35) 50%,rgba(8,10,20,.93) 76%)' if tname == 'noir'
                 else 'linear-gradient(180deg,rgba(10,18,48,.45),rgba(10,18,48,.15) 36%,rgba(10,18,48,.92) 72%)',
                 **th)
@@ -594,7 +607,7 @@ def main():
     endT = endb['t'] if endb and (film['beats'][jb.index(endb)].get('at') is not None or film['beats'][jb.index(endb)].get('at_word')) else last_word + 0.3
     if endb: endb['t'] = endT
     dur = round(max(endT + float((endb or {}).get('dur', film.get('end_dur', 3.2))), (audio_end or 0) / speed + 0.5), 2)
-    phr = phrases(words)
+    phr = phrases(merge_caps(words, film.get('caption_merge', [])))
     open(os.path.join(out, 'index.html'), 'w').write(page(film, th, els, jb, creds, phr, hook_end, endT, hook_html(film, out)))
     info = dict(duration=dur, hook_end=round(hook_end, 2), end=round(endT, 2), elements=len([b for b in jb if b['k'] != 'end']), warnings=warn, credits=creds)
     for w_ in warn: print('UWAGA:', w_)

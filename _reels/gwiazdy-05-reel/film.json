@@ -1,0 +1,333 @@
+{
+ "theme": "noir",
+ "label": "GWIAZDY NA COSTA DEL SOL",
+ "audio": "_tts/gwiazdy-05-reel.mp3",
+ "words": "_reels/gwiazdy-05-reel/words.json",
+ "speed": 1.1,
+ "music": "_assets/zagadki/noir-bed.mp3",
+ "music_volume": 0.3,
+ "photo_filter": "contrast(1.06) saturate(1.05)",
+ "hook_filter": "contrast(1.05) saturate(1.05) brightness(.95)",
+ "hook": {
+  "line1": "Bardot boso",
+  "line2": "na plaży w *Torremolinos?*",
+  "photo": "playa-de-la-carihuela/04",
+  "series": "Gwiazdy na Costa del Sol #5"
+ },
+ "beats": [
+  {
+   "type": "photo",
+   "at_word": "Tak",
+   "src": "torremolinos-1960/05",
+   "caption": "Torremolinos · dawne zdjęcie",
+   "size": "l"
+  },
+  {
+   "type": "stamp",
+   "at_word": "tysiąc",
+   "text": "1957",
+   "fs": 70
+  },
+  {
+   "type": "photo",
+   "at_word": "Roger",
+   "src": "clapperboard/02",
+   "caption": "Reż. Roger Vadim · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "film",
+   "kicker": "1957 · Francja–Włochy",
+   "headline": "„Les bijoutiers du clair de lune”"
+  },
+  {
+   "type": "photo",
+   "at_word": "Torremolinos",
+   "src": "torremolinos-1960/03",
+   "caption": "Torremolinos · dawna osada rybacka",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "rybacka",
+   "text": "→ wtedy dzielnica Malagi"
+  },
+  {
+   "type": "note",
+   "at_word": "nazywa",
+   "lab": "Bardot o Torremolinos:",
+   "text": "„hiszpańskie Saint-Tropez”",
+   "type_word": "hiszpańskim"
+  },
+  {
+   "type": "photo",
+   "at_word": "Saint-Tropez",
+   "src": "torremolinos-1960/06",
+   "caption": "Plaża w Torremolinos · dawne zdjęcie",
+   "size": "m"
+  },
+  {
+   "type": "map",
+   "at_word": "Ekipa",
+   "title": "PLAN ZDJĘCIOWY · 1957",
+   "pins": [
+    {
+     "name": "torremolinos",
+     "at_word": "Ekipa"
+    },
+    {
+     "name": "mijas",
+     "at_word": "Mijas"
+    },
+    {
+     "name": "El Chorro",
+     "lon": -4.76,
+     "lat": 36.91,
+     "at_word": "Chorro"
+    },
+    {
+     "name": "malaga",
+     "at_word": "Miramar"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Mijas",
+   "offset": 0.2,
+   "src": "mijas-pueblo/01",
+   "caption": "Mijas",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "Grande",
+   "src": "alhaurin-el-grande/01",
+   "caption": "Alhaurín el Grande",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "wąwozu",
+   "src": "desfiladero-de-los-gaitanes/04",
+   "caption": "El Chorro · Desfiladero de los Gaitanes",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "hotelu",
+   "src": "intitle-miramar-intitle-hotel-intitle-malaga/02",
+   "caption": "Hotel Miramar · Malaga, dziś",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "Gwiazda",
+   "src": "playa-de-la-carihuela-torremolinos/05",
+   "caption": "La Carihuela · dawne zdjęcie",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "willi",
+   "text": "→ willa przy plaży"
+  },
+  {
+   "type": "photo",
+   "at_word": "planu",
+   "src": "donkey-andalusia/04",
+   "caption": "Osiołek · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "osiołka",
+   "text": "ADOPTOWANY",
+   "fs": 56
+  },
+  {
+   "type": "note",
+   "at_word": "Jej",
+   "lab": "Partner z planu:",
+   "text": "Stephen Boyd",
+   "type_word": "Stephen"
+  },
+  {
+   "type": "timeline",
+   "at_word": "dwa",
+   "title": "KARIERA PARTNERA",
+   "items": [
+    {
+     "year": "1957",
+     "label": "plan w Andaluzji",
+     "at_word": "dwa"
+    },
+    {
+     "year": "1959",
+     "label": "Messala w „Ben-Hurze”",
+     "at_word": "Messalę"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "cenzura",
+   "src": "newspaper-stack/02",
+   "caption": "Cenzura · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "Nie",
+   "src": "cine-alb-niz-m-laga/06",
+   "caption": "Kino w Maladze · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "kin",
+   "text": "NIE DO KIN",
+   "fs": 62
+  },
+  {
+   "type": "counter",
+   "at_word": "ponad",
+   "from": 0,
+   "to": 400,
+   "unit": "+",
+   "label": "zdjęć z planu odnalezionych po latach",
+   "cells": false,
+   "dur": 1.0,
+   "count_word": "czterysta"
+  },
+  {
+   "type": "note",
+   "at_word": "dwudziestym",
+   "lab": "Malaga · 2021",
+   "text": "wystawa zdjęć z planu",
+   "type_word": "pokazała"
+  },
+  {
+   "type": "stamp",
+   "at_word": "wystawa",
+   "text": "2021",
+   "green": true,
+   "fs": 64
+  },
+  {
+   "type": "note",
+   "at_word": "dekadę",
+   "lab": "Powrót:",
+   "text": "ponad 10 lat później",
+   "dark": true
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "filmie",
+   "kicker": "1971 · reż. Robert Enrico",
+   "headline": "„Boulevard du Rhum” – z Linem Venturą"
+  },
+  {
+   "type": "photo",
+   "at_word": "ratusz",
+   "src": "ayuntamiento-de-m-laga/01",
+   "caption": "Ratusz w Maladze",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Hawanie",
+   "text": "→ „hotel w Hawanie”"
+  },
+  {
+   "type": "note",
+   "at_word": "wrześniu",
+   "lab": "Wrzesień 1971:",
+   "text": "przyjeżdża Sophia Loren",
+   "type_word": "przyjeżdża"
+  },
+  {
+   "type": "stamp",
+   "at_word": "siedemdziesiątego",
+   "text": "IX 1971",
+   "fs": 60
+  },
+  {
+   "type": "sticker",
+   "at_word": "Sophia",
+   "text": "→ Sophia Loren"
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "Gra",
+   "kicker": "1971 · reż. Alberto Lattuada",
+   "headline": "„Bianco, rosso e…” – Loren jako zakonnica"
+  },
+  {
+   "type": "photo",
+   "at_word": "port",
+   "src": "puerto-de-m-laga/03",
+   "caption": "Port w Maladze, dziś",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Libii",
+   "text": "→ „port w Libii”"
+  },
+  {
+   "type": "note",
+   "at_word": "Dwudziestego",
+   "lab": "28.12.2025",
+   "text": "zmarła Brigitte Bardot (91 lat)",
+   "dark": true,
+   "type_word": "mija"
+  },
+  {
+   "type": "photo",
+   "at_word": "śmierci",
+   "src": "playa-de-la-carihuela/02",
+   "caption": "La Carihuela, dziś",
+   "size": "m"
+  },
+  {
+   "type": "end",
+   "at_word": "Który",
+   "question": "Który film z wybrzeża chcielibyście zobaczyć?"
+  }
+ ],
+ "caption_merge": [
+  [
+   "tysiąc dziewięćset pięćdziesiątym siódmym roku",
+   "1957"
+  ],
+  [
+   "dwa lata",
+   "2 lata"
+  ],
+  [
+   "ponad czterysta",
+   "ponad 400"
+  ],
+  [
+   "dwa tysiące dwudziestym pierwszym roku",
+   "2021"
+  ],
+  [
+   "tysiąc dziewięćset siedemdziesiątego pierwszego roku",
+   "1971"
+  ],
+  [
+   "Dwudziestego ósmego grudnia",
+   "28 grudnia"
+  ],
+  [
+   "Sol i Sól",
+   "Sol y Sól"
+  ]
+ ]
+}
