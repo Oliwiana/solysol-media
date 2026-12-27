@@ -1,0 +1,345 @@
+{
+ "theme": "noir",
+ "label": "ZAGADKI COSTA DEL SOL",
+ "audio": "_tts/fahd-reel-2027.mp3",
+ "words": "_reels/fahd-reel-2027/words.json",
+ "audio_end": "komentarzu.",
+ "speed": 1.25,
+ "photo_filter": "contrast(1.05) saturate(1.08)",
+ "hook_filter": "contrast(1.05) saturate(1.08)",
+ "hook": {
+  "line1": "Biały Dom",
+  "line2": "w _Marbelli?_",
+  "photo": "mezquita-de-marbella/01",
+  "series": "Zagadki Costa del Sol · #6"
+ },
+ "beats": [
+  {
+   "type": "photo",
+   "at_word": "Tak.",
+   "src": "white-house-north-portico/02",
+   "caption": "Biały Dom · Waszyngton (oryginał)",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "stoi",
+   "text": "→ w Marbelli od lat 80."
+  },
+  {
+   "type": "note",
+   "at_word": "Sprawa:",
+   "lab": "AKTA SPRAWY · Zagadki #6",
+   "text": "Król Fahd i saudyjska Marbella",
+   "type_word": "król",
+   "folder": true
+  },
+  {
+   "type": "map",
+   "at_word": "Złota",
+   "title": "ZŁOTA MILA",
+   "pins": [
+    {
+     "name": "estepona",
+     "at_word": "Złota"
+    },
+    {
+     "name": "puerto banus",
+     "at_word": "między"
+    },
+    {
+     "name": "marbella",
+     "at_word": "Marbellą"
+    },
+    {
+     "name": "malaga",
+     "at_word": "Puerto"
+    }
+   ],
+   "routes": [
+    {
+     "from": 1,
+     "to": 2,
+     "at_word": "Banús.",
+     "label": "ZŁOTA MILA"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Pałac",
+   "src": "marbella-villa/04",
+   "caption": "Willa w Marbelli · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "Pałac",
+   "offset": 0.5,
+   "src": "puerto-ban-s-yachts/05",
+   "caption": "Puerto Banús",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Mar-Mar.",
+   "text": "PAŁAC MAR-MAR",
+   "fs": 52
+  },
+  {
+   "type": "photo",
+   "at_word": "Białe",
+   "src": "white-house-north-portico/01",
+   "caption": "Kolumny i portyk · ilustracyjne",
+   "size": "l"
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "Prasa",
+   "kicker": "PRASA · 2002",
+   "headline": "„Kopia Białego Domu” na Złotej Mili"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Waszyngtonu.",
+   "text": "→ jak w Waszyngtonie"
+  },
+  {
+   "type": "list",
+   "at_word": "Na",
+   "title": "NA TERENIE PAŁACU",
+   "items": [
+    {
+     "text": "wille dla gości",
+     "at_word": "wille"
+    },
+    {
+     "text": "lądowisko dla helikopterów",
+     "at_word": "lądowisko"
+    },
+    {
+     "text": "prywatna klinika",
+     "at_word": "klinika."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "helikopterów",
+   "src": "helicopter-heliport/04",
+   "caption": "Lądowisko · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "prywatna",
+   "src": "stethoscope-doctor-hospital/01",
+   "caption": "Klinika · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "Obok",
+   "src": "mezquita-de-marbella/02",
+   "caption": "Meczet Króla Abdulaziza · Marbella",
+   "size": "l"
+  },
+  {
+   "type": "stamp",
+   "at_word": "1981",
+   "text": "UKOŃCZONY · 1981",
+   "fs": 50
+  },
+  {
+   "type": "sticker",
+   "at_word": "saudyjskie",
+   "text": "→ za saudyjskie pieniądze"
+  },
+  {
+   "type": "photo",
+   "at_word": "Sierpień",
+   "src": "boeing-747-saudi-arabian/01",
+   "caption": "Boeing linii saudyjskich · ilustracyjne",
+   "size": "l"
+  },
+  {
+   "type": "stamp",
+   "at_word": "2002",
+   "text": "VIII 2002",
+   "fs": 60
+  },
+  {
+   "type": "photo",
+   "at_word": "Genewy",
+   "src": "lake-geneva-jet-d-eau/01",
+   "caption": "Genewa",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "lotnisko",
+   "src": "malaga-airport-terminal-2/01",
+   "caption": "Lotnisko w Maladze",
+   "size": "s"
+  },
+  {
+   "type": "counter",
+   "at_word": "około",
+   "from": 0,
+   "to": 400,
+   "count_word": "400",
+   "label": "osób przy lądowaniu",
+   "cells": false,
+   "dur": 0.9
+  },
+  {
+   "type": "sticker",
+   "at_word": "początek.",
+   "text": "→ to dopiero początek"
+  },
+  {
+   "type": "counter",
+   "at_word": "szczycie",
+   "from": 400,
+   "to": 3000,
+   "count_word": "3000",
+   "label": "ludzi dworu w szczycie",
+   "cells": false,
+   "dur": 1.0
+  },
+  {
+   "type": "stamp",
+   "at_word": "ludzi.",
+   "text": "× 7,5",
+   "fs": 64
+  },
+  {
+   "type": "list",
+   "at_word": "Rodzina,",
+   "title": "DWÓR KRÓLA",
+   "items": [
+    {
+     "text": "rodzina",
+     "at_word": "Rodzina,"
+    },
+    {
+     "text": "urzędnicy",
+     "at_word": "urzędnicy,"
+    },
+    {
+     "text": "sekretarze",
+     "at_word": "sekretarze,"
+    },
+    {
+     "text": "kucharze",
+     "at_word": "kucharze."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "hotelach",
+   "src": "luxury-hotel-corridor/03",
+   "caption": "Hotel · ilustracyjne",
+   "size": "l"
+  },
+  {
+   "type": "stamp",
+   "at_word": "setki",
+   "text": "SETKI POKOI",
+   "fs": 56
+  },
+  {
+   "type": "money",
+   "style": "notes",
+   "at_word": "pieniądze?",
+   "notes": [
+    500,
+    200,
+    100
+   ],
+   "amount": "DZIESIĄTKI MLN",
+   "amount_word": "dziesiątki"
+  },
+  {
+   "type": "note",
+   "at_word": "Poprzedni",
+   "lab": "LATO 1999 · szacunki prasy",
+   "text": "dziesiątki milionów za jeden pobyt",
+   "type_word": "1999"
+  },
+  {
+   "type": "photo",
+   "at_word": "pobyt,",
+   "src": "euro-banknotes/04",
+   "caption": "ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "stamp",
+   "at_word": "prasa",
+   "text": "LATO 1999",
+   "fs": 54
+  },
+  {
+   "type": "sticker",
+   "at_word": "milionów.",
+   "text": "→ szacunki z 1999 roku"
+  },
+  {
+   "type": "timeline",
+   "at_word": "2005",
+   "title": "OŚ CZASU",
+   "items": [
+    {
+     "year": "1981",
+     "label": "meczet",
+     "at_word": "2005"
+    },
+    {
+     "year": "1999",
+     "label": "lato króla",
+     "at_word": "roku"
+    },
+    {
+     "year": "2002",
+     "label": "ostatnie wielkie lato",
+     "at_word": "król"
+    },
+    {
+     "year": "2005",
+     "label": "śmierć króla",
+     "at_word": "umiera."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Zdaniem",
+   "src": "riyadh-skyline/03",
+   "caption": "Rijad · dziś",
+   "size": "m"
+  },
+  {
+   "type": "note",
+   "at_word": "redakcji",
+   "dark": true,
+   "lab": "Zdaniem redakcji:",
+   "text": "takiego lata Marbella już nie zobaczy",
+   "type_word": "takiego"
+  },
+  {
+   "type": "photo",
+   "at_word": "zobaczy.",
+   "src": "puerto-ban-s-yachts/02",
+   "caption": "Marbella · Puerto Banús",
+   "size": "m"
+  },
+  {
+   "type": "end",
+   "at_word": "Ty?",
+   "question": "Pracowałbyś dla królewskiego dworu przez jedno lato?"
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "theme": "noir",
+ "label": "ZAGADKI COSTA DEL SOL",
+ "audio": "_tts/ballena-reel-2027.mp3",
+ "words": "_reels/ballena-reel-2027/words.json",
+ "audio_end": "komentarzu.",
+ "speed": 1.3,
+ "photo_filter": "contrast(1.05) saturate(1.08)",
+ "hook_filter": "contrast(1.05) saturate(1.08)",
+ "hook": {
+  "line1": "Ile pieniędzy",
+  "line2": "wyprano w _Marbelli?_",
+  "photo": "marbella-night/01",
+  "series": "Zagadki Costa del Sol · #9"
+ },
+ "beats": [
+  {
+   "type": "counter",
+   "at_word": "Według",
+   "from": 0,
+   "to": 250,
+   "unit": "mln €",
+   "count_word": "250",
+   "label": "według śledczych – ponad",
+   "cells": false,
+   "dur": 1.0
+  },
+  {
+   "type": "note",
+   "at_word": "Sprawa:",
+   "folder": true,
+   "lab": "AKTA SPRAWY · Zagadki #9",
+   "text": "Operacja Ballena Blanca",
+   "type_word": "operacja"
+  },
+  {
+   "type": "photo",
+   "at_word": "Biały",
+   "src": "moby-dick-whale-illustration/01",
+   "caption": "Biały wieloryb · rycina",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "wieloryb.",
+   "src": "balaenoptera-physalus-fin-whale/04",
+   "caption": "Kryptonim · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "note",
+   "at_word": "Wrzesień",
+   "lab": "WRZESIEŃ 2003",
+   "text": "Śledczy biorą pod lupę kancelarię w Marbelli",
+   "type_word": "Śledczy"
+  },
+  {
+   "type": "stamp",
+   "at_word": "2003",
+   "text": "IX 2003",
+   "fs": 54
+  },
+  {
+   "type": "photo",
+   "at_word": "kancelarii",
+   "src": "file-folders-archive/01",
+   "caption": "Akta · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Marzec",
+   "text": "AKCJA · III 2005",
+   "fs": 50
+  },
+  {
+   "type": "photo",
+   "at_word": "Wielka",
+   "src": "polic-a-nacional-coche-patrulla/05",
+   "caption": "Policía Nacional · ilustracyjne",
+   "size": "l"
+  },
+  {
+   "type": "counter",
+   "at_word": "41",
+   "from": 0,
+   "to": 41,
+   "count_word": "41",
+   "label": "zatrzymanych",
+   "cells": true,
+   "dur": 1.0
+  },
+  {
+   "type": "list",
+   "at_word": "Wśród",
+   "title": "WŚRÓD ZATRZYMANYCH",
+   "items": [
+    {
+     "text": "7 prawników",
+     "at_word": "prawników"
+    },
+    {
+     "text": "3 notariuszy",
+     "at_word": "notariuszy."
+    },
+    {
+     "text": "min. 6 narodowości",
+     "at_word": "narodowości."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "notariuszy.",
+   "src": "notary-seal-document/03",
+   "caption": "Pieczęć · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "Policja",
+   "src": "marbella-villa/04",
+   "caption": "Willa · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "counter",
+   "at_word": "zabezpiecza",
+   "from": 0,
+   "to": 251,
+   "count_word": "251",
+   "label": "zabezpieczonych nieruchomości",
+   "cells": false,
+   "dur": 1.0
+  },
+  {
+   "type": "photo",
+   "at_word": "42",
+   "src": "ferrari-classic-car/03",
+   "caption": "Luksusowe auto · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "stamp",
+   "at_word": "auta.",
+   "text": "42 AUTA",
+   "fs": 56
+  },
+  {
+   "type": "photo",
+   "at_word": "samoloty.",
+   "src": "learjet-private-jet/01",
+   "caption": "Prywatny odrzutowiec · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "jacht.",
+   "src": "puerto-ban-s-yachts/05",
+   "caption": "Jachty · Puerto Banús · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "jacht.",
+   "offset": 0.5,
+   "text": "ZABEZPIECZONE",
+   "fs": 48
+  },
+  {
+   "type": "money",
+   "style": "notes",
+   "at_word": "Do",
+   "notes": [
+    500,
+    200,
+    100
+   ],
+   "amount": "410 000 €",
+   "amount_word": "410"
+  },
+  {
+   "type": "sticker",
+   "at_word": "gotówce.",
+   "text": "→ w gotówce"
+  },
+  {
+   "type": "note",
+   "at_word": "Jak",
+   "dark": true,
+   "lab": "SCHEMAT · według śledczych",
+   "text": "klient → kancelaria → spółki",
+   "type_word": "kancelaria"
+  },
+  {
+   "type": "sticker",
+   "at_word": "spółki.",
+   "text": "→ spółki dla klientów"
+  },
+  {
+   "type": "photo",
+   "at_word": "Także",
+   "src": "wilmington-delaware-downtown/01",
+   "caption": "Delaware, USA · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Delaware.",
+   "text": "→ spółki także w USA"
+  },
+  {
+   "type": "timeline",
+   "at_word": "2010",
+   "title": "OŚ CZASU",
+   "items": [
+    {
+     "year": "2003",
+     "label": "śledztwo",
+     "at_word": "2010"
+    },
+    {
+     "year": "2005",
+     "label": "akcja policji",
+     "at_word": "rok."
+    },
+    {
+     "year": "2010",
+     "label": "proces w Maladze",
+     "at_word": "proces."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Na",
+   "src": "palacio-de-justicia-malaga/02",
+   "caption": "Sąd · Malaga",
+   "size": "m"
+  },
+  {
+   "type": "counter",
+   "at_word": "oskarżonych",
+   "from": 0,
+   "to": 19,
+   "count_word": "19",
+   "label": "oskarżonych",
+   "cells": true,
+   "dur": 0.8
+  },
+  {
+   "type": "photo",
+   "at_word": "Wyrok?",
+   "src": "court-gavel/01",
+   "caption": "Wyrok · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "podsłuchy",
+   "src": "rotary-telephone/01",
+   "caption": "Podsłuchy · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "stamp",
+   "at_word": "telefoniczne.",
+   "text": "UNIEWAŻNIONE",
+   "fs": 52
+  },
+  {
+   "type": "note",
+   "at_word": "Większość",
+   "lab": "WYROK · 2011",
+   "text": "większość oskarżonych uniewinniona",
+   "type_word": "zostaje"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Notariusze",
+   "text": "NOTARIUSZE: UNIEWINNIENI",
+   "green": true,
+   "fs": 42
+  },
+  {
+   "type": "note",
+   "at_word": "Zdaniem",
+   "dark": true,
+   "lab": "Zdaniem redakcji:",
+   "text": "zaczęło się jak trzęsienie ziemi – skończyło dużo ciszej",
+   "type_word": "sprawa,"
+  },
+  {
+   "type": "photo",
+   "at_word": "skończyła",
+   "src": "marbella-night/03",
+   "caption": "Marbella nocą",
+   "size": "m"
+  },
+  {
+   "type": "end",
+   "at_word": "Ty?",
+   "question": "Dziś łatwiej by to ukryć czy trudniej?"
+  }
+ ]
+}

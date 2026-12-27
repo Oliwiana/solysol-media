@@ -1,0 +1,303 @@
+{
+ "theme": "noir",
+ "label": "ZAGADKI COSTA DEL SOL",
+ "audio": "_tts/narco-reel-2027.mp3",
+ "words": "_reels/narco-reel-2027/words.json",
+ "audio_end": "komentarzu.",
+ "speed": 1.35,
+ "photo_filter": "contrast(1.05) saturate(1.08)",
+ "hook_filter": "contrast(1.05) saturate(1.08)",
+ "hook": {
+  "line1": "Ile jest",
+  "line2": "_narkołodzi?_",
+  "photo": "tarifa-coast/02",
+  "series": "Zagadki Costa del Sol · #11"
+ },
+ "beats": [
+  {
+   "type": "counter",
+   "at_word": "Według",
+   "from": 0,
+   "to": 600,
+   "count_word": "600.",
+   "label": "podejrzanych łodzi – raport rządu",
+   "cells": false,
+   "dur": 1.0
+  },
+  {
+   "type": "note",
+   "at_word": "Sprawa:",
+   "folder": true,
+   "lab": "AKTA SPRAWY · Zagadki #11",
+   "text": "Narcolanchas – nocne łodzie",
+   "type_word": "narcolanchas."
+  },
+  {
+   "type": "map",
+   "at_word": "Nocne",
+   "title": "CIEŚNINA GIBRALTARSKA",
+   "pins": [
+    {
+     "name": "tarifa",
+     "at_word": "Nocne"
+    },
+    {
+     "name": "algeciras",
+     "at_word": "łodzie"
+    },
+    {
+     "name": "tanger",
+     "at_word": "przemytników."
+    },
+    {
+     "name": "ceuta",
+     "at_word": "Narcolancha"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Narcolancha",
+   "src": "strait-of-gibraltar-from-space/02",
+   "caption": "Cieśnina z orbity",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "szybka",
+   "src": "rigid-inflatable-boat-outboard-engines/03",
+   "caption": "Łódź półsztywna · ilustracyjne",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "silnikami",
+   "text": "→ silniki za rufą"
+  },
+  {
+   "type": "photo",
+   "at_word": "9.02.2024",
+   "src": "barbate-port/01",
+   "caption": "Port w Barbate",
+   "size": "l"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Barbate.",
+   "text": "9.02.2024",
+   "fs": 56
+  },
+  {
+   "type": "photo",
+   "at_word": "taranuje",
+   "src": "night-sea-waves/01",
+   "caption": "Noc · ilustracyjne",
+   "size": "s"
+  },
+  {
+   "type": "photo",
+   "at_word": "Guardia",
+   "src": "guardia-civil-patrol-boat/02",
+   "caption": "Guardia Civil · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Civil.",
+   "text": "STARANOWANA",
+   "fs": 50
+  },
+  {
+   "type": "note",
+   "at_word": "Ginie",
+   "dark": true,
+   "lab": "BARBATE · luty 2024",
+   "text": "2 funkcjonariuszy nie żyje",
+   "type_word": "funkcjonariuszy."
+  },
+  {
+   "type": "sticker",
+   "at_word": "wcześniej.",
+   "text": "→ cofnijmy się do 2018"
+  },
+  {
+   "type": "note",
+   "at_word": "26.10.2018",
+   "lab": "DEKRET · 26.10.2018",
+   "text": "szybkie łodzie = towar zakazany",
+   "type_word": "uznaje"
+  },
+  {
+   "type": "photo",
+   "at_word": "Rząd",
+   "src": "palacio-de-la-moncloa/02",
+   "caption": "Moncloa · Madryt",
+   "size": "s"
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "Madrycie",
+   "kicker": "BOE · 27.10.2018",
+   "headline": "Real Decreto-ley 16/2018"
+  },
+  {
+   "type": "stamp",
+   "at_word": "zakazany.",
+   "text": "TOWAR ZAKAZANY",
+   "fs": 50
+  },
+  {
+   "type": "list",
+   "at_word": "Dłuższe",
+   "title": "ZAKAZANE ŁODZIE",
+   "items": [
+    {
+     "text": "ponad 8 m długości",
+     "at_word": "metrów."
+    },
+    {
+     "text": "do 8 m, ale od 150 kW",
+     "at_word": "kilowatów."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "Legalnie",
+   "src": "agencia-tributaria/03",
+   "caption": "Rejestr prowadzi skarbówka",
+   "size": "m"
+  },
+  {
+   "type": "sticker",
+   "at_word": "rejestru.",
+   "text": "→ tylko z wpisem do rejestru"
+  },
+  {
+   "type": "note",
+   "at_word": "Maj",
+   "lab": "RAPORT · MAJ 2026",
+   "text": "Departament Bezpieczeństwa Narodowego",
+   "type_word": "Raport"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Departamentu",
+   "text": "MAJ 2026",
+   "fs": 56
+  },
+  {
+   "type": "counter",
+   "at_word": "ponad",
+   "from": 0,
+   "to": 600,
+   "count_word": "600",
+   "label": "podejrzanych szybkich łodzi",
+   "cells": false,
+   "dur": 0.9
+  },
+  {
+   "type": "stamp",
+   "at_word": "łodzi.",
+   "text": "600+",
+   "fs": 64
+  },
+  {
+   "type": "photo",
+   "at_word": "Do",
+   "src": "guardia-civil-patrol-boat/04",
+   "caption": "Patrol · ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "list",
+   "at_word": "coraz",
+   "title": "RAPORT OSTRZEGA",
+   "items": [
+    {
+     "text": "rosnąca agresja wobec służb",
+     "at_word": "agresja"
+    },
+    {
+     "text": "broń wojenna",
+     "at_word": "wojenna."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "pościgu",
+   "src": "huelva-coast/01",
+   "caption": "Wybrzeże Huelvy",
+   "size": "m"
+  },
+  {
+   "type": "sticker",
+   "at_word": "funkcjonariusze.",
+   "text": "→ kolejna tragedia"
+  },
+  {
+   "type": "timeline",
+   "at_word": "Przemytnicy",
+   "title": "OŚ CZASU",
+   "items": [
+    {
+     "year": "2018",
+     "label": "łodzie zakazane",
+     "at_word": "Przemytnicy"
+    },
+    {
+     "year": "2024",
+     "label": "Barbate",
+     "at_word": "płyną"
+    },
+    {
+     "year": "2026",
+     "label": "raport: 600+",
+     "at_word": "też"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "at_word": "górę",
+   "src": "sanlucar-de-barrameda-guadalquivir/04",
+   "caption": "Sanlúcar · ujście Gwadalkiwiru",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "Rząd",
+   "src": "guadalquivir-marshes-do-ana/01",
+   "caption": "Gwadalkiwir z orbity",
+   "size": "s"
+  },
+  {
+   "type": "stamp",
+   "at_word": "zapowiada",
+   "text": "ZAPORY NA RZECE",
+   "fs": 52
+  },
+  {
+   "type": "note",
+   "at_word": "Zdaniem",
+   "dark": true,
+   "lab": "Zdaniem redakcji:",
+   "text": "to wyścig, w którym państwo wciąż goni",
+   "type_word": "wyścig,"
+  },
+  {
+   "type": "photo",
+   "at_word": "goni.",
+   "src": "cadiz-coast-lighthouse/03",
+   "caption": "Wybrzeże Kadyksu",
+   "size": "m"
+  },
+  {
+   "type": "end",
+   "at_word": "Ty?",
+   "question": "Zapory na rzece pomogą?"
+  }
+ ]
+}
