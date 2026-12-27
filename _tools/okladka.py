@@ -8,6 +8,7 @@
 #   "formats": ["feed", "reel"]}  -> out_dir/cover-feed.jpg (1080×1350), out_dir/cover-reel.jpg (1080×1920, tekst w strefie 4:5)
 #   format "yt" -> out_dir/cover-yt.jpg (1280×720, miniatura YouTube: tekst po lewej, granat od lewej). Opcjonalne klucze
 #   tylko dla yt: "pos_yt", "title_yt", "sub_yt", "badge_yt", "ts_yt" (gdy brak – używane są pos/title/sub/badge).
+#   yt od 27.12: logo piętrowe jak w feed/reel; "big"/"big_note"/"mitfakt" działają też w yt ("big_size_yt", domyślnie 150), "ks_yt" – rozmiar kickera.
 # Zasady: tytuł 4–9 słów, jedno słowo w <em>; krótki myślnik „–”; zdjęcie kolorowe, jasne, pokazuje temat; bez naklejek i rastrów.
 import json, sys, os, subprocess, html
 F = 'file:///home/claude/tools/node_modules/@fontsource/'
@@ -51,10 +52,10 @@ def page_yt(d, W=1280, H=720):
 <img src="file://{d['img']}" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:{g('pos','center')}">
 <div style="position:absolute;inset:0;background:linear-gradient(90deg,#0A1230 0%,rgba(10,18,48,.94) 34%,rgba(10,18,48,.6) 52%,rgba(10,18,48,0) 72%)"></div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(0deg,rgba(10,18,48,.6),rgba(10,18,48,0))"></div>
-<div style="position:absolute;left:60px;top:46px;color:#fff;display:flex;align-items:center;gap:22px"><span class="logo">SOL <em>y</em> SÓL</span><span style="width:2px;height:26px;background:#C9A24A"></span><span style="font:600 16px/1 Montserrat;letter-spacing:.2em;text-transform:uppercase">Costa del Sol po polsku</span></div>
+<div style="position:absolute;left:60px;top:34px;color:#fff;display:flex;align-items:center;gap:22px"><span style="display:inline-flex;flex-direction:column;align-items:center;letter-spacing:.08em;font:700 30px/0.95 'Playfair Display';text-shadow:0 1px 10px rgba(10,18,48,.7)">SOL<span style="display:flex;align-items:center;gap:7px;margin:2px 0;color:#E2BE62;font:700 italic 27px/1 'Playfair Display';letter-spacing:0"><i style="width:24px;height:2px;background:#C9A24A;display:block"></i>y<i style="width:24px;height:2px;background:#C9A24A;display:block"></i></span>SÓL</span><span style="width:2px;height:60px;background:#C9A24A"></span><span style="font:600 16px/1 Montserrat;letter-spacing:.2em;text-transform:uppercase">Costa del Sol po polsku</span></div>
 {badge}
 <div style="position:absolute;left:60px;width:{d.get('textw_yt', 700)}px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;padding-top:40px">
-<div style="color:#C9A24A;margin-bottom:20px;font:600 19px/1.2 Montserrat;letter-spacing:.2em;text-transform:uppercase">{d['kicker']}</div>
+{big_html(dict(d, big_size=d.get('big_size_yt', 150))) if d.get('big') or d.get('mitfakt') else ''}<div style="color:#C9A24A;margin-bottom:20px;font:600 {d.get('ks_yt', 19)}px/1.2 Montserrat;letter-spacing:.2em;text-transform:uppercase">{d['kicker']}</div>
 <h1 style="font:700 {ts}px/1.06 'Playfair Display';color:#fff;margin:0">{title}</h1>
 <div style="width:90px;height:3px;background:#C9A24A;margin:26px 0 20px"></div>
 <p style="margin:0;color:#F3EEE4;font:500 24px/1.45 Montserrat">{sub}</p></div>
