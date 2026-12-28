@@ -1,0 +1,290 @@
+{
+ "kicker": "ILE KUPISZ ZA… · OK. 300 TYS. €",
+ "title1": "Co kupisz",
+ "title2": "za ok. 300 tys. €",
+ "subtitle": "7 okolic od Duquesy po Torremolinos. Od 270 do 330 tys. €.",
+ "fbsub": "Manilva, Casares, Estepona, Mijas, Fuengirola, Benalmádena, Torremolinos.",
+ "storysub": "7 okolic · od 270 do 330 tys. €",
+ "note": "Ceny ofertowe z 28.12.2026, rynek wtórny. Kupujący nie płaci prowizji biura.<br>Do ceny dochodzi ok. 9–11% podatków i opłat.",
+ "contact": "Wyślemy pełne opisy, plany i zdjęcia – po polsku, od pierwszej wiadomości po klucze.",
+ "reel_hook": "Od 270 do 330 tys. € · 7 okolic",
+ "offs": {
+  "1": [
+   90,
+   70
+  ],
+  "2": [
+   40,
+   -110
+  ],
+  "3": [
+   30,
+   100
+  ],
+  "4": [
+   -40,
+   110
+  ],
+  "5": [
+   30,
+   180
+  ],
+  "6": [
+   -210,
+   -40
+  ],
+  "7": [
+   -100,
+   140
+  ]
+ },
+ "reel_imgs": {
+  "1": "/home/claude/lln/oferty/R5463763/11.jpg",
+  "2": "/home/claude/lln/oferty/R5494933/04.jpg",
+  "3": "/home/claude/lln/oferty/R5261071/15.jpg",
+  "4": "/home/claude/lln/oferty/R5452258/06.jpg",
+  "5": "/home/claude/lln/oferty/R4880848/12.jpg",
+  "6": "/home/claude/lln/oferty/R5322565/02.jpg",
+  "7": "/home/claude/lln/oferty/R5444254/08.jpg"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "/home/claude/lln/oferty/R5463763/01.jpg",
+   "lon": -5.232,
+   "lat": 36.356,
+   "area": "La Duquesa · Manilva",
+   "short": "Duquesa",
+   "typ": "Apartament",
+   "title": "Taras ze szkłem, <em>za nim pole golfowe</em>",
+   "price": "286 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "110 m²"
+    ],
+    [
+     "Taras",
+     "47 m²"
+    ],
+    [
+     "Cena",
+     "286 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Przeszklony taras – latem otwarty, zimą ogród zimowy",
+    "Ok. 5 minut do mariny i plaż",
+    "Garaż na auto i motocykl, osiedle strzeżone"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "/home/claude/lln/oferty/R5494933/01.jpg",
+   "lon": -5.215,
+   "lat": 36.386,
+   "area": "Casares Playa",
+   "short": "Casares",
+   "typ": "Penthouse",
+   "title": "Tarasy większe <em>niż mieszkanie</em>",
+   "price": "315 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "3"
+    ],
+    [
+     "Powierzchnia",
+     "106 m²"
+    ],
+    [
+     "Tarasy",
+     "146 m²"
+    ],
+    [
+     "Cena",
+     "315 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Solarium z widokiem na morze i góry",
+    "3 łazienki, wystawa południowa",
+    "Basen, garaż podziemny, osiedle zamknięte"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "/home/claude/lln/oferty/R5261071/01.jpg",
+   "lon": -5.146,
+   "lat": 36.427,
+   "area": "Estepona",
+   "short": "Estepona",
+   "typ": "Apartament",
+   "title": "Licencja turystyczna <em>w kurorcie golfowym</em>",
+   "price": "319 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "3"
+    ],
+    [
+     "Powierzchnia",
+     "132 m²"
+    ],
+    [
+     "Taras",
+     "20 m²"
+    ],
+    [
+     "Cena",
+     "319 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Jadalnię można zamienić w 4. sypialnię lub biuro",
+    "Na miejscu golf 18 dołków, spa i ochrona 24 h",
+    "Kilka minut do plaż, portu i starówki"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "/home/claude/lln/oferty/R5452258/01.jpg",
+   "lon": -4.712,
+   "lat": 36.49,
+   "area": "Calahonda · Mijas Costa",
+   "short": "Calahonda",
+   "typ": "Apartament",
+   "title": "Własny ogród <em>i widok na morze</em>",
+   "price": "330 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "97 m²"
+    ],
+    [
+     "Taras",
+     "28 m²"
+    ],
+    [
+     "Cena",
+     "330 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Prywatny ogród ok. 40 m² z patio",
+    "Taras na południowy wschód, 2 łazienki",
+    "Basen, ogrody, parking zamykany na pilota"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "/home/claude/lln/oferty/R4880848/12.jpg",
+   "lon": -4.617,
+   "lat": 36.556,
+   "area": "Los Boliches · Fuengirola",
+   "short": "Fuengirola",
+   "typ": "Penthouse",
+   "title": "Solarium na dachu <em>i licencja turystyczna</em>",
+   "price": "270 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "1"
+    ],
+    [
+     "Powierzchnia",
+     "65 m²"
+    ],
+    [
+     "Tarasy",
+     "47 m²"
+    ],
+    [
+     "Cena",
+     "270 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Plaża i promenada 8–10 minut pieszo",
+    "Stacja kolejki na lotnisko 5 minut pieszo",
+    "Umeblowany, basen, ochrona 24 h"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "/home/claude/lln/oferty/R5322565/03.jpg",
+   "lon": -4.552,
+   "lat": 36.582,
+   "area": "Torrequebrada · Benalmádena",
+   "short": "Benalmádena",
+   "typ": "Apartament",
+   "title": "Ogród przed domem, <em>plaża na spacer</em>",
+   "price": "299 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "75 m²"
+    ],
+    [
+     "Taras",
+     "20 m²"
+    ],
+    [
+     "Cena",
+     "299 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Prywatny ogród z grillem, basen wspólny",
+    "Blisko szkoły międzynarodowej",
+    "Umeblowany, 2 łazienki, ogrzewanie"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "/home/claude/lln/oferty/R5444254/07.jpg",
+   "lon": -4.5,
+   "lat": 36.62,
+   "area": "Torremolinos",
+   "short": "Torremolinos",
+   "typ": "Apartament",
+   "title": "Kilka kroków <em>od morza</em>",
+   "price": "310 tys. €",
+   "stats": [
+    [
+     "Sypialnie",
+     "2"
+    ],
+    [
+     "Powierzchnia",
+     "68 m²"
+    ],
+    [
+     "Do kolejki",
+     "3 min"
+    ],
+    [
+     "Cena",
+     "310 tys. €"
+    ]
+   ],
+   "bullets": [
+    "Duży taras, osiedle zamknięte z basenem",
+    "Prywatne miejsce parkingowe",
+    "Szkoły, sklepy i komunikacja na miejscu"
+   ]
+  }
+ ]
+}
