@@ -1,0 +1,356 @@
+{
+"theme": "noir",
+"label": "HISTORIA · GIBRALTAR",
+"audio": "_tts/tracer-2027-01-09-m.mp3",
+"words": "_tts/tracer-2027-01-09-m.words.json",
+"audio_end": "to tutaj",
+"speed": 1.22,
+"music": "_assets/zagadki/noir-bed.mp3",
+"music_volume": 0.3,
+"caption_merge": [
+[
+"Sześciu",
+"6"
+],
+[
+"tysiąc dziewięćset czterdziesty pierwszy",
+"1941"
+],
+[
+"dwóch",
+"2"
+],
+[
+"trzech",
+"3"
+],
+[
+"dwie",
+"2"
+],
+[
+"siedem",
+"7"
+],
+[
+"Czterdzieści pięć tysięcy",
+"45 000"
+],
+[
+"tysiąc dziewięćset dziewięćdziesiątym siódmym",
+"1997"
+],
+[
+"dwa tysiące ósmym",
+"2008"
+]
+],
+"hook": {
+"line1": "*6 ludzi*",
+"line2": "_zamurowanych_ w Skale?",
+"photo": "great-siege-tunnels-gibraltar/02",
+"series": "Historia · Gibraltar · 1941"
+},
+"beats": [
+{
+"type": "photo",
+"at_word": "Gibraltaru",
+"src": "rock-of-gibraltar/05",
+"caption": "Skała Gibraltaru",
+"size": "l"
+},
+{
+"type": "sticker",
+"at_word": "ochotnika",
+"text": "→ NA OCHOTNIKA"
+},
+{
+"type": "stamp",
+"at_word": "lata",
+"text": "NA LATA"
+},
+{
+"type": "photo",
+"at_word": "Rok",
+"src": "gibraltar-1942/02",
+"caption": "Reflektory nad Skałą, 1942",
+"size": "m"
+},
+{
+"type": "stamp",
+"at_word": "pierwszy",
+"text": "1941",
+"fs": 80
+},
+{
+"type": "photo",
+"at_word": "Brytyjczycy",
+"src": "strait-of-gibraltar-satellite/07",
+"caption": "Cieśnina z kosmosu",
+"size": "m"
+},
+{
+"type": "map",
+"at_word": "Niemcy",
+"title": "CIEŚNINA GIBRALTARSKA",
+"pins": [
+{
+"name": "gibraltar",
+"at_word": "zajmą"
+},
+{
+"name": "algeciras",
+"at_word": "Gibraltar"
+},
+{
+"name": "ceuta",
+"at_word": "Kontradmirał"
+}
+]
+},
+{
+"type": "note",
+"at_word": "John",
+"lab": "Wywiad marynarki:",
+"text": "kontradmirał J. Godfrey – tajny plan",
+"type_word": "wywiadu"
+},
+{
+"type": "note",
+"at_word": "plan",
+"dark": true,
+"folder": true,
+"lab": "ŚCIŚLE TAJNE",
+"text": "OPERACJA TRACER",
+"type_word": "Operację"
+},
+{
+"type": "stamp",
+"at_word": "Tracer",
+"text": "TAJNE"
+},
+{
+"type": "photo",
+"at_word": "głębi",
+"src": "rock-of-gibraltar/06",
+"caption": "Wnętrze Skały · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "photo",
+"at_word": "ukryta",
+"src": "great-siege-tunnels-gibraltar/06",
+"caption": "Korytarz w Skale · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "sticker",
+"at_word": "komora",
+"text": "→ UKRYTA KOMORA"
+},
+{
+"type": "counter",
+"at_word": "Mają",
+"from": 0,
+"to": 6,
+"unit": "osób",
+"label": "załoga komory",
+"dur": 0.8
+},
+{
+"type": "list",
+"at_word": "dowódca",
+"title": "ZAŁOGA",
+"items": [
+{
+"text": "1 dowódca",
+"at_word": "dowódca"
+},
+{
+"text": "2 lekarzy",
+"at_word": "lekarzy"
+},
+{
+"text": "3 radiotelegrafistów",
+"at_word": "radiotelegrafistów"
+}
+]
+},
+{
+"type": "photo",
+"at_word": "szczeliny",
+"src": "strait-of-gibraltar-map/02",
+"caption": "Mapa cieśniny, 1938",
+"size": "l"
+},
+{
+"type": "sticker",
+"at_word": "zatokę",
+"text": "→ ZATOKA"
+},
+{
+"type": "photo",
+"at_word": "Śródziemne",
+"src": "europa-point-lighthouse/02",
+"caption": "Morze Śródziemne · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "photo",
+"at_word": "statki",
+"src": "cargo-ship-mediterranean/04",
+"caption": "Statek · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "photo",
+"at_word": "radio",
+"src": "vintage-radio-microphone-1930s/03",
+"caption": "Radio z epoki · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "counter",
+"at_word": "Zapasy",
+"from": 0,
+"to": 7,
+"unit": "lat",
+"label": "zapasy jedzenia",
+"dur": 0.8,
+"count_word": "siedem"
+},
+{
+"type": "stamp",
+"at_word": "lat",
+"text": "7 LAT"
+},
+{
+"type": "counter",
+"at_word": "Zbiornik",
+"from": 0,
+"to": 45,
+"unit": "tys. l",
+"label": "zbiornik wody",
+"dur": 1.0,
+"count_word": "Czterdzieści",
+"cells": false
+},
+{
+"type": "note",
+"at_word": "Prąd",
+"lab": "Prąd do radia:",
+"text": "rower + prądnica",
+"type_word": "roweru"
+},
+{
+"type": "sticker",
+"at_word": "pedałować",
+"text": "→ PEDAŁUJ!"
+},
+{
+"type": "note",
+"at_word": "Plan",
+"lab": "Na wypadek śmierci:",
+"text": "zabalsamować, pochować przy wejściu",
+"type_word": "Zmarłego"
+},
+{
+"type": "photo",
+"at_word": "Zmarłego",
+"src": "file-folders-archive/05",
+"caption": "Akta · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "stamp",
+"at_word": "wejściu",
+"text": "NA WSZELKI WYPADEK",
+"fs": 44
+},
+{
+"type": "photo",
+"at_word": "operację",
+"src": "typewriter-vintage-letter/01",
+"caption": "Maszyna do pisania · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "note",
+"at_word": "Fleming",
+"lab": "W operacji:",
+"text": "Ian Fleming – twórca Bonda",
+"type_word": "Fleming"
+},
+{
+"type": "stamp",
+"at_word": "Bonda",
+"text": "007"
+},
+{
+"type": "photo",
+"at_word": "Ale",
+"src": "gibraltar-world-war-ii-tunnels/04",
+"caption": "Tunel wojskowy w Skale",
+"size": "l"
+},
+{
+"type": "stamp",
+"at_word": "użyto",
+"text": "NIGDY NIE UŻYTO",
+"fs": 50
+},
+{
+"type": "timeline",
+"at_word": "Dopiero",
+"title": "KOMORA W SKALE",
+"items": [
+{
+"year": "1941",
+"label": "tajny plan",
+"at_word": "Dopiero"
+},
+{
+"year": "1997",
+"label": "odkrycie",
+"at_word": "siódmym"
+},
+{
+"year": "2008",
+"label": "lekarz potwierdza",
+"at_word": "ósmym"
+}
+]
+},
+{
+"type": "photo",
+"at_word": "grotołazi",
+"src": "st-michael-s-cave-gibraltar/04",
+"caption": "Jaskinia w Skale · zdj. ilustracyjne",
+"size": "m"
+},
+{
+"type": "sticker",
+"at_word": "odnajdują",
+"text": "→ ODNALEZIONA"
+},
+{
+"type": "photo",
+"at_word": "lekarzy",
+"src": "great-siege-tunnels-gibraltar/01",
+"caption": "Korytarz w Skale",
+"size": "m"
+},
+{
+"type": "stamp",
+"at_word": "potwierdza",
+"text": "POTWIERDZONE",
+"green": true
+},
+{
+"type": "end",
+"question": "Wytrzymałbyś rok zamknięty w skale?"
+}
+],
+"photo_filter": "contrast(1.05) saturate(1.0)",
+"hook_filter": "contrast(1.05) brightness(1.05)"
+}
