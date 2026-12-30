@@ -1,0 +1,323 @@
+{
+ "theme": "noir",
+ "label": "HISTORIA · COSTA DEL SOL",
+ "audio": "_tts/costabella-2027-01-23-m.mp3",
+ "words": "_tts/costabella-2027-01-23-m.words.json",
+ "audio_end": "wybrał",
+ "speed": 1.12,
+ "music": "_assets/zagadki/noir-bed.mp3",
+ "music_volume": 0.3,
+ "caption_merge": [
+  [
+   "tysiąc dziewięćset dwudziesty dziewiąty",
+   "1929"
+  ],
+  [
+   "dwudziestych",
+   "20"
+  ],
+  [
+   "pięćdziesiąte",
+   "50"
+  ],
+  [
+   "pięćdziesiątych",
+   "50"
+  ],
+  [
+   "dwie",
+   "2"
+  ]
+ ],
+ "hook": {
+  "line1": "*Costabella*",
+  "line2": "zamiast _Costa del Sol?_",
+  "photo": "costa-del-sol-playa/05",
+  "series": "Historia · Costa del Sol"
+ },
+ "beats": [
+  {
+   "type": "photo",
+   "at_word": "przykład",
+   "src": "la-concha-marbella/01",
+   "caption": "Marbella · Costa del Sol dziś",
+   "size": "l"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Costabella",
+   "text": "COSTABELLA?",
+   "fs": 60
+  },
+  {
+   "type": "note",
+   "at_word": "Koniec",
+   "lab": "Almería",
+   "text": "koniec lat 20.",
+   "type_word": "Koniec"
+  },
+  {
+   "type": "note",
+   "at_word": "Rodolfo",
+   "lab": "Hotelarz z Austrii:",
+   "text": "Rodolfo Lussnigg",
+   "type_word": "Rodolfo"
+  },
+  {
+   "type": "photo",
+   "at_word": "hotel",
+   "src": "alcazaba-de-almer-a/04",
+   "caption": "Almería · Alcazaba",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "Almerii",
+   "src": "cabo-de-gata-genoveses/04",
+   "caption": "Wybrzeże Almerii",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "dziewiąty",
+   "text": "1929",
+   "fs": 80
+  },
+  {
+   "type": "photo",
+   "at_word": "Sewilli",
+   "src": "sevilla-plaza-de-espa-a/03",
+   "caption": "Sewilla · Plaza de España",
+   "size": "m"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Barcelonie",
+   "text": "→ SEWILLA + BARCELONA"
+  },
+  {
+   "type": "note",
+   "at_word": "turyści",
+   "lab": "Pomysł:",
+   "text": "Barcelona → Sewilla wzdłuż morza",
+   "type_word": "jechali"
+  },
+  {
+   "type": "photo",
+   "at_word": "morza",
+   "src": "almu-car-coast/01",
+   "caption": "Wybrzeże Andaluzji · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "note",
+   "at_word": "Wymyśla",
+   "dark": true,
+   "folder": true,
+   "lab": "NOWA NAZWA:",
+   "text": "COSTA DEL SOL",
+   "type_word": "hiszpańska"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Sol",
+   "text": "WYBRZEŻE SŁOŃCA",
+   "fs": 44
+  },
+  {
+   "type": "photo",
+   "at_word": "rozsyła",
+   "src": "typewriter-old/03",
+   "caption": "Maszyna do pisania · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "gazet",
+   "src": "newspaper-stack/02",
+   "caption": "Prasa · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "sticker",
+   "at_word": "prasie",
+   "text": "→ W PRASIE"
+  },
+  {
+   "type": "stamp",
+   "at_word": "przycicha",
+   "text": "PAUZA",
+   "fs": 70
+  },
+  {
+   "type": "photo",
+   "at_word": "Lata",
+   "src": "torremolinos-1960/05",
+   "caption": "Torremolinos · zdjęcie archiwalne",
+   "size": "m"
+  },
+  {
+   "type": "photo",
+   "at_word": "turystów",
+   "src": "torremolinos-1960/06",
+   "caption": "Plaża · zdjęcie archiwalne",
+   "size": "m"
+  },
+  {
+   "type": "money",
+   "style": "clip",
+   "at_word": "gazecie",
+   "kicker": "Dziennik SUR · lata 50.",
+   "headline": "„Costa del Sol albo Costabella – jak państwo wolą”"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Costabella",
+   "text": "COSTABELLA",
+   "fs": 56
+  },
+  {
+   "type": "sticker",
+   "at_word": "wolą",
+   "text": "→ 2 NAZWY"
+  },
+  {
+   "type": "photo",
+   "at_word": "Gazeta",
+   "src": "hotel-pez-espada-torremolinos/02",
+   "caption": "Hotel Pez Espada · zdjęcie archiwalne",
+   "size": "m"
+  },
+  {
+   "type": "note",
+   "at_word": "wybiera",
+   "lab": "SUR wybiera:",
+   "text": "Costa del Sol",
+   "type_word": "Costa"
+  },
+  {
+   "type": "stamp",
+   "at_word": "promuje",
+   "text": "WYGRYWA",
+   "green": true,
+   "fs": 60
+  },
+  {
+   "type": "photo",
+   "at_word": "połowie",
+   "src": "playa-de-la-carihuela-torremolinos/05",
+   "caption": "Carihuela · zdjęcie archiwalne",
+   "size": "m"
+  },
+  {
+   "type": "map",
+   "at_word": "plan",
+   "title": "PIERWSZY PLAN · LATA 50.",
+   "pins": [
+    {
+     "name": "malaga",
+     "at_word": "wybrzeża"
+    },
+    {
+     "name": "torremolinos",
+     "at_word": "od"
+    },
+    {
+     "name": "marbella",
+     "at_word": "Malagi"
+    },
+    {
+     "name": "estepona",
+     "at_word": "Esteponę"
+    }
+   ],
+   "routes": [
+    {
+     "from": 0,
+     "to": 3,
+     "at_word": "już",
+     "label": "Costa del Sol"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "at_word": "nazwą",
+   "text": "COSTA DEL SOL",
+   "green": true,
+   "fs": 48
+  },
+  {
+   "type": "photo",
+   "at_word": "Almería",
+   "src": "cabo-de-gata-genoveses/06",
+   "caption": "Almería · zdj. ilustracyjne",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Almería,",
+   "text": "COSTA DE ALMERÍA",
+   "fs": 40
+  },
+  {
+   "type": "photo",
+   "at_word": "Granada",
+   "src": "almu-car-coast/04",
+   "caption": "Almuñécar · Costa Tropical",
+   "size": "m"
+  },
+  {
+   "type": "stamp",
+   "at_word": "Tropical",
+   "text": "COSTA TROPICAL",
+   "fs": 40
+  },
+  {
+   "type": "photo",
+   "at_word": "Słońce",
+   "src": "malaga-skyline/02",
+   "caption": "Malaga dziś",
+   "size": "l"
+  },
+  {
+   "type": "sticker",
+   "at_word": "Maladze",
+   "text": "→ COSTA DEL SOL = MALAGA"
+  },
+  {
+   "type": "timeline",
+   "at_word": "A",
+   "title": "COSTA DEL SOL",
+   "items": [
+    {
+     "year": "lata 20.",
+     "label": "pomysł z Almerii",
+     "at_word": "A"
+    },
+    {
+     "year": "lata 50.",
+     "label": "SUR wybiera",
+     "at_word": "Costabella"
+    },
+    {
+     "year": "dziś",
+     "label": "wybrzeże Malagi",
+     "at_word": "Przegrała"
+    }
+   ]
+  },
+  {
+   "type": "stamp",
+   "at_word": "Przegrała",
+   "text": "PRZEGRAŁA",
+   "fs": 64
+  },
+  {
+   "type": "end",
+   "at_word": "Którą",
+   "question": "Costa del Sol czy Costabella – którą byś wybrał?"
+  }
+ ],
+ "photo_filter": "saturate(1.08) contrast(1.03)"
+}
