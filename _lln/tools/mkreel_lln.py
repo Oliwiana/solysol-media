@@ -1,5 +1,6 @@
 # Reels LLN Marbella (1080×1920, ok. 25 s) z danych posta „7 …” (ten sam dane.json co gen_lln.py).
 # Użycie: python3 mkreel_lln.py dane.json katalog_wyjściowy  → reel.mp4, reel-cover.jpg
+# Opcjonalnie: "reel_end1", "reel_end2", "reel_endtext" – własny kadr końcowy (np. dla jednej oferty).
 # Opcjonalnie w dane.json: "reel_imgs": {"1":"/ścieżka/inne.jpg",...} – inne zdjęcie danej oferty do filmu; "reel_hook": "tekst na pierwszy kadr".
 import json, sys, os, subprocess, asyncio, html
 from pathlib import Path
@@ -33,8 +34,8 @@ for a in ITEMS:
 pages["end"] = page(f'''<div style="position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,#1c2b4c 0,{NAVY} 60%)"></div>
 <div style="position:absolute;left:90px;right:90px;top:560px;text-align:center">
 <div class="mono" style="font-size:28px;letter-spacing:8px;color:{ACC}">LLN MARBELLA · OD 2010</div>
-<div class="serif" style="font-size:118px;margin-top:34px">Który numer<br><em>Ci się podoba?</em></div>
-<div style="font:300 42px/1.45 Jost;color:#dfe4ee;margin-top:40px">Napisz numer w wiadomości –<br>wyślemy pełne opisy.</div>
+<div class="serif" style="font-size:118px;margin-top:34px">{D.get("reel_end1","Który numer")}<br><em>{D.get("reel_end2","Ci się podoba?")}</em></div>
+<div style="font:300 42px/1.45 Jost;color:#dfe4ee;margin-top:40px">{D.get("reel_endtext","Napisz numer w wiadomości –<br>wyślemy pełne opisy.")}</div>
 <div style="margin-top:80px;font:400 36px 'JetBrains Mono';line-height:1.8">+48 882 819 306<br><span style="color:{ACC}">llnmarbella.com</span></div></div>''', NAVY)
 
 async def shots():
