@@ -1,0 +1,124 @@
+[
+{
+"type": "file"
+},
+{
+"type": "big",
+"bg": "nv",
+"kicker": "Sondaż TheFork · sierpień 2026",
+"big": "25%",
+"img": "file:///home/claude/solysol-media/_photos/commons/plaza-de-la-merced-m-laga/05.jpg",
+"credit": "Plaza de la Merced, Malaga · Fot. Matti Blume / Wikimedia Commons, CC BY-SA 4.0",
+"text": "Tylu ankietowanych zawsze zostawia napiwek. 58% decyduje za każdym razem, 15% nie daje nigdy. Wśród dających 63% zostawia mniej niż 5% rachunku."
+},
+{
+"type": "photo",
+"bg": "iv",
+"kicker": "Zasada nr 1",
+"title": "Napiwek <em>nie jest</em> obowiązkowy",
+"img": "file:///home/claude/solysol-media/_photos/commons/men-del-d-a-restaurante-espa-a/01.jpg",
+"credit": "Bar w Madrycie · zdjęcie ilustracyjne · Fot. Luis García (Zaqarbal) / Wikimedia Commons, CC BY-SA 3.0 es",
+"text": "Żaden przepis go nie nakazuje i nie ma ustalonej stawki. Zerknij tylko na rachunek – jeśli obsługa jest już doliczona („servicio incluido”), nic więcej nie musisz."
+},
+{
+"type": "big",
+"bg": "nv",
+"kicker": "Restauracja · dobra obsługa",
+"big": "5–10%",
+"img": "file:///home/claude/solysol-media/_photos/commons/caf-central-m-laga/04.jpg",
+"credit": "Obiad w Café Central, Malaga · Fot. Jilles Dissel / Wikimedia Commons, CC BY-SA 2.0",
+"text": "Tyle zwykle zostawia się za udany posiłek i miłą obsługę. Więcej niż 10% to wyjątek – w sondażu TheFork tak robi tylko 2% dających napiwki."
+},
+{
+"type": "photo",
+"bg": "iv",
+"kicker": "Bar i kawiarnia",
+"title": "Kawa? <em>Bez</em> napiwku",
+"img": "file:///home/claude/solysol-media/_photos/commons/caf-central-m-laga/03.jpg",
+"credit": "Kafle z rodzajami kawy, Café Central, Malaga · Fot. Mentxuwiki / Wikimedia Commons, CC BY-SA 4.0",
+"text": "Za samą kawę przy barze napiwku nikt nie oczekuje. Jeśli były tapas albo obsługa przy stoliku, wystarczy zaokrąglić rachunek lub zostawić kilka monet z reszty."
+},
+{
+"type": "photo",
+"bg": "nv",
+"kicker": "Taksówka",
+"title": "Do <em>pełnego</em> euro",
+"img": "file:///home/claude/solysol-media/_photos/commons/taxi-barcelona-seat/02.jpg",
+"credit": "Taksówki w Barcelonie · zdjęcie ilustracyjne · Fot. Juan Carlos Sánchez / Wikimedia Commons, CC BY 2.0",
+"text": "W taksówce wystarczy zaokrąglić kwotę w górę. Kierowca pomógł z walizkami? Wtedy można dorzucić kilka euro."
+},
+{
+"type": "big",
+"bg": "iv",
+"kicker": "Hotel · bagażowy",
+"big": "1 €",
+"img": "file:///home/claude/solysol-media/_photos/commons/hotel-luggage-cart/01.jpg",
+"credit": "Wózki bagażowe w hotelu · zdjęcie ilustracyjne · Fot. Ounfs Robmmy 238 / Wikimedia Commons, CC0",
+"text": "Orientacyjnie tyle za każdą walizkę, którą bagażowy zaniesie do pokoju. To gest podziękowania, nie opłata.",
+"pos": "center 62%"
+},
+{
+"type": "photo",
+"bg": "nv",
+"kicker": "Karta czy gotówka",
+"title": "Terminal <em>pyta</em> o napiwek",
+"img": "file:///home/claude/solysol-media/_photos/commons/credit-card-payment-terminal/05.jpg",
+"pos": "center 45%",
+"credit": "Terminal płatniczy · zdjęcie ilustracyjne · Fot. Alper Çuğun / Wikimedia Commons, CC BY 2.0",
+"text": "Coraz więcej terminali i paragonów podsuwa napiwek, np. 5 albo 10%. Możesz to pominąć – 60% ankietowanych uważa takie sugestie za niestosowne. Chcesz podziękować kelnerowi? Gotówka jest pewniejsza.",
+"ts": 27
+},
+{
+"type": "list",
+"bg": "nv",
+"kicker": "Ściąga na wyjazd",
+"title": "Ile <em>zostawić?</em>",
+"rows": [
+[
+"Restauracja",
+"5–10% za dobrą obsługę"
+],
+[
+"Bar, tapas",
+"kilka monet z reszty"
+],
+[
+"Kawa przy barze",
+"nic"
+],
+[
+"Taksówka",
+"zaokrąglij w górę"
+],
+[
+"Bagażowy",
+"ok. 1 € za walizkę"
+]
+],
+"note": "napiwek to podziękowanie, nie podatek. Była dobra obsługa – zostaw coś w gotówce. Nie była – nie musisz nic."
+},
+{
+"type": "src",
+"bg": "iv",
+"checked": "01.01.2027",
+"src": [
+"TheFork Lab, sondaż ponad 4500 użytkowników – za: Vinetur, Demócrata, Directo al Paladar (08.2026)",
+"AFAR – Tipping in Spain (07.2026)",
+"Catalonia Hotels – Tipping in Spain (2026)",
+"GoWork – Propinas en España (2026)",
+"N26, Wise, Qamarero – poradniki o napiwkach",
+"Xataka – propina sugerida en el ticket (08.2025)"
+],
+"credits": [
+"Matti Blume, CC BY-SA 4.0",
+"Luis García (Zaqarbal), CC BY-SA 3.0 es",
+"Jilles Dissel, CC BY-SA 2.0",
+"Mentxuwiki, CC BY-SA 4.0",
+"Juan Carlos Sánchez, CC BY 2.0",
+"Ounfs Robmmy 238, CC0",
+"Alper Çuğun, CC BY 2.0",
+"Okładka: Zarateman, CC0"
+],
+"outro": "Wyślij znajomym, którzy pierwszy raz jadą do Hiszpanii."
+}
+]
